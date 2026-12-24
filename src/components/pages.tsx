@@ -91,6 +91,8 @@ function CreditsPage({ lang }: { lang: Lang }) {
     <main className="mx-auto max-w-[760px] px-5 pt-8 min-[900px]:pt-16"><h1 className="mb-8 text-[40px] leading-none">{DICT[lang].credits}</h1>
       <ul className="divide-y divide-line">{PLACES.filter((p) => p.photo).map((p) => <li key={p.id} className="flex flex-wrap justify-between gap-x-6 py-3"><Link href={placePath(lang, p)}>{p.name}</Link><PhotoCredit p={p} /></li>)}</ul>
       <p className="mt-8 text-small text-soft">{DICT[lang].terrain}: <a className="underline decoration-line underline-offset-4 hover:decoration-ink" href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">Terrain Tiles</a>, Mapzen, AWS.</p>
+      <p className="mt-2 text-small text-soft">{DICT[lang].satellite}: <a className="underline decoration-line underline-offset-4 hover:decoration-ink" href="https://cloudless.eox.at" target="_blank" rel="noopener">Sentinel-2 cloudless</a>, EOX IT Services GmbH, <a className="underline decoration-line underline-offset-4 hover:decoration-ink" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> (Copernicus Sentinel 2016).</p>
+      <p className="mt-2 text-small text-soft">{lang === "es" ? "Lugares y ubicaciones" : "Places and locations"}: <a className="underline decoration-line underline-offset-4 hover:decoration-ink" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a>, ODbL.</p>
     </main><Footer lang={lang} />
   </>);
 }
@@ -107,7 +109,7 @@ export function placeMeta(lang: Lang, category: string, id: string): Metadata {
   if (!p) return {};
   return meta({
     lang, title: `${lang === "en" && p.name_en ? p.name_en : p.name}, ${p.province} | ¿Adónde vamos?`, description: lang === "es" ? p.text_es : p.text_en,
-    paths: { es: placePath("es", p), en: placePath("en", p) },
+    paths: { es: placePath("es", p), en: placePath("en", p) }, hidden: p.listed,
     image: p.photo ? { url: p.photo.src, width: p.photo.width, height: p.photo.height, alt: lang === "es" ? p.photo.alt_es : p.photo.alt_en } : undefined,
   });
 }

@@ -93,7 +93,9 @@ test("the finder works by keyboard, and unknown addresses give a 404", async ({ 
   const n = places.filter((p) => p.categories.includes("beaches") && p.province === "Guanacaste").length;
   await page.getByRole("button", { name: `Ver ${n} lugares` }).press("Enter");
   await expect(page.getByRole("dialog")).toHaveCount(0);
-  await expect(page.locator("main li")).toHaveCount(n);
+  // Long lists arrive a screenful at a time while scrolling, and must end complete.
+  expect(n).toBeGreaterThan(48);
+  await expect.poll(async () => { await page.locator("main li").last().scrollIntoViewIfNeeded(); return page.locator("main li").count(); }).toBe(n);
   for (const u of ["/playas/no-existe", "/no-existe", "/en/no/such/page"]) expect((await request.get(u)).status(), u).toBe(404);
 });
 

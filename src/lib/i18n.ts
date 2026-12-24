@@ -63,9 +63,9 @@ const es = {
   prompt: "Buscar o filtrar", search: "Lugar o provincia", what: "Tipo de lugar", only: "Solo lugares", clear: "Quitar filtros", result: "lugar", results: "lugares", show: "Ver", more: "Ver más en",
   kids: "Para niños", dogs: "Con perro", free: "Gratis", view3d: "3D", view2d: "2D", viewSwitch: "Cambiar a vista", reset: "Ver todo el país",
   directions: "Cómo llegar", save: "Guardar", saved: "Guardado", share: "Compartir", copied: "Enlace copiado", close: "Cerrar", back: "Volver",
-  yes: "Sí", no: "No", unknown: "Sin confirmar", dogsWord: "Perros", dogsWelcome: "Bienvenidos", dogsNo: "No se permiten", dogsUnknown: "perros",
+  yes: "Sí", no: "No", unknown: "Sin confirmar", dogsWord: "Perros", dogsWelcome: "Bienvenidos", dogsNo: "No se permiten", dogsUnknown: "perros", openToPublic: "si está abierto al público",
   price: "Precio", hours: "Horario", before: "Antes de ir", sources: "Fuentes y enlaces", checked: "revisado", published: "publicado", nearby: "Cerca",
-  approx: "Ubicación aproximada", terrain: "Relieve de la zona", photoBy: "Foto",
+  approx: "Ubicación aproximada", terrain: "Relieve de la zona", satellite: "Vista satelital de la zona", photoBy: "Foto",
   noResults: "Ningún lugar cumple con todo eso.", noFavorites: "Aquí aparecen los lugares que usted guarde.",
   mapError: "El mapa no pudo cargar. Los lugares siguen disponibles en Fotos.", language: "English", notFound: "Esta página no existe", goMap: "Ver en el mapa", home: "Ir al inicio",
 };
@@ -76,9 +76,9 @@ const en: Dict = {
   prompt: "Search or filter", search: "Place or province", what: "Kind of place", only: "Only places that are", clear: "Clear filters", result: "place", results: "places", show: "Show", more: "See more in",
   kids: "Good for kids", dogs: "Dogs welcome", free: "Free", view3d: "3D", view2d: "2D", viewSwitch: "Switch to", reset: "Show the whole country",
   directions: "Directions", save: "Save", saved: "Saved", share: "Share", copied: "Link copied", close: "Close", back: "Back",
-  yes: "Yes", no: "No", unknown: "Not confirmed", dogsWord: "Dogs", dogsWelcome: "Welcome", dogsNo: "Not allowed", dogsUnknown: "dogs",
+  yes: "Yes", no: "No", unknown: "Not confirmed", dogsWord: "Dogs", dogsWelcome: "Welcome", dogsNo: "Not allowed", dogsUnknown: "dogs", openToPublic: "whether it is open to the public",
   price: "Price", hours: "Hours", before: "Before you go", sources: "Sources and links", checked: "checked", published: "published", nearby: "Nearby",
-  approx: "Approximate location", terrain: "Terrain of the area", photoBy: "Photo",
+  approx: "Approximate location", terrain: "Terrain of the area", satellite: "Satellite view of the area", photoBy: "Photo",
   noResults: "No place matches all of that.", noFavorites: "Places you save will show up here.",
   mapError: "The map couldn't load. The places are still available in Photos.", language: "Español", notFound: "This page doesn't exist", goMap: "See on the map", home: "Go to the home page",
 };

@@ -10,11 +10,11 @@ import { Icon } from "./icon";
 import { useFavorites } from "./use-favorites";
 
 /** The place's photo or, without one, the real relief of the land around it. */
-export function Picture({ card, lang, sizes, className = "", eager = false }: { card: Pick<Card, "id" | "photo" | "name">; lang: Lang; sizes: string; className?: string; eager?: boolean }) {
+export function Picture({ card, lang, sizes, className = "", eager = false }: { card: Pick<Card, "id" | "photo" | "name" | "categories">; lang: Lang; sizes: string; className?: string; eager?: boolean }) {
   const p = card.photo;
   return (
     <div className={`relative overflow-hidden bg-line ${className}`}>
-      <Image src={p?.src ?? `/terrain/${card.id}.webp`} alt={p ? (lang === "es" ? p.alt_es : p.alt_en) : `${card.name}. ${DICT[lang].terrain}`} fill sizes={sizes} loading={eager ? "eager" : "lazy"} fetchPriority={eager ? "high" : "auto"} className="object-cover" />
+      <Image src={p?.src ?? `/terrain/${card.id}.webp`} alt={p ? (lang === "es" ? p.alt_es : p.alt_en) : `${card.name}. ${DICT[lang][card.categories[0] === "beaches" ? "satellite" : "terrain"]}`} fill sizes={sizes} loading={eager ? "eager" : "lazy"} fetchPriority={eager ? "high" : "auto"} className="object-cover" />
     </div>
   );
 }
@@ -34,7 +34,8 @@ export function Warnings({ card, lang, className = "" }: { card: Pick<Card, "war
 /** Confirmed warnings always show in full. Access and swimming safety are named when unknown; the page lists the rest. */
 export function Heads({ card, lang, light = false }: { card: Card; lang: Lang; light?: boolean }) {
   const yes = confirmed(card, lang);
-  const open = (["4x4", "strong-currents"] as const).filter((k) => card.warnings[k] === "unknown" && (k === "4x4" || hasWater(card.categories))).map((k) => WARNING_SHORT[lang][k]);
+  const open: string[] = (["4x4", "strong-currents"] as const).filter((k) => card.warnings[k] === "unknown" && (k === "4x4" || hasWater(card.categories))).map((k) => WARNING_SHORT[lang][k]);
+  if (card.listed) open.push(DICT[lang].openToPublic);
   return (
     <div className="space-y-0.5 text-small">
       {yes.length > 0 && <ul className={`font-medium ${light ? "text-body text-[#ffd2b8]" : "text-warn"}`}>{yes.map((w) => <li key={w}>{w}</li>)}</ul>}

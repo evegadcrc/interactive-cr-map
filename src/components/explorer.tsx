@@ -85,6 +85,7 @@ export function Explorer({ lang, view, cards, title }: { lang: Lang; view: View;
     return () => { if (opener.current?.isConnected) opener.current.focus({ preventScroll: true }); };
   }, [activeId]);
 
+  const [shown, endMark] = useMore(view === "map" ? 24 : 48, toQuery(filters));
   const query = toQuery(filters), o = lang === "es" ? "en" : "es";
   const other = (view === "map" ? homePath(o) : pagePath(o, view)) + (view === "favorites" ? "" : toQuery(filters, selected));
   const finder = <Finder lang={lang} filters={filters} count={list.length} hasSub={(s) => cards.some((c) => c.subs.includes(s))} onChange={(f) => write(f)} />;
@@ -104,9 +105,10 @@ export function Explorer({ lang, view, cards, title }: { lang: Lang; view: View;
         <h1 className="sr-only">{title}</h1>
         <section id="place-list" aria-label={t.results} className="hidden w-[340px] shrink-0 overflow-y-auto px-8 pb-8 min-[900px]:block">
           {!list.length && empty}
-          <ul className="space-y-7 pt-2">{list.map((c) => <li key={c.id}><button onClick={() => select(c.id)} aria-pressed={c.id === selected} className="zoom block w-full text-left">
+          <ul className="space-y-7 pt-2">{list.slice(0, shown).map((c) => <li key={c.id}><button onClick={() => select(c.id)} aria-pressed={c.id === selected} className="zoom block w-full text-left">
             <Picture card={c} lang={lang} sizes="280px" className="aspect-[4/3] rounded-2xl" /><span className="mt-2.5 block font-medium">{c.name}</span><span className="block text-small text-soft">{c.province}</span>
           </button></li>)}</ul>
+          {shown < list.length && <div ref={endMark} className="h-px" />}
         </section>
         <div className="relative min-w-0 flex-1 overflow-hidden min-[900px]:rounded-tl-3xl">
           <MapView cards={list} lang={lang} flat={flat} selected={selected} onSelect={select} onAway={setAway} resetKey={resetKey} />
@@ -148,15 +150,30 @@ export function Explorer({ lang, view, cards, title }: { lang: Lang; view: View;
       <h1 className={view === "explore" ? "sr-only" : "mb-8 text-[40px] leading-none"}>{title}</h1>
       {!list.length && empty}
       <ul className="grid grid-cols-2 gap-x-3 gap-y-7 min-[900px]:grid-cols-3 min-[900px]:gap-x-6 min-[900px]:gap-y-12">
-        {list.map((c, i) => <li key={c.id} className="first:col-span-2"><Link prefetch={false} href={view === "favorites" ? placePath(lang, c) : pagePath(lang, "discover") + toQuery(filters, c.id)} className="zoom block">
+        {list.slice(0, shown).map((c, i) => <li key={c.id} className="first:col-span-2"><Link prefetch={false} href={view === "favorites" ? placePath(lang, c) : pagePath(lang, "discover") + toQuery(filters, c.id)} className="zoom block">
           <Picture card={c} lang={lang} sizes={i ? "(min-width: 900px) 390px, 50vw" : "(min-width: 900px) 800px, 100vw"} className={`rounded-2xl ${i ? "aspect-[4/5]" : "aspect-[4/5] min-[900px]:aspect-[1.645]"}`} eager={i < 3} />
           <span className="mt-2.5 block leading-snug font-medium">{c.name}</span>
         </Link></li>)}
       </ul>
+      {shown < list.length && <div ref={endMark} className="h-px" />}
     </main>
     <Footer lang={lang} />
     {view === "explore" && tabs}
   </>);
+}
+
+/** Shows a long list a screenful at a time; more appears before the end comes into view. Starts over when the filters change. */
+function useMore(step: number, key: string) {
+  const [state, set] = useState({ key, n: step });
+  const n = state.key === key ? state.n : step;
+  const end = useCallback((el: HTMLDivElement | null) => {
+    if (!el) return;
+    const io = new IntersectionObserver((e) => { if (e[0].isIntersecting) set((s) => ({ key, n: (s.key === key ? s.n : step) + step })); }, { rootMargin: "1200px" });
+    io.observe(el);
+    return () => io.disconnect();
+    // A new page of results moves the marker, so it is watched afresh.
+  }, [key, step, n]); // eslint-disable-line react-hooks/exhaustive-deps
+  return [n, end] as const;
 }
 
 /** The finder has one home on a phone and another on a wide screen; only one is ever mounted, so its dialog exists once. */

@@ -45,6 +45,8 @@ const text = z.object({ es: z.string().min(1), en: z.string().min(1), source: So
 export const PlaceSchema = z.object({
   id: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/),
   country: z.literal("cr"),
+  /** Known from map data only: nobody has checked its details. Says so on screen and stays out of search engines. */
+  listed: z.literal(true).optional(),
   name: z.string().min(2),
   /** Only when English speakers use a different name. */
   name_en: z.string().nullable(),
