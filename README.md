@@ -34,3 +34,10 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## License
+
+- **Code:** MIT, see [LICENSE](LICENSE).
+- **Place data from OpenStreetMap** (in `data/`): © OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright).
+- **Photos** (`public/photos/`, `public/pins/`): not covered by the MIT license. Each keeps its own license (mostly Creative Commons); author, license and source are in `data/photos.json`.
+- **Satellite views:** Sentinel-2 cloudless 2016 by EOX, CC BY 4.0.
