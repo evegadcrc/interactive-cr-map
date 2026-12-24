@@ -65,3 +65,5 @@ secrets.y*ml
 /test-results/
 /playwright-report/
 .lighthouse/
+data/events/
+public/maplibre/

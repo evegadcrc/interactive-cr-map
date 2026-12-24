@@ -35,8 +35,8 @@ export const SourceSchema = z.object({
 });
 
 /** yes/no needs a source. Anything else is "unknown" with source null, shown as "not confirmed". */
-const fact = <T extends [string, ...string[]]>(values: T) =>
-  z.object({ value: z.enum([...values, "unknown"]), source: SourceSchema.nullable() })
+const fact = <const T extends readonly [string, ...string[]]>(values: T) =>
+  z.object({ value: z.enum([...values, "unknown"] as unknown as readonly [...T, "unknown"]), source: SourceSchema.nullable() })
     .refine((f) => (f.value === "unknown") === (f.source === null), "a known value needs a source, an unknown one must not have one");
 
 const yesNo = fact(["yes", "no"]);

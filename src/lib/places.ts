@@ -1,0 +1,28 @@
+import "server-only";
+import raw from "../../data/build/places.json";
+import type { Category, Place } from "./schema";
+
+export type Photo = { src: string; width: number; height: number; author: string; license: string; license_url: string; page_url: string; alt_es: string; alt_en: string };
+export type FullPlace = Place & { photo: Photo | null };
+
+/** Built and validated by scripts/build-data.ts. */
+export const PLACES = raw as unknown as FullPlace[];
+export const getPlace = (id: string) => PLACES.find((p) => p.id === id) ?? null;
+export const inCategory = (c: Category) =>
+  PLACES.filter((p) => p.categories.includes(c) || (c === "pets" && p.dogs.value === "welcome"));
+
+/** The small version sent to the browser for the map, grid and feed. */
+export const toCard = (p: FullPlace) => ({
+  id: p.id, name: p.name, name_en: p.name_en, province: p.province, area: p.area, lat: p.lat, lon: p.lon,
+  approx: p.coord_quality === "approx", categories: p.categories, subs: p.subcategories.map((s) => s.id),
+  text_es: p.text_es, text_en: p.text_en, kids: p.kids.value, free: p.free.value, dogs: p.dogs.value, dogsSource: p.dogs.source,
+  warnings: Object.fromEntries(Object.entries(p.warnings).map(([k, v]) => [k, v.value])) as Record<keyof Place["warnings"], "yes" | "no" | "unknown">,
+  photo: p.photo, videos: p.videos,
+});
+export type Card = ReturnType<typeof toCard>;
+export const CARDS = PLACES.map(toCard);
+
+export function nearby(p: FullPlace, n = 4) {
+  const d = (q: FullPlace) => Math.hypot(q.lat - p.lat, (q.lon - p.lon) * Math.cos((p.lat * Math.PI) / 180));
+  return PLACES.filter((q) => q.id !== p.id).sort((a, b) => d(a) - d(b)).slice(0, n);
+}

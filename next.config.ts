@@ -1,9 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  // Every page is static, so unknown addresses can return a real 404 (see dynamicParams in the routes).
+  cacheComponents: false,
   turbopack: {
     rules: {
       "*.css": {
