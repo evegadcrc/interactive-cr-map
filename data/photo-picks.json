@@ -10,5 +10,94 @@
  "rio-celeste-tramo-de-tubing": 1,
  "rio-penas-blancas": 0,
  "rio-savegre": 0,
- "parque-nacional-los-quetzales": [2, "Tucancillo esmeralda en el Parque Nacional Los Quetzales", "Northern emerald-toucanet in Los Quetzales National Park"]
+ "parque-nacional-los-quetzales": [
+  2,
+  "Tucancillo esmeralda en el Parque Nacional Los Quetzales",
+  "Northern emerald-toucanet in Los Quetzales National Park"
+ ],
+ "basilica-de-nuestra-senora-de-los-angeles": 0,
+ "bosque-de-la-hoja": 0,
+ "catarata-la-fortuna": 0,
+ "catarata-rio-celeste": 1,
+ "catarata-uvita": 0,
+ "cerro-chirripo": 2,
+ "humedal-terraba-sierpe": 0,
+ "iglesia-de-nuestra-senora-de-las-mercedes-grecia": 1,
+ "iglesia-de-san-isidro-labrador-de-coronado": 0,
+ "iglesia-de-san-jose-de-orosi": 1,
+ "isla-tortuga": 1,
+ "laguna-de-hule": 0,
+ "mirador-de-orosi": 1,
+ "monte-de-la-cruz": 1,
+ "monumento-nacional-guayabo": 0,
+ "parque-francisco-alvarado": 1,
+ "parque-nacional-braulio-carrillo": 1,
+ "cano-negro": [
+  1,
+  "Basilisco verde en Caño Negro",
+  "Plumed basilisk at Caño Negro"
+ ],
+ "parque-nacional-barra-honda": [
+  2,
+  "Mono congo en el Parque Nacional Barra Honda",
+  "Howler monkey in Barra Honda National Park"
+ ],
+ "cerro-de-la-muerte": [
+  0,
+  "Frutos rojos de Nertera granadensis en el Cerro de la Muerte",
+  "Red Nertera granadensis berries on Cerro de la Muerte"
+ ],
+ "parque-nacional-manuel-antonio": 1,
+ "parque-nacional-marino-ballena": 0,
+ "parque-nacional-santa-rosa": 0,
+ "parque-nacional-tortuguero": 0,
+ "playa-carrillo": 2,
+ "playa-grande": 0,
+ "playa-junquillal-santa-cruz": 0,
+ "playa-negra-guanacaste": 0,
+ "playa-samara": 1,
+ "playa-santa-teresa": 0,
+ "playa-tamarindo": 1,
+ "playa-ventanas-osa": 0,
+ "punta-uva": 1,
+ "refugio-de-vida-silvestre-curu": 1,
+ "reserva-natural-absoluta-cabo-blanco": 1,
+ "ruinas-de-ujarras": 0,
+ "san-gerardo-de-dota": 1,
+ "sarchi": 0,
+ "sitio-museo-finca-6": 0,
+ "teatro-nacional-de-costa-rica": 0,
+ "volcan-arenal": 0,
+ "volcan-miravalles": 0,
+ "volcan-poas": 0,
+ "parque-nacional-carara": [
+  1,
+  "Mielero patirrojo cerca del Parque Nacional Carara",
+  "Red-legged honeycreeper near Carara National Park"
+ ],
+ "parque-nacional-corcovado": [
+  0,
+  "Garza tigre en Corcovado",
+  "Bare-throated tiger-heron in Corcovado"
+ ],
+ "playa-ostional": [
+  1,
+  "Tortuguita camino al mar en Ostional",
+  "Baby sea turtle heading to the sea at Ostional"
+ ],
+ "puente-del-rio-tarcoles": [
+  1,
+  "Cocodrilo en el río Tárcoles",
+  "Crocodile on the Tárcoles River"
+ ],
+ "reserva-biologica-isla-del-cano": [
+  1,
+  "Pez cofre en Isla del Caño",
+  "Boxfish at Caño Island"
+ ],
+ "volcan-rincon-de-la-vieja": [
+  1,
+  "Pailas de barro en Rincón de la Vieja",
+  "Mud pots at Rincón de la Vieja"
+ ]
 }
