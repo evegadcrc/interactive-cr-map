@@ -43,7 +43,7 @@ test("unchecked access says so; a 4x4 warning shows on card, page and Discover",
   for (const url of [placePath("es", w), `/?p=${w.id}`, `/descubrir?p=${w.id}`]) {
     await page.goto(url);
     const scope = url.startsWith("/descubrir") ? page.locator(`#feed-${w.id}`) : url.startsWith("/?") ? page.getByTestId("place-card") : page.locator("main");
-    await expect(scope.getByText("Se necesita 4x4").first()).toBeVisible();
+    await expect(scope.getByText("Se necesita 4x4").filter({ visible: true }).first()).toBeVisible();
   }
 });
 
@@ -86,7 +86,7 @@ test("no sideways scrolling on any kind of page", async ({ page }) => {
 
 test("the finder works by keyboard, and unknown addresses give a 404", async ({ page, request }) => {
   await page.goto("/fotos");
-  await page.getByRole("button", { name: "Buscar un lugar" }).press("Enter");
+  await page.getByRole("button", { name: "Buscar o filtrar" }).press("Enter");
   await page.getByRole("searchbox").fill("guanacaste");
   await page.getByRole("button", { name: "Playas", exact: true }).press("Enter");
   await expect(page).toHaveURL(/q=guanacaste&c=beaches/);
@@ -103,7 +103,7 @@ test("the logo clears old filters and closes the open card", async ({ page }) =>
   await expect(page.getByRole("button", { name: "Playas, Con perro" })).toBeVisible();
   await page.getByRole("link", { name: "¿Adónde vamos?" }).click();
   await expect(page.getByTestId("place-card")).toHaveCount(0);
-  await expect(page.getByRole("button", { name: "Buscar un lugar" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Buscar o filtrar" })).toBeVisible();
 });
 
 test("a place opens by keyboard; on a wide screen Escape closes it and returns focus", async ({ page, isMobile }) => {
@@ -143,4 +143,33 @@ test("Discover on any screen shows a way out of a filter that matches nothing", 
 test("no place suggests swimming where strong currents are reported", () => {
   const bad = places.filter((p) => p.warnings["strong-currents"].value === "yes" && p.subcategories.some((s) => /^(swimming|calm)/.test(s.id)));
   expect(bad.map((p) => p.id)).toEqual([]);
+});
+
+test("hot springs carry the head-above-water notice on card, page and Discover, and name unknown swimming safety", async ({ page }) => {
+  const h = pick((x) => x.categories.includes("hot-springs") && x.warnings["strong-currents"].value === "unknown");
+  for (const [url, scope] of [[placePath("es", h), "main"], [`/?p=${h.id}`, '[data-testid="place-card"]'], [`/descubrir?p=${h.id}`, `#feed-${h.id}`]]) {
+    await page.goto(url);
+    await expect(page.locator(scope).getByText(/la cabeza fuera del agua/).filter({ visible: true }).first()).toBeVisible();
+    await expect(page.locator(scope).getByText(/^Sin confirmar:.*seguridad para nadar/)).toBeVisible();
+  }
+});
+
+test("on a phone, confirmed warnings come before the directions button", async ({ page, isMobile }) => {
+  test.skip(!isMobile, "a wide screen shows them beside the button");
+  await page.goto(placePath("es", pick((x) => x.warnings["4x4"].value === "yes")));
+  const warning = await page.getByTestId("warnings").getByText("Se necesita 4x4").boundingBox();
+  const go = await page.getByText("Cómo llegar").first().boundingBox();
+  expect(warning!.y).toBeLessThan(go!.y);
+});
+
+test("map credits stay reachable while a place card is open", async ({ page }) => {
+  await page.goto(`/?p=${places[0].id}`);
+  await mapReady(page);
+  await expect(page.getByTestId("place-card")).toBeVisible();
+  await page.locator(".maplibregl-ctrl-attrib-button").click({ trial: true });
+  // The location button must not sit on top of, or under, the other round buttons.
+  const boxes = await Promise.all([page.getByRole("button", { name: "Buscar mi ubicación" }), page.getByRole("button", { name: "Cambiar a vista 2D" }), page.getByRole("button", { name: "Ver todo el país" })].map((b) => b.boundingBox()));
+  const tops = boxes.map((b) => b!.y).sort((a, b) => a - b);
+  expect(tops[1] - tops[0]).toBeGreaterThanOrEqual(48);
+  expect(tops[2] - tops[1]).toBeGreaterThanOrEqual(48);
 });

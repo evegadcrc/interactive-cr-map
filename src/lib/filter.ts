@@ -4,7 +4,7 @@ export type Filters = { q: string; category: Category | null; sub: string | null
 export const NO_FILTERS: Filters = { q: "", category: null, sub: null, kids: false, dogs: false, free: false };
 
 /** Places where someone may get in the water, so swimming safety must always be answered. */
-export const hasWater = (categories: readonly Category[]) => categories.some((c) => c === "beaches" || c === "rivers" || c === "waterfalls");
+export const hasWater = (categories: readonly Category[]) => categories.some((c) => c === "beaches" || c === "rivers" || c === "waterfalls" || c === "hot-springs");
 
 export const normalize = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
 

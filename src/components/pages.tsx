@@ -10,7 +10,7 @@ import { Explorer, type View } from "./explorer";
 import { Footer, Header } from "./header";
 import { TrackVisit } from "./track-visit";
 import { openQuestions } from "@/lib/open-questions";
-import { Actions, Picture } from "./place-bits";
+import { Actions, Picture, Warnings } from "./place-bits";
 
 const OTHER = { es: "en", en: "es" } as const;
 const TITLE: Record<Lang, Record<View, string>> = {
@@ -148,7 +148,7 @@ export function PlacePage({ lang, category, id }: { lang: Lang; category: string
       }]} />
       <div className="relative">
         <Header lang={lang} other={placePath(OTHER[lang], p)} over />
-        <Picture card={card} lang={lang} sizes="100vw" className="h-[58dvh] min-h-[340px] min-[900px]:h-[70dvh]" eager />
+        <Picture card={card} lang={lang} sizes="100vw" className="h-[48dvh] min-h-[300px] min-[900px]:h-[70dvh]" eager />
         <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 h-44 bg-gradient-to-b from-ink/80 via-ink/68 via-35% to-transparent" />
       </div>
       <div className="mx-auto grid max-w-[1240px] gap-x-20 px-5 pt-8 min-[900px]:grid-cols-[1.15fr_1fr] min-[900px]:px-8 min-[900px]:pt-14">
@@ -156,6 +156,7 @@ export function PlacePage({ lang, category, id }: { lang: Lang; category: string
           <h1 className="text-[40px] leading-[1.02] min-[900px]:text-[64px]">{lang === "en" && p.name_en ? p.name_en : p.name}</h1>
           <p className="mt-3 text-soft">{p.area.includes(p.province) ? p.area : `${p.area}, ${p.province}`}</p>
           <p className="mt-6 max-w-[34em] text-[19px] leading-[1.55]">{lang === "es" ? p.text_es : p.text_en}</p>
+          <Warnings card={card} lang={lang} className="mt-5 min-[900px]:hidden" />
           <div className="mt-8"><Actions card={{ id: p.id, name: p.name, lat: p.lat, lon: p.lon, categories: p.categories }} lang={lang} />{card.approx && <p className="mt-3 text-small text-soft">{t.approx}</p>}</div>
         </div>
         <section className="mt-14 min-[900px]:mt-3"><h2 className="text-title">{t.before}</h2>
@@ -169,7 +170,7 @@ export function PlacePage({ lang, category, id }: { lang: Lang; category: string
       </div>
       <section className="mx-auto max-w-[1240px] px-5 pt-20 min-[900px]:px-8 min-[900px]:pt-32"><div className="mb-6 flex items-baseline justify-between"><h2 className="text-title">{t.nearby}</h2><Link className="py-2 underline decoration-line underline-offset-8 hover:decoration-ink" href={`${homePath(lang)}?p=${p.id}`}>{t.goMap}</Link></div>
         <Tiles places={nearby(p)} lang={lang} row />
-        <Link href={categoryPath(lang, main)} className="mt-12 inline-block py-2 underline decoration-line underline-offset-8 hover:decoration-ink">{t.all}: {CATEGORY_NAME[lang][main]}</Link>
+        <Link href={categoryPath(lang, main)} className="mt-12 inline-block py-2 underline decoration-line underline-offset-8 hover:decoration-ink">{t.more} {CATEGORY_NAME[lang][main]}</Link>
       </section>
     </main>
     <Footer lang={lang} />

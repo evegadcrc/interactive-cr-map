@@ -13,7 +13,7 @@ export function Finder({ lang, filters, count, hasSub, onChange }: { lang: Lang;
   const pick = "press min-h-11 rounded-full px-4 text-left ring-1 ring-line hover:ring-ink aria-pressed:bg-ink aria-pressed:text-white aria-pressed:ring-ink";
   return (<>
     <div className="flex h-12 w-full items-center rounded-full bg-white shadow-[0_4px_24px_rgb(19_32_27/0.12)] min-[900px]:h-11 min-[900px]:w-[360px] min-[900px]:shadow-none min-[900px]:ring-1 min-[900px]:ring-line">
-      <button aria-haspopup="dialog" onClick={() => box.current?.showModal()} className="flex h-full min-w-0 flex-1 items-center gap-3 rounded-full pl-4 text-left"><Icon name="search" className="size-5 shrink-0" /><span className="truncate">{parts.join(", ") || t.prompt}</span></button>
+      <button aria-haspopup="dialog" onClick={() => box.current?.showModal()} className="flex h-full min-w-0 flex-1 items-center gap-3 rounded-full pl-4 text-left"><Icon name="search" className="size-5 shrink-0" /><span className="truncate">{parts.join(", ") || t.prompt}</span>{!parts.length && <Icon name="filter" className="mr-4 ml-auto size-5 shrink-0" />}</button>
       {parts.length > 0 && <button aria-label={t.clear} onClick={() => onChange(NO_FILTERS)} className="grid size-11 shrink-0 place-items-center"><Icon name="close" className="size-5" /></button>}
     </div>
     <dialog ref={box} aria-label={t.prompt} onClick={(e) => { if (e.target === e.currentTarget) e.currentTarget.close(); }} className="m-0 mt-auto max-h-[92dvh] w-full max-w-none overflow-y-auto rounded-t-3xl bg-white text-ink min-[900px]:mx-auto min-[900px]:mt-16 min-[900px]:mb-auto min-[900px]:w-[560px] min-[900px]:rounded-3xl">

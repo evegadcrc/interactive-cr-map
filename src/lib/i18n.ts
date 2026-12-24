@@ -44,14 +44,14 @@ export const WARNING_TEXT: Record<Lang, Record<Warning, { yes: string; no: strin
   es: {
     "4x4": { yes: "Se necesita 4x4", no: "No hace falta 4x4", unknown: "Acceso sin confirmar" },
     "rainy-season": { yes: "En época lluviosa el paso puede cerrarse", no: "Acceso normal en época lluviosa", unknown: "Época lluviosa sin confirmar" },
-    "strong-currents": { yes: "Corrientes fuertes, no es seguro nadar", no: "Sin corrientes fuertes reportadas", unknown: "Seguridad para nadar sin confirmar" },
+    "strong-currents": { yes: "Corrientes fuertes, nadar es peligroso", no: "Sin corrientes fuertes reportadas", unknown: "Seguridad para nadar sin confirmar" },
     "booking-required": { yes: "Hay que reservar", no: "No hace falta reservar", unknown: "Reserva sin confirmar" },
     "guide-required": { yes: "Hay que ir con guía", no: "Se puede ir sin guía", unknown: "Guía sin confirmar" },
   },
   en: {
     "4x4": { yes: "4x4 needed", no: "No 4x4 needed", unknown: "Access not confirmed" },
     "rainy-season": { yes: "Road or crossing may close in rainy season", no: "Normal access in rainy season", unknown: "Rainy season not confirmed" },
-    "strong-currents": { yes: "Strong currents, not safe for swimming", no: "No strong currents reported", unknown: "Swimming safety not confirmed" },
+    "strong-currents": { yes: "Strong currents, swimming is dangerous", no: "No strong currents reported", unknown: "Swimming safety not confirmed" },
     "booking-required": { yes: "Booking required", no: "No booking needed", unknown: "Booking not confirmed" },
     "guide-required": { yes: "Guide required", no: "No guide needed", unknown: "Guide not confirmed" },
   },
@@ -60,7 +60,7 @@ export const WARNING_TEXT: Record<Lang, Record<Warning, { yes: string; no: strin
 const es = {
   site: "¿Adónde vamos?", tagline: "Playas, cataratas y montañas de Costa Rica, con acceso, precio y seguridad revisados.",
   map: "Mapa", explore: "Fotos", discover: "Descubrir", favorites: "Guardados", credits: "Créditos de fotos",
-  prompt: "Buscar un lugar", search: "Lugar o provincia", what: "Tipo de lugar", only: "Solo lugares", clear: "Quitar filtros", result: "lugar", results: "lugares", show: "Ver", all: "Todos",
+  prompt: "Buscar o filtrar", search: "Lugar o provincia", what: "Tipo de lugar", only: "Solo lugares", clear: "Quitar filtros", result: "lugar", results: "lugares", show: "Ver", more: "Ver más en",
   kids: "Para niños", dogs: "Con perro", free: "Gratis", view3d: "3D", view2d: "2D", viewSwitch: "Cambiar a vista", reset: "Ver todo el país",
   directions: "Cómo llegar", save: "Guardar", saved: "Guardado", share: "Compartir", copied: "Enlace copiado", close: "Cerrar", back: "Volver",
   yes: "Sí", no: "No", unknown: "Sin confirmar", dogsWord: "Perros", dogsWelcome: "Bienvenidos", dogsNo: "No se permiten", dogsUnknown: "perros",
@@ -73,7 +73,7 @@ export type Dict = typeof es;
 const en: Dict = {
   site: "¿Adónde vamos?", tagline: "Beaches, waterfalls and mountains in Costa Rica, with access, price and safety checked.",
   map: "Map", explore: "Photos", discover: "Discover", favorites: "Saved", credits: "Photo credits",
-  prompt: "Find a place", search: "Place or province", what: "Kind of place", only: "Only places that are", clear: "Clear filters", result: "place", results: "places", show: "Show", all: "All",
+  prompt: "Search or filter", search: "Place or province", what: "Kind of place", only: "Only places that are", clear: "Clear filters", result: "place", results: "places", show: "Show", more: "See more in",
   kids: "Good for kids", dogs: "Dogs welcome", free: "Free", view3d: "3D", view2d: "2D", viewSwitch: "Switch to", reset: "Show the whole country",
   directions: "Directions", save: "Save", saved: "Saved", share: "Share", copied: "Link copied", close: "Close", back: "Back",
   yes: "Yes", no: "No", unknown: "Not confirmed", dogsWord: "Dogs", dogsWelcome: "Welcome", dogsNo: "Not allowed", dogsUnknown: "dogs",
@@ -92,6 +92,7 @@ export const WARNING_SHORT: Record<Lang, Record<Warning, string>> = {
 
 /** Ministry of Health advice that applies to every natural hot spring. */
 export const HOT_SPRING_NOTICE = {
+  short: { es: "Mantenga la cabeza fuera del agua", en: "Keep your head above the water" },
   es: "En aguas termales naturales mantenga siempre la cabeza fuera del agua y vigile a los niños: una ameba poco común puede entrar por la nariz.",
   en: "In natural hot springs, always keep your head above water and watch children: a rare amoeba can enter through the nose.",
   source: { name: "Ministerio de Salud", url: "https://www.ministeriodesalud.go.cr/index.php/prensa/42-noticias-2020/392-autoridades-aclaran-que-no-estamos-en-alerta-sanitaria-por-meningitis-amebiana-aguas-termales-son-seguras-sin-sumergir-la-cabeza", published: "2020-02-20", checked_on: "2026-12-23" },

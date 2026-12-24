@@ -61,9 +61,12 @@ export default function MapView({ cards, lang, flat, selected, onSelect, onAway,
       const known = new Set(all.current.filter((c) => c.photo).map((c) => c.id));
       const m = new ml.Map({
         container: box.current, style, bounds: BOUNDS, fitBoundsOptions: { padding: around() }, pitch: 40, maxPitch: 75, minZoom: 5.5, maxZoom: 17,
-        maxBounds: [[-90, 4.5], [-79, 14]], attributionControl: { compact: true }, locale: lang === "es" ? ES : undefined,
+        maxBounds: [[-90, 4.5], [-79, 14]], attributionControl: false, locale: lang === "es" ? ES : undefined,
       });
       map.current = m;
+      // Credits sit in a corner the place card never covers.
+      m.addControl(new ml.AttributionControl({ compact: true }), innerWidth < 900 ? "top-left" : "bottom-right");
+      m.addControl(new ml.GeolocateControl({ positionOptions: { enableHighAccuracy: true } }), "top-right");
       m.on("moveend", () => onAway(m.getZoom() > home.current + 0.6));
       m.on("load", () => {
         if (gone) return;

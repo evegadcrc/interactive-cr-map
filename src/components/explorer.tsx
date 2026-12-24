@@ -113,7 +113,7 @@ export function Explorer({ lang, view, cards, title }: { lang: Lang; view: View;
           <div className="absolute inset-x-4 top-3 z-10 min-[900px]:hidden"><Narrow>{finder}</Narrow></div>
           <div className="absolute top-[76px] right-4 z-10 flex flex-col gap-2 min-[900px]:top-4">
             <button aria-label={`${t.viewSwitch} ${flat ? t.view3d : t.view2d}`} onClick={() => setFlat(!flat)} className={round}>{flat ? t.view3d : t.view2d}</button>
-            {away && <button aria-label={t.reset} onClick={() => { select(null); setReset((n) => n + 1); }} className={round}><Icon name="country" /></button>}
+            {away && <button aria-label={t.reset} onClick={() => { select(null); setReset((n) => n + 1); }} className={`${round} mt-14`}><Icon name="country" /></button>}
           </div>
           {!list.length && <p className="absolute inset-x-4 top-40 z-10 mx-auto w-fit rounded-full bg-white px-5 py-3 shadow-lg min-[900px]:hidden">{t.noResults}</p>}
           {active && (

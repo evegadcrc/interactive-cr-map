@@ -3,7 +3,7 @@ import Image from "next/image";
 import { useState } from "react";
 import type { Card } from "@/lib/places";
 import { hasWater } from "@/lib/filter";
-import { DICT, placePath, WARNING_SHORT, WARNING_TEXT, type Lang } from "@/lib/i18n";
+import { DICT, HOT_SPRING_NOTICE, placePath, WARNING_SHORT, WARNING_TEXT, type Lang } from "@/lib/i18n";
 import { WARNINGS } from "@/lib/schema";
 import { track } from "@/lib/track";
 import { Icon } from "./icon";
@@ -19,13 +19,25 @@ export function Picture({ card, lang, sizes, className = "", eager = false }: { 
   );
 }
 
+function confirmed(card: Pick<Card, "warnings" | "categories">, lang: Lang) {
+  const list: string[] = WARNINGS.filter((k) => card.warnings[k] === "yes").map((k) => WARNING_TEXT[lang][k].yes);
+  if (card.categories.includes("hot-springs")) list.unshift(HOT_SPRING_NOTICE.short[lang]);
+  return list;
+}
+
+/** Confirmed warnings only, for right above the directions button on a phone. */
+export function Warnings({ card, lang, className = "" }: { card: Pick<Card, "warnings" | "categories">; lang: Lang; className?: string }) {
+  const list = confirmed(card, lang);
+  return list.length ? <ul data-testid="warnings" className={`font-medium text-warn ${className}`}>{list.map((w) => <li key={w}>{w}</li>)}</ul> : null;
+}
+
 /** Confirmed warnings always show in full. Access and swimming safety are named when unknown; the page lists the rest. */
 export function Heads({ card, lang, light = false }: { card: Card; lang: Lang; light?: boolean }) {
-  const yes = WARNINGS.filter((k) => card.warnings[k] === "yes").map((k) => WARNING_TEXT[lang][k].yes);
+  const yes = confirmed(card, lang);
   const open = (["4x4", "strong-currents"] as const).filter((k) => card.warnings[k] === "unknown" && (k === "4x4" || hasWater(card.categories))).map((k) => WARNING_SHORT[lang][k]);
   return (
     <div className="space-y-0.5 text-small">
-      {yes.length > 0 && <ul className={`font-medium ${light ? "text-white" : "text-warn"}`}>{yes.map((w) => <li key={w}>{w}</li>)}</ul>}
+      {yes.length > 0 && <ul className={`font-medium ${light ? "text-body text-[#ffd2b8]" : "text-warn"}`}>{yes.map((w) => <li key={w}>{w}</li>)}</ul>}
       {open.length > 0 && <p className={light ? "text-white/85" : "text-soft"}>{DICT[lang].unknown}: {open.join(", ")}</p>}
     </div>
   );
