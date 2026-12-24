@@ -1,4 +1,15 @@
 {
+ "antigua-aduana": {
+  "src": "/photos/antigua-aduana.webp",
+  "author": "Lex.mercurio",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Antigua_Aduana_1.JPG",
+  "alt_es": "Antigua Aduana",
+  "alt_en": "Antigua Aduana",
+  "width": 1280,
+  "height": 850
+ },
  "baldi-hot-springs": {
   "src": "/photos/baldi-hot-springs.webp",
   "author": "Sandra Cohen-Rose and   Colin Rose from Montreal, Canada",
@@ -32,6 +43,17 @@
   "width": 1280,
   "height": 960
  },
+ "bosque-eterno-de-los-ninos-bajo-del-tigre": {
+  "src": "/photos/bosque-eterno-de-los-ninos-bajo-del-tigre.webp",
+  "author": "Cephas",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Reserva_Bajo_del_Tigre_12.jpg",
+  "alt_es": "Bajo del Tigre, Bosque Eterno de los Niños",
+  "alt_en": "Bajo del Tigre, Bosque Eterno de los Niños",
+  "width": 1280,
+  "height": 853
+ },
  "cano-negro": {
   "src": "/photos/cano-negro.webp",
   "author": "Hans Hillewaert",
@@ -40,6 +62,50 @@
   "page_url": "https://commons.wikimedia.org/wiki/File:Basiliscus_plumifrons_(Ca%C3%B1o_Negra)_mirror.jpg",
   "alt_es": "Basilisco verde en Caño Negro",
   "alt_en": "Plumed basilisk at Caño Negro",
+  "width": 1280,
+  "height": 960
+ },
+ "casa-de-la-cultura-alfredo-gonzalez-flores": {
+  "src": "/photos/casa-de-la-cultura-alfredo-gonzalez-flores.webp",
+  "author": "Rquesada",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Casa_de_la_Cultura_de_Heredia.jpg",
+  "alt_es": "Casa de la Cultura Alfredo González Flores",
+  "alt_en": "Casa de la Cultura Alfredo González Flores",
+  "width": 1280,
+  "height": 960
+ },
+ "casa-jimenez-de-la-guardia": {
+  "src": "/photos/casa-jimenez-de-la-guardia.webp",
+  "author": "Everjean",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Casa_Jimenez_de_la_Guardia._San_Jose._Costa_Rica.jpg",
+  "alt_es": "Casa Jiménez de La Guardia",
+  "alt_en": "Casa Jiménez de La Guardia",
+  "width": 1024,
+  "height": 687
+ },
+ "catarata-del-toro": {
+  "src": "/photos/catarata-del-toro.webp",
+  "author": "Steve Jurvetson",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Catarata_del_Toro._Waterfall._Costa_Rica.jpg",
+  "alt_es": "Catarata del Toro",
+  "alt_en": "Catarata del Toro",
+  "width": 1280,
+  "height": 929
+ },
+ "catarata-el-pavon": {
+  "src": "/photos/catarata-el-pavon.webp",
+  "author": "Denyi Rodríguez",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Cascada_Pavon_-_panoramio.jpg",
+  "alt_es": "Catarata El Pavón",
+  "alt_en": "Catarata El Pavón",
   "width": 1280,
   "height": 960
  },
@@ -53,6 +119,39 @@
   "alt_en": "Catarata La Fortuna",
   "width": 1280,
   "height": 850
+ },
+ "catarata-la-paz": {
+  "src": "/photos/catarata-la-paz.webp",
+  "author": "Raymond M. Coveney, …",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Catarata_la_Paz_-_panoramio.jpg",
+  "alt_es": "Catarata La Paz",
+  "alt_en": "Catarata La Paz",
+  "width": 1280,
+  "height": 834
+ },
+ "catarata-nakuro": {
+  "src": "/photos/catarata-nakuro.webp",
+  "author": "Rihmarti",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Catarata_nakuro.jpg",
+  "alt_es": "Catarata Nakuro",
+  "alt_en": "Catarata Nakuro",
+  "width": 1280,
+  "height": 1707
+ },
+ "catarata-paolita": {
+  "src": "/photos/catarata-paolita.webp",
+  "author": "Rihmarti",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Catarata_Paolita.jpg",
+  "alt_es": "Catarata Paolita",
+  "alt_en": "Catarata Paolita",
+  "width": 920,
+  "height": 1262
  },
  "catarata-rio-celeste": {
   "src": "/photos/catarata-rio-celeste.webp",
@@ -76,6 +175,105 @@
   "width": 1280,
   "height": 960
  },
+ "cataratas-nauyaca": {
+  "src": "/photos/cataratas-nauyaca.webp",
+  "author": "Matthias Bethke",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:2006-08-12_Nauyaca_Waterfalls-Cataratas_Nauyaca_(Costa_Rica).jpg",
+  "alt_es": "Cataratas Nauyaca",
+  "alt_en": "Cataratas Nauyaca",
+  "width": 1280,
+  "height": 851
+ },
+ "catedral-de-la-inmaculada-concepcion-de-maria": {
+  "src": "/photos/catedral-de-la-inmaculada-concepcion-de-maria.webp",
+  "author": "Emw",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Iglesia_Inmaculada_Concepcion_de_Maria,_Liberia,_Costa_Rica.JPG",
+  "alt_es": "Catedral de La Inmaculada Concepción de María",
+  "alt_en": "Catedral de La Inmaculada Concepción de María",
+  "width": 1280,
+  "height": 960
+ },
+ "catedral-de-nuestra-senora-del-pilar": {
+  "src": "/photos/catedral-de-nuestra-senora-del-pilar.webp",
+  "author": "Padre Sixto",
+  "license": "Public domain",
+  "license_url": "https://commons.wikimedia.org/wiki/File:Catedral,_Alajuela.JPG",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Catedral,_Alajuela.JPG",
+  "alt_es": "Catedral de Nuestra Señora del Pilar",
+  "alt_en": "Catedral de Nuestra Señora del Pilar",
+  "width": 640,
+  "height": 480
+ },
+ "catedral-del-sagrado-corazon-de-jesus": {
+  "src": "/photos/catedral-del-sagrado-corazon-de-jesus.webp",
+  "author": "Andrés Berrocal Soto",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Iglesia_Parroquial_de_Puntarenas_-_panoramio.jpg",
+  "alt_es": "Catedral del Sagrado Corazón de Jesús",
+  "alt_en": "Catedral del Sagrado Corazón de Jesús",
+  "width": 1280,
+  "height": 960
+ },
+ "catedral-metropolitana-santuario-nacional-san-jose": {
+  "src": "/photos/catedral-metropolitana-santuario-nacional-san-jose.webp",
+  "author": "Andy Rusch",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Metropolitan_Cathedral_in_San_Jose,_Costa_Rica.jpg",
+  "alt_es": "Catedral Metropolitana Santuario Nacional San José",
+  "alt_en": "Catedral Metropolitana Santuario Nacional San José",
+  "width": 1280,
+  "height": 853
+ },
+ "centro-costarricense-de-ciencia-y-cultura": {
+  "src": "/photos/centro-costarricense-de-ciencia-y-cultura.webp",
+  "author": "Antonio.solera",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Museo_de_los_Ni%C3%B1os,_San_Jos%C3%A9,_Costa_Rica.JPG",
+  "alt_es": "Centro Costarricense de Ciencia y Cultura",
+  "alt_en": "Centro Costarricense de Ciencia y Cultura",
+  "width": 1279,
+  "height": 935
+ },
+ "cerro-asuncion": {
+  "src": "/photos/cerro-asuncion.webp",
+  "author": "Gatobarato",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Cerro_Asuncion_Costa_Rica.jpg",
+  "alt_es": "Cerro Asunción",
+  "alt_en": "Cerro Asunción",
+  "width": 960,
+  "height": 640
+ },
+ "cerro-caraigres": {
+  "src": "/photos/cerro-caraigres.webp",
+  "author": "Rodtico21",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Cerro_Caraigres._Costa_Rica.JPG",
+  "alt_es": "Cerro Caraigres",
+  "alt_en": "Cerro Caraigres",
+  "width": 640,
+  "height": 480
+ },
+ "cerro-chato": {
+  "src": "/photos/cerro-chato.webp",
+  "author": "Lars0001",
+  "license": "Public domain",
+  "license_url": "https://commons.wikimedia.org/wiki/File:Cerro_chato_crater_lake.JPG",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Cerro_chato_crater_lake.JPG",
+  "alt_es": "La laguna en el cráter del Cerro Chato",
+  "alt_en": "The crater lake on Cerro Chato",
+  "width": 1280,
+  "height": 857
+ },
  "cerro-chirripo": {
   "src": "/photos/cerro-chirripo.webp",
   "author": "Cephas",
@@ -98,6 +296,94 @@
   "width": 1280,
   "height": 960
  },
+ "cerro-espiritu-santo": {
+  "src": "/photos/cerro-espiritu-santo.webp",
+  "author": "Bobjgalindo",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Ruinas_Cerro_Esp%C3%ADritu_Santo_Costa_Rica.jpg",
+  "alt_es": "Cerro Espíritu Santo",
+  "alt_en": "Cerro Espíritu Santo",
+  "width": 960,
+  "height": 540
+ },
+ "cerro-tortuguero": {
+  "src": "/photos/cerro-tortuguero.webp",
+  "author": "The Casual Tellurian",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Cerro_Tortuguero.jpg",
+  "alt_es": "Cerro Tortuguero",
+  "alt_en": "Cerro Tortuguero",
+  "width": 1280,
+  "height": 960
+ },
+ "cerro-turrubares": {
+  "src": "/photos/cerro-turrubares.webp",
+  "author": "Csavil",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Cerro_Turrubares.png",
+  "alt_es": "Cerro Turrubares",
+  "alt_en": "Cerro Turrubares",
+  "width": 942,
+  "height": 512
+ },
+ "cerro-ventisqueros": {
+  "src": "/photos/cerro-ventisqueros.webp",
+  "author": "Natemodelo82",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Cerro_Ventisqueros.JPG",
+  "alt_es": "Cerro Ventisqueros",
+  "alt_en": "Cerro Ventisqueros",
+  "width": 1280,
+  "height": 721
+ },
+ "cerro-zurqui": {
+  "src": "/photos/cerro-zurqui.webp",
+  "author": "Victor Quirós A",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Cerro_Zurqu%C3%AD,_San_Isidro_de_Heredia.jpg",
+  "alt_es": "Cerro Zurquí",
+  "alt_en": "Cerro Zurquí",
+  "width": 1280,
+  "height": 960
+ },
+ "crater-diego-de-la-haya": {
+  "src": "/photos/crater-diego-de-la-haya.webp",
+  "author": "Bernard Gagnon",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Cr%C3%A1ter_DIego_de_la_Haya_02.jpg",
+  "alt_es": "Cráter Diego de La Haya",
+  "alt_en": "Cráter Diego de La Haya",
+  "width": 1280,
+  "height": 853
+ },
+ "cruz-de-alajuelita": {
+  "src": "/photos/cruz-de-alajuelita.webp",
+  "author": "Peloy (Allan H.M.)",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:La_cruz_de_Alajuelita,_San_Jos%C3%A9,_Costa_Rica._-_panoramio.jpg",
+  "alt_es": "Cruz de Alajuelita",
+  "alt_en": "Cruz de Alajuelita",
+  "width": 1280,
+  "height": 960
+ },
+ "esferas-de-piedra": {
+  "src": "/photos/esferas-de-piedra.webp",
+  "author": "Mariordo (Mario Roberto Durán Ortiz)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Diquis_Stone_Spheres_Museo_Nacional_CRI_01_2020_1903.jpg",
+  "alt_es": "Esfera de piedra en el jardín del Museo Nacional",
+  "alt_en": "Stone sphere in the garden of the National Museum",
+  "width": 1280,
+  "height": 853
+ },
  "humedal-terraba-sierpe": {
   "src": "/photos/humedal-terraba-sierpe.webp",
   "author": "Haakon S. Krohn",
@@ -111,7 +397,7 @@
  },
  "iglesia-de-nuestra-senora-de-las-mercedes-grecia": {
   "src": "/photos/iglesia-de-nuestra-senora-de-las-mercedes-grecia.webp",
-  "author": "belemita@gmail.com",
+  "author": "belemita",
   "license": "CC BY 3.0",
   "license_url": "https://creativecommons.org/licenses/by/3.0",
   "page_url": "https://commons.wikimedia.org/wiki/File:Metallic_church_-_panoramio.jpg",
@@ -142,6 +428,50 @@
   "width": 1280,
   "height": 1707
  },
+ "iglesia-evangelica-luterana-de-costa-rica-de-habla-alemana": {
+  "src": "/photos/iglesia-evangelica-luterana-de-costa-rica-de-habla-alemana.webp",
+  "author": "Geogast",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Evangelisch-Lutherische_Kirche_in_Costa_Rica_%E2%80%A2_au%C3%9Fen_%E2%80%A2_2.jpg",
+  "alt_es": "Iglesia Evangélica Luterana de Costa Rica de Habla Alemana",
+  "alt_en": "Iglesia Evangélica Luterana de Costa Rica de Habla Alemana",
+  "width": 1280,
+  "height": 960
+ },
+ "iglesia-nuestra-senora-del-rosario": {
+  "src": "/photos/iglesia-nuestra-senora-del-rosario.webp",
+  "author": "Rubýñ",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Nuestra_Se%C3%B1ora_del_Rosario,_Laguna,_Zarcero,_CR.jpg",
+  "alt_es": "Iglesia Nuestra Señora del Rosario",
+  "alt_en": "Iglesia Nuestra Señora del Rosario",
+  "width": 1280,
+  "height": 960
+ },
+ "isla-bolanos": {
+  "src": "/photos/isla-bolanos.webp",
+  "author": "Guanacaste",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Bahia_Salinas-Guanacaste.JPG",
+  "alt_es": "Bahía Salinas, Guanacaste",
+  "alt_en": "Salinas Bay, Guanacaste",
+  "width": 1280,
+  "height": 960
+ },
+ "isla-de-chira": {
+  "src": "/photos/isla-de-chira.webp",
+  "author": "Bryan Fallas",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Isla_de_Chira.jpg",
+  "alt_es": "Isla de Chira",
+  "alt_en": "Isla de Chira",
+  "width": 1200,
+  "height": 800
+ },
  "isla-tortuga": {
   "src": "/photos/isla-tortuga.webp",
   "author": "Javier Losa",
@@ -153,6 +483,17 @@
   "width": 1280,
   "height": 960
  },
+ "isla-uvita": {
+  "src": "/photos/isla-uvita.webp",
+  "author": "Roger",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Isla_Uvita._Lim%C3%B3n._Costa_Rica.jpg",
+  "alt_es": "Isla Uvita",
+  "alt_en": "Isla Uvita",
+  "width": 900,
+  "height": 527
+ },
  "jardin-botanico-lankester": {
   "src": "/photos/jardin-botanico-lankester.webp",
   "author": "Laura Rodriguez, Universidad de Costa Rica",
@@ -161,6 +502,39 @@
   "page_url": "https://commons.wikimedia.org/wiki/File:RS244384_DSC_9131.jpg",
   "alt_es": "Jardín Botánico Lankester",
   "alt_en": "Jardín Botánico Lankester",
+  "width": 1280,
+  "height": 853
+ },
+ "jardin-japones": {
+  "src": "/photos/jardin-japones.webp",
+  "author": "Rodtico21",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Jard%C3%ADn_japon%C3%A9s._Jard%C3%ADn_Bot%C3%A1nico_Lancaster._Costa_Rica.jpg",
+  "alt_es": "Jardín Japonés",
+  "alt_en": "Jardín Japonés",
+  "width": 1280,
+  "height": 811
+ },
+ "la-casa-del-sonador-dreamer-s-house": {
+  "src": "/photos/la-casa-del-sonador-dreamer-s-house.webp",
+  "author": "Peloy (Allan H.M.)",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Casa_de_Artesan%C3%ADas,_Cach%C3%AD,_Cartago,_Costa_Rica_-_panoramio.jpg",
+  "alt_es": "La Casa del Soñador (Dreamer's House)",
+  "alt_en": "La Casa del Soñador (Dreamer's House)",
+  "width": 1280,
+  "height": 960
+ },
+ "laguna-botos": {
+  "src": "/photos/laguna-botos.webp",
+  "author": "ElmerGuevara",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Laguna_Botos_Costa_Rica..JPG",
+  "alt_es": "Laguna Botos",
+  "alt_en": "Laguna Botos",
   "width": 1280,
   "height": 853
  },
@@ -175,6 +549,28 @@
   "width": 1280,
   "height": 960
  },
+ "manzanillo": {
+  "src": "/photos/manzanillo.webp",
+  "author": "Manuel Velazquez",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:PLAYA_EN_MANZANILLO_-_panoramio.jpg",
+  "alt_es": "Manzanillo",
+  "alt_en": "Manzanillo",
+  "width": 1280,
+  "height": 850
+ },
+ "mirador-colada": {
+  "src": "/photos/mirador-colada.webp",
+  "author": "Peloy (Allan H.M.)",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Parque_Nacional_Volc%C3%A1n_Arenal._-_panoramio.jpg",
+  "alt_es": "El volcán Arenal visto desde el parque nacional",
+  "alt_en": "Arenal Volcano seen from the national park",
+  "width": 1280,
+  "height": 960
+ },
  "mirador-de-orosi": {
   "src": "/photos/mirador-de-orosi.webp",
   "author": "Krause Kelsen",
@@ -185,6 +581,28 @@
   "alt_en": "Mirador de Orosi",
   "width": 1280,
   "height": 960
+ },
+ "mirador-jaguar-plataforma": {
+  "src": "/photos/mirador-jaguar-plataforma.webp",
+  "author": "Rihmarti",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Mirador_Jaguar_plataforma.jpg",
+  "alt_es": "Mirador Jaguar Plataforma",
+  "alt_en": "Mirador Jaguar Plataforma",
+  "width": 1280,
+  "height": 1707
+ },
+ "mirador-la-punta": {
+  "src": "/photos/mirador-la-punta.webp",
+  "author": "Andrés Berrocal Soto",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:La_Punta,_Puntarenas_-_panoramio.jpg",
+  "alt_es": "Atardecer en La Punta, Puntarenas",
+  "alt_en": "Sunset at La Punta, Puntarenas",
+  "width": 1280,
+  "height": 1714
  },
  "monte-de-la-cruz": {
   "src": "/photos/monte-de-la-cruz.webp",
@@ -197,6 +615,28 @@
   "width": 1280,
   "height": 960
  },
+ "monteverde": {
+  "src": "/photos/monteverde.webp",
+  "author": "Cephas",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Monteverde_Reserve_Costa_Rica_18.jpg",
+  "alt_es": "Monteverde",
+  "alt_en": "Monteverde",
+  "width": 1280,
+  "height": 853
+ },
+ "monumento-nacional": {
+  "src": "/photos/monumento-nacional.webp",
+  "author": "Mariordo (Mario Roberto Durán Ortiz)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Monumento_Nacional_de_Costa_Rica_SJO_01_2020_4050.jpg",
+  "alt_es": "Monumento Nacional",
+  "alt_en": "Monumento Nacional",
+  "width": 1280,
+  "height": 853
+ },
  "monumento-nacional-guayabo": {
   "src": "/photos/monumento-nacional-guayabo.webp",
   "author": "M. Schäfer",
@@ -207,6 +647,50 @@
   "alt_en": "Monumento Nacional Guayabo",
   "width": 1280,
   "height": 859
+ },
+ "museo-de-arte-costarricense": {
+  "src": "/photos/museo-de-arte-costarricense.webp",
+  "author": "Rodtico21",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Museo_de_Arte_Costarricense.jpg",
+  "alt_es": "Museo de Arte Costarricense",
+  "alt_en": "Museo de Arte Costarricense",
+  "width": 1280,
+  "height": 960
+ },
+ "museo-de-arte-y-diseno-contemporaneo": {
+  "src": "/photos/museo-de-arte-y-diseno-contemporaneo.webp",
+  "author": "Pequeño mar",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Museo_de_Arte_y_Dise%C3%B1o_Contempor%C3%A1neo.jpg",
+  "alt_es": "Museo de Arte y Diseño Contemporáneo",
+  "alt_en": "Museo de Arte y Diseño Contemporáneo",
+  "width": 1280,
+  "height": 722
+ },
+ "museo-de-cultura-popular": {
+  "src": "/photos/museo-de-cultura-popular.webp",
+  "author": "Rquesada",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Museo_de_Cultura_Popular.JPG",
+  "alt_es": "Museo de Cultura Popular",
+  "alt_en": "Museo de Cultura Popular",
+  "width": 1280,
+  "height": 960
+ },
+ "museo-de-las-esferas": {
+  "src": "/photos/museo-de-las-esferas.webp",
+  "author": "Diego Padilla Durán y Mariordo (Mario Roberto Durán Ortiz)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Vasijas_de_Ceramica_Museo_Finca_6_CR_12_2020.jpg",
+  "alt_es": "Vasijas de cerámica en el museo de Finca 6",
+  "alt_en": "Ceramic pots in the Finca 6 museum",
+  "width": 1280,
+  "height": 853
  },
  "museo-de-los-ninos": {
   "src": "/photos/museo-de-los-ninos.webp",
@@ -219,6 +703,17 @@
   "width": 1279,
   "height": 935
  },
+ "museo-del-jade-y-la-cultura-precolombina": {
+  "src": "/photos/museo-del-jade-y-la-cultura-precolombina.webp",
+  "author": "Abel Christian Apaza Amanqui",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Museo_del_Jade_y_de_la_Cultura_Precolombina,_Costa_Rica.jpg",
+  "alt_es": "Museo del Jade y la Cultura Precolombina",
+  "alt_en": "Museo del Jade y la Cultura Precolombina",
+  "width": 1280,
+  "height": 960
+ },
  "museo-del-oro-precolombino": {
   "src": "/photos/museo-del-oro-precolombino.webp",
   "author": "Mariordo (Mario Roberto Durán Ortiz)",
@@ -229,6 +724,28 @@
   "alt_en": "Museo del Oro Precolombino",
   "width": 1280,
   "height": 853
+ },
+ "museo-ferroviario": {
+  "src": "/photos/museo-ferroviario.webp",
+  "author": "Alexbarbershop",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Atenas_Railway_Station_(Reportedly_now_a_Museum),_Near_Rio_Grande_Gorge_%26_Route_27,_Alajuela_Province,_Costa_Rica_(2).jpg",
+  "alt_es": "Andén y línea del tren en la estación de Atenas",
+  "alt_en": "Platform and track at the Atenas station",
+  "width": 768,
+  "height": 1024
+ },
+ "museo-leone-de-ujarras": {
+  "src": "/photos/museo-leone-de-ujarras.webp",
+  "author": "Museo Leone de Ujarras",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Museo_Leone_de_Ujarras_Paraiso_Costa_Rica.JPG",
+  "alt_es": "Museo Leone de Ujarrás",
+  "alt_en": "Museo Leone de Ujarrás",
+  "width": 1280,
+  "height": 960
  },
  "museo-nacional-de-costa-rica": {
   "src": "/photos/museo-nacional-de-costa-rica.webp",
@@ -241,6 +758,28 @@
   "width": 1280,
   "height": 1024
  },
+ "museo-regional-de-san-ramon": {
+  "src": "/photos/museo-regional-de-san-ramon.webp",
+  "author": "Bernard Gagnon",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Museo_Regional_de_San_Ram%C3%B3n_01.jpg",
+  "alt_es": "Museo Regional de San Ramón",
+  "alt_en": "Museo Regional de San Ramón",
+  "width": 1280,
+  "height": 722
+ },
+ "parque-de-diversiones": {
+  "src": "/photos/parque-de-diversiones.webp",
+  "author": "Rubýñ",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Calle_con_Paraguas_en_el_Parque_de_Diversiones,_CR.jpg",
+  "alt_es": "Calle con paraguas en el Parque de Diversiones",
+  "alt_en": "Umbrella street in Parque de Diversiones",
+  "width": 1280,
+  "height": 960
+ },
  "parque-francisco-alvarado": {
   "src": "/photos/parque-francisco-alvarado.webp",
   "author": "Sirujs Enobs",
@@ -251,6 +790,17 @@
   "alt_en": "Parque Francisco Alvarado",
   "width": 1280,
   "height": 960
+ },
+ "parque-marino-del-pacifico": {
+  "src": "/photos/parque-marino-del-pacifico.webp",
+  "author": "Rodtico21",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Parque_Marino_del_Pac%C3%ADfico._Puntarenas._Costa_Rica.JPG",
+  "alt_es": "Parque Marino del Pacífico",
+  "alt_en": "Parque Marino del Pacífico",
+  "width": 640,
+  "height": 360
  },
  "parque-nacional-barra-honda": {
   "src": "/photos/parque-nacional-barra-honda.webp",
@@ -271,6 +821,17 @@
   "page_url": "https://commons.wikimedia.org/wiki/File:Braulio_Carrillo_National_Park_2.jpg",
   "alt_es": "Parque Nacional Braulio Carrillo",
   "alt_en": "Parque Nacional Braulio Carrillo",
+  "width": 1280,
+  "height": 960
+ },
+ "parque-nacional-cahuita": {
+  "src": "/photos/parque-nacional-cahuita.webp",
+  "author": "Pavel Kirillov from St.Petersburg, Russia",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:View_of_Cahuita_National_Park,_CR_(9901357883).jpg",
+  "alt_es": "Parque Nacional Cahuita",
+  "alt_en": "Parque Nacional Cahuita",
   "width": 1280,
   "height": 960
  },
@@ -295,6 +856,28 @@
   "alt_en": "Bare-throated tiger-heron in Corcovado",
   "width": 1280,
   "height": 960
+ },
+ "parque-nacional-isla-san-lucas": {
+  "src": "/photos/parque-nacional-isla-san-lucas.webp",
+  "author": "Rodtico21",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Isla_San_Lucas.JPG",
+  "alt_es": "La isla San Lucas vista desde el mar",
+  "alt_en": "San Lucas Island seen from the sea",
+  "width": 640,
+  "height": 480
+ },
+ "parque-nacional-la-cangreja": {
+  "src": "/photos/parque-nacional-la-cangreja.webp",
+  "author": "Ricardo Calvo Aguilar",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Nature_in_Costa_Rica.jpg",
+  "alt_es": "Parque Nacional la Cangreja",
+  "alt_en": "Parque Nacional la Cangreja",
+  "width": 1280,
+  "height": 644
  },
  "parque-nacional-los-quetzales": {
   "src": "/photos/parque-nacional-los-quetzales.webp",
@@ -329,6 +912,28 @@
   "width": 1280,
   "height": 853
  },
+ "parque-nacional-miravalles-jorge-manuel-dengo": {
+  "src": "/photos/parque-nacional-miravalles-jorge-manuel-dengo.webp",
+  "author": "William Melson (Smithsonian Institution)",
+  "license": "Public domain",
+  "license_url": "https://commons.wikimedia.org/wiki/File:Miravalles_volcano.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Miravalles_volcano.jpg",
+  "alt_es": "Parque Nacional Miravalles-Jorge Manuel Dengo",
+  "alt_en": "Parque Nacional Miravalles-Jorge Manuel Dengo",
+  "width": 640,
+  "height": 425
+ },
+ "parque-nacional-piedras-blancas": {
+  "src": "/photos/parque-nacional-piedras-blancas.webp",
+  "author": "Central Intelligence Agency",
+  "license": "Public domain",
+  "license_url": "https://commons.wikimedia.org/wiki/File:Rainforest_near_Golfito,_Costa_Rica.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Rainforest_near_Golfito,_Costa_Rica.jpg",
+  "alt_es": "Bosque lluvioso cerca de Golfito",
+  "alt_en": "Rainforest near Golfito",
+  "width": 1280,
+  "height": 960
+ },
  "parque-nacional-santa-rosa": {
   "src": "/photos/parque-nacional-santa-rosa.webp",
   "author": "Geoff Gallice",
@@ -351,6 +956,215 @@
   "width": 1280,
   "height": 853
  },
+ "parque-nacional-volcan-tenorio": {
+  "src": "/photos/parque-nacional-volcan-tenorio.webp",
+  "author": "Imatges, algunes lle…",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Rio_Celeste._Parc_natural_Volcan_Tenorio._Bijagua_de_Upala_-_panoramio_(1).jpg",
+  "alt_es": "Parque Nacional Volcán Tenorio",
+  "alt_en": "Parque Nacional Volcán Tenorio",
+  "width": 1280,
+  "height": 853
+ },
+ "parroquia-inmaculada-concepcion-de-maria": {
+  "src": "/photos/parroquia-inmaculada-concepcion-de-maria.webp",
+  "author": "Tillor87",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page_url": "https://commons.wikimedia.org/wiki/File:IglesiaLaInmaculadaHeredia.JPG",
+  "alt_es": "Parroquia Inmaculada Concepción de María",
+  "alt_en": "Parroquia Inmaculada Concepción de María",
+  "width": 1280,
+  "height": 960
+ },
+ "parroquia-inmaculada-concepcion-de-maria-zapote": {
+  "src": "/photos/parroquia-inmaculada-concepcion-de-maria-zapote.webp",
+  "author": "Ll1324",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Iglesia_Inmaculada_Concepci%C3%B3n_de_Mar%C3%ADa,_Zapote,_San_Jos%C3%A9,_Costa_Rica.jpg",
+  "alt_es": "Parroquia Inmaculada Concepción de María",
+  "alt_en": "Parroquia Inmaculada Concepción de María",
+  "width": 1280,
+  "height": 960
+ },
+ "parroquia-maria-auxiliadora-cartago": {
+  "src": "/photos/parroquia-maria-auxiliadora-cartago.webp",
+  "author": "Peloy (Allan H.M.)",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Parroquia_Mar%C3%ADa_Auxiliadora,_Cartago,_Costa_Rica_-_panoramio.jpg",
+  "alt_es": "Parroquia María Auxiliadora, Cartago",
+  "alt_en": "Parroquia María Auxiliadora, Cartago",
+  "width": 1280,
+  "height": 860
+ },
+ "parroquia-nuestra-senora-de-el-carmen": {
+  "src": "/photos/parroquia-nuestra-senora-de-el-carmen.webp",
+  "author": "Aleat88",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Iglesia_Carmen_SJO.jpg",
+  "alt_es": "Parroquia Nuestra Señora de El Carmen",
+  "alt_en": "Parroquia Nuestra Señora de El Carmen",
+  "width": 1280,
+  "height": 960
+ },
+ "parroquia-nuestra-senora-de-la-merced": {
+  "src": "/photos/parroquia-nuestra-senora-de-la-merced.webp",
+  "author": "Rodtico21",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Iglesia_de_la_Merced,_San_Jos%C3%A9,_Costa_Rica.jpg",
+  "alt_es": "Parroquia Nuestra Señora de La Merced",
+  "alt_en": "Parroquia Nuestra Señora de La Merced",
+  "width": 1280,
+  "height": 720
+ },
+ "parroquia-nuestra-senora-de-los-desamparados": {
+  "src": "/photos/parroquia-nuestra-senora-de-los-desamparados.webp",
+  "author": "No machine-readable author provided. ArquiWHAT assumed (based on copyright claim",
+  "license": "CC BY-SA 2.5",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "page_url": "https://commons.wikimedia.org/wiki/File:IglesiaDesamparados.JPG",
+  "alt_es": "Parroquia Nuestra Señora de los Desamparados",
+  "alt_en": "Parroquia Nuestra Señora de los Desamparados",
+  "width": 640,
+  "height": 480
+ },
+ "parroquia-nuestra-senora-del-carmen": {
+  "src": "/photos/parroquia-nuestra-senora-del-carmen.webp",
+  "author": "Juan Sibaja N.",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:IglesiaCarmen.jpg",
+  "alt_es": "Parroquia Nuestra Señora del Carmen",
+  "alt_en": "Parroquia Nuestra Señora del Carmen",
+  "width": 1024,
+  "height": 683
+ },
+ "parroquia-san-antonio-de-padua": {
+  "src": "/photos/parroquia-san-antonio-de-padua.webp",
+  "author": "Ll1324",
+  "license": "Public domain",
+  "license_url": "https://commons.wikimedia.org/wiki/File:Curridabat_Catedral_Iglesia_Catolica.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Curridabat_Catedral_Iglesia_Catolica.jpg",
+  "alt_es": "Parroquia San Antonio de Padua",
+  "alt_en": "Parroquia San Antonio de Padua",
+  "width": 1280,
+  "height": 1027
+ },
+ "parroquia-san-bartolome": {
+  "src": "/photos/parroquia-san-bartolome.webp",
+  "author": "Tillor87",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Barva_de_Heredia.JPG",
+  "alt_es": "Parroquia San Bartolomé",
+  "alt_en": "Parroquia San Bartolomé",
+  "width": 1280,
+  "height": 960
+ },
+ "parroquia-san-diego-de-alcala": {
+  "src": "/photos/parroquia-san-diego-de-alcala.webp",
+  "author": "Peloy (Allan H.M.)",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Diego,_Tres_R%C3%ADos,_Cartago,_Costa_Rica._-_panoramio.jpg",
+  "alt_es": "Parroquia San Diego de Alcalá",
+  "alt_en": "Parroquia San Diego de Alcalá",
+  "width": 1280,
+  "height": 960
+ },
+ "parroquia-san-isidro-labrador-heredia": {
+  "src": "/photos/parroquia-san-isidro-labrador-heredia.webp",
+  "author": "miguel montero",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Iglesia_San_Isidro_pintada_por_el_atardecer_-_panoramio.jpg",
+  "alt_es": "Parroquia San Isidro Labrador, Heredia",
+  "alt_en": "Parroquia San Isidro Labrador, Heredia",
+  "width": 1280,
+  "height": 964
+ },
+ "parroquia-san-juan-bosco": {
+  "src": "/photos/parroquia-san-juan-bosco.webp",
+  "author": "kajikawa",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Iglesia_La_Fortuna_-_panoramio.jpg",
+  "alt_es": "Parroquia San Juan Bosco",
+  "alt_en": "Parroquia San Juan Bosco",
+  "width": 1280,
+  "height": 960
+ },
+ "parroquia-san-marcos-evangelista": {
+  "src": "/photos/parroquia-san-marcos-evangelista.webp",
+  "author": "Jorge Arturo Villalo…",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Catedral_San_Marcos_de_Tarraz%C3%BA_-_panoramio.jpg",
+  "alt_es": "Parroquia San Marcos Evangelista",
+  "alt_en": "Parroquia San Marcos Evangelista",
+  "width": 1280,
+  "height": 719
+ },
+ "parroquia-san-rafael-arcangel": {
+  "src": "/photos/parroquia-san-rafael-arcangel.webp",
+  "author": "Mario Alberto Matamo…",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Rafael_y_Antigua_Iglesia_-_panoramio.jpg",
+  "alt_es": "Parroquia San Rafael Arcángel",
+  "alt_en": "Parroquia San Rafael Arcángel",
+  "width": 1280,
+  "height": 960
+ },
+ "parroquia-san-rafael-arcangel-san-rafael": {
+  "src": "/photos/parroquia-san-rafael-arcangel-san-rafael.webp",
+  "author": "Glenn M. Harden",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Iglesia_San_Rafael,_March_2009_-_panoramio.jpg",
+  "alt_es": "Parroquia San Rafael Arcángel",
+  "alt_en": "Parroquia San Rafael Arcángel",
+  "width": 1200,
+  "height": 1600
+ },
+ "parroquia-santo-cristo-de-esquipulas-de-la-agonia": {
+  "src": "/photos/parroquia-santo-cristo-de-esquipulas-de-la-agonia.webp",
+  "author": "LittleT889",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Iglesia_de_la_Agon%C3%ADa.jpg",
+  "alt_es": "Parroquia Santo Cristo de Esquipulas de La Agonía",
+  "alt_en": "Parroquia Santo Cristo de Esquipulas de La Agonía",
+  "width": 1280,
+  "height": 960
+ },
+ "pico-blanco": {
+  "src": "/photos/pico-blanco.webp",
+  "author": "Cperez110",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:PICO_BLANCO.png",
+  "alt_es": "Pico Blanco",
+  "alt_en": "Pico Blanco",
+  "width": 1280,
+  "height": 720
+ },
+ "playa-agujas": {
+  "src": "/photos/playa-agujas.webp",
+  "author": "Hiram Montiel Calder…",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Playa_Agujas-Jac%C3%B3_-_panoramio.jpg",
+  "alt_es": "Playa Agujas",
+  "alt_en": "Playa Agujas",
+  "width": 1024,
+  "height": 768
+ },
  "playa-avellanas": {
   "src": "/photos/playa-avellanas.webp",
   "author": "DanielaAvila26",
@@ -361,6 +1175,83 @@
   "alt_en": "Playa Avellanas",
   "width": 1280,
   "height": 957
+ },
+ "playa-banco": {
+  "src": "/photos/playa-banco.webp",
+  "author": "Froukjevd",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Beachview_in_Punta_Banco,_Costa_Rica.jpg",
+  "alt_es": "Playa Banco",
+  "alt_en": "Playa Banco",
+  "width": 640,
+  "height": 480
+ },
+ "playa-bejuco-parrita": {
+  "src": "/photos/playa-bejuco-parrita.webp",
+  "author": "Jorge Antonio Leoni de León",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Playa_Bejuco_Puntarenas_Costa_Rica_4806.JPG",
+  "alt_es": "Playa Bejuco",
+  "alt_en": "Playa Bejuco",
+  "width": 1280,
+  "height": 960
+ },
+ "playa-blanca-chomes": {
+  "src": "/photos/playa-blanca-chomes.webp",
+  "author": "Andrés Berrocal Soto",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Playa_Blanca,_Venegas._-_panoramio.jpg",
+  "alt_es": "Playa Blanca",
+  "alt_en": "Playa Blanca",
+  "width": 1280,
+  "height": 960
+ },
+ "playa-blanca-tarcoles": {
+  "src": "/photos/playa-blanca-tarcoles.webp",
+  "author": "kajikawa",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Playa_Blanca_-_Punta_Leona_-_panoramio.jpg",
+  "alt_es": "Playa Blanca",
+  "alt_en": "Playa Blanca",
+  "width": 1280,
+  "height": 960
+ },
+ "playa-boca-de-barranca": {
+  "src": "/photos/playa-boca-de-barranca.webp",
+  "author": "belemita",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Puntarenas_from_Hotel_Fiesta_-_panoramio.jpg",
+  "alt_es": "La costa vista desde un hotel en Puntarenas",
+  "alt_en": "The coast seen from a hotel in Puntarenas",
+  "width": 1280,
+  "height": 960
+ },
+ "playa-bonita": {
+  "src": "/photos/playa-bonita.webp",
+  "author": "Federico Mata",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Playa_Bonita_reef_-_panoramio.jpg",
+  "alt_es": "Playa Bonita",
+  "alt_en": "Playa Bonita",
+  "width": 640,
+  "height": 480
+ },
+ "playa-brasilito": {
+  "src": "/photos/playa-brasilito.webp",
+  "author": "Hiram Montiel Calder…",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Playa_Brasilito_-_panoramio.jpg",
+  "alt_es": "Playa Brasilito",
+  "alt_en": "Playa Brasilito",
+  "width": 1024,
+  "height": 768
  },
  "playa-carrillo": {
   "src": "/photos/playa-carrillo.webp",
@@ -373,6 +1264,72 @@
   "width": 1280,
   "height": 719
  },
+ "playa-conchal": {
+  "src": "/photos/playa-conchal.webp",
+  "author": "Haakon S. Krohn",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Playa_Conchal.jpg",
+  "alt_es": "Playa Conchal",
+  "alt_en": "Playa Conchal",
+  "width": 1280,
+  "height": 948
+ },
+ "playa-coyote": {
+  "src": "/photos/playa-coyote.webp",
+  "author": "SaschaBerner",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Punta_Coyote,_Playa_Coyote.jpg",
+  "alt_es": "Playa Coyote",
+  "alt_en": "Playa Coyote",
+  "width": 1280,
+  "height": 722
+ },
+ "playa-dominical": {
+  "src": "/photos/playa-dominical.webp",
+  "author": "Fky",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Playa_Dominical_(124938869).jpeg",
+  "alt_es": "Playa Dominical",
+  "alt_en": "Playa Dominical",
+  "width": 1280,
+  "height": 720
+ },
+ "playa-espadilla-sur": {
+  "src": "/photos/playa-espadilla-sur.webp",
+  "author": "Haakon S. Krohn",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Playa_Espadilla_Sur.jpg",
+  "alt_es": "Playa Espadilla Sur",
+  "alt_en": "Playa Espadilla Sur",
+  "width": 1280,
+  "height": 952
+ },
+ "playa-flamingo": {
+  "src": "/photos/playa-flamingo.webp",
+  "author": "Hiram Montiel Calder…",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Playa_Flamingo_-_panoramio.jpg",
+  "alt_es": "Playa Flamingo",
+  "alt_en": "Playa Flamingo",
+  "width": 1024,
+  "height": 768
+ },
+ "playa-gemelas": {
+  "src": "/photos/playa-gemelas.webp",
+  "author": "Guy Vaillancourt",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Manuel_Antonio_park_-_panoramio.jpg",
+  "alt_es": "Playa Gemelas",
+  "alt_en": "Playa Gemelas",
+  "width": 1280,
+  "height": 720
+ },
  "playa-grande": {
   "src": "/photos/playa-grande.webp",
   "author": "Panegyrics of Granovetter",
@@ -383,6 +1340,17 @@
   "alt_en": "Playa Grande",
   "width": 1280,
   "height": 835
+ },
+ "playa-hermosa": {
+  "src": "/photos/playa-hermosa.webp",
+  "author": "François Bianco",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Sunset_on_Playa_Hermosa_(15272800014).jpg",
+  "alt_es": "Playa Hermosa",
+  "alt_en": "Playa Hermosa",
+  "width": 1280,
+  "height": 853
  },
  "playa-hermosa-garabito": {
   "src": "/photos/playa-hermosa-garabito.webp",
@@ -395,6 +1363,39 @@
   "width": 1280,
   "height": 1707
  },
+ "playa-hermosa-guanacaste": {
+  "src": "/photos/playa-hermosa-guanacaste.webp",
+  "author": "Federico Mata",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Playa_Hermosa_-_panoramio_-_Federico_Mata.jpg",
+  "alt_es": "Playa Hermosa (Guanacaste)",
+  "alt_en": "Playa Hermosa (Guanacaste)",
+  "width": 640,
+  "height": 480
+ },
+ "playa-islita": {
+  "src": "/photos/playa-islita.webp",
+  "author": "kajikawa",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Guanacaste_Province,_Punta_Islita,_Costa_Rica_-_panoramio_(79).jpg",
+  "alt_es": "Playa Islita",
+  "alt_en": "Playa Islita",
+  "width": 1280,
+  "height": 956
+ },
+ "playa-jaco": {
+  "src": "/photos/playa-jaco.webp",
+  "author": "Pantar at Italian Wikipedia",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Playa_Jac%C3%B3.jpg",
+  "alt_es": "Playa Jacó",
+  "alt_en": "Playa Jacó",
+  "width": 1280,
+  "height": 720
+ },
  "playa-junquillal-santa-cruz": {
   "src": "/photos/playa-junquillal-santa-cruz.webp",
   "author": "Gaendalf",
@@ -405,6 +1406,83 @@
   "alt_en": "Playa Junquillal",
   "width": 1280,
   "height": 849
+ },
+ "playa-langosta": {
+  "src": "/photos/playa-langosta.webp",
+  "author": "Hiram Montiel Calder…",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Playa_Langosta_-_panoramio.jpg",
+  "alt_es": "Playa Langosta",
+  "alt_en": "Playa Langosta",
+  "width": 1024,
+  "height": 768
+ },
+ "playa-las-manchas": {
+  "src": "/photos/playa-las-manchas.webp",
+  "author": "Federico Mata",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Playa_Las_Manchas_-_panoramio_-_Federico_Mata.jpg",
+  "alt_es": "Playa Las Manchas",
+  "alt_en": "Playa Las Manchas",
+  "width": 640,
+  "height": 480
+ },
+ "playa-llorona": {
+  "src": "/photos/playa-llorona.webp",
+  "author": "No machine-readable author provided. MikeJ9919 assumed (based on copyright claim",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Playa_Llorona.JPG",
+  "alt_es": "Playa Llorona",
+  "alt_en": "Playa Llorona",
+  "width": 1280,
+  "height": 853
+ },
+ "playa-malpais": {
+  "src": "/photos/playa-malpais.webp",
+  "author": "Jose Reñazco",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Torre_de_piedras-Playa_Malpa%C3%ADs_Costa_Rica.jpg",
+  "alt_es": "Torre de piedras en Playa Malpaís",
+  "alt_en": "Stacked stones at Playa Malpaís",
+  "width": 1200,
+  "height": 1600
+ },
+ "playa-matapalo-sardinal": {
+  "src": "/photos/playa-matapalo-sardinal.webp",
+  "author": "Franklin Garcia",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Matapalo_Beach_(54459216).jpeg",
+  "alt_es": "Playa Matapalo",
+  "alt_en": "Playa Matapalo",
+  "width": 1280,
+  "height": 847
+ },
+ "playa-naranjo-paquera": {
+  "src": "/photos/playa-naranjo-paquera.webp",
+  "author": "Andrés Berrocal Soto",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Ferry_Playa_Naranjo_-_panoramio.jpg",
+  "alt_es": "Atardecer junto al ferry de Playa Naranjo",
+  "alt_en": "Dusk by the Playa Naranjo ferry",
+  "width": 1280,
+  "height": 956
+ },
+ "playa-negra-cahuita": {
+  "src": "/photos/playa-negra-cahuita.webp",
+  "author": "Jsfouche",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Playa_Negra,_Puerto_Viejo.jpg",
+  "alt_es": "Playa Negra",
+  "alt_en": "Playa Negra",
+  "width": 1280,
+  "height": 960
  },
  "playa-negra-guanacaste": {
   "src": "/photos/playa-negra-guanacaste.webp",
@@ -417,6 +1495,28 @@
   "width": 1280,
   "height": 960
  },
+ "playa-nosara": {
+  "src": "/photos/playa-nosara.webp",
+  "author": "Carlos Adampol Galindo",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Fisherman_playa_Nosara.jpg",
+  "alt_es": "Pescadores cargando una lancha en Playa Nosara",
+  "alt_en": "Fishermen carrying a boat at Playa Nosara",
+  "width": 1280,
+  "height": 854
+ },
+ "playa-organos": {
+  "src": "/photos/playa-organos.webp",
+  "author": "Rodtico21",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Playa_%C3%93rganos._Paquera._Costa_Rica.jpg",
+  "alt_es": "Playa Órganos",
+  "alt_en": "Playa Órganos",
+  "width": 1280,
+  "height": 720
+ },
  "playa-ostional": {
   "src": "/photos/playa-ostional.webp",
   "author": "Panegyrics of Granovetter",
@@ -428,6 +1528,39 @@
   "width": 1280,
   "height": 853
  },
+ "playa-pochote": {
+  "src": "/photos/playa-pochote.webp",
+  "author": "Andrés Berrocal Soto",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Playa_Pochote..._-_panoramio.jpg",
+  "alt_es": "Playa Pochote",
+  "alt_en": "Playa Pochote",
+  "width": 1280,
+  "height": 719
+ },
+ "playa-puerto-escondido": {
+  "src": "/photos/playa-puerto-escondido.webp",
+  "author": "Liuclucy008",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page_url": "https://commons.wikimedia.org/wiki/File:IMGbeachmanuelantonio.jpg",
+  "alt_es": "Playa Puerto Escondido",
+  "alt_en": "Playa Puerto Escondido",
+  "width": 1280,
+  "height": 1707
+ },
+ "playa-puntarenas": {
+  "src": "/photos/playa-puntarenas.webp",
+  "author": "Haakon S. Krohn",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Playa_Puntarenas.jpg",
+  "alt_es": "Playa Puntarenas",
+  "alt_en": "Playa Puntarenas",
+  "width": 1280,
+  "height": 795
+ },
  "playa-samara": {
   "src": "/photos/playa-samara.webp",
   "author": "Julián Monge-Nájera",
@@ -438,6 +1571,17 @@
   "alt_en": "Playa Sámara",
   "width": 1280,
   "height": 1020
+ },
+ "playa-san-miguel": {
+  "src": "/photos/playa-san-miguel.webp",
+  "author": "Normann Marxer",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Playa_San_Miguel_view_from_B.Kobelts_property_-_panoramio.jpg",
+  "alt_es": "Playa San Miguel",
+  "alt_en": "Playa San Miguel",
+  "width": 1280,
+  "height": 960
  },
  "playa-santa-teresa": {
   "src": "/photos/playa-santa-teresa.webp",
@@ -461,6 +1605,17 @@
   "width": 1280,
   "height": 853
  },
+ "playa-tambor": {
+  "src": "/photos/playa-tambor.webp",
+  "author": "Rodtico21",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Playa_Tambor._Costa_Rica_(9).jpg",
+  "alt_es": "Playa Tambor",
+  "alt_en": "Playa Tambor",
+  "width": 1280,
+  "height": 720
+ },
  "playa-ventanas-osa": {
   "src": "/photos/playa-ventanas-osa.webp",
   "author": "Los Paseos from Earth",
@@ -471,6 +1626,39 @@
   "alt_en": "Playa Ventanas",
   "width": 1280,
   "height": 852
+ },
+ "playas-del-coco": {
+  "src": "/photos/playas-del-coco.webp",
+  "author": "Kailash U",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Playas_Del_Coco_(260449839).jpeg",
+  "alt_es": "Playas del Coco",
+  "alt_en": "Playas del Coco",
+  "width": 1280,
+  "height": 646
+ },
+ "puente-de-piedra": {
+  "src": "/photos/puente-de-piedra.webp",
+  "author": "Marisa Batalla",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Puente_de_piedra_cr.jpg",
+  "alt_es": "Puente de Piedra",
+  "alt_en": "Puente de Piedra",
+  "width": 1024,
+  "height": 768
+ },
+ "puente-de-rio-tempisque-puente-la-amistad": {
+  "src": "/photos/puente-de-rio-tempisque-puente-la-amistad.webp",
+  "author": "Peloy (Allan H.M.)",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Puente_de_la_Amistad,_R%C3%ADo_Tempisque,_Guanacaste,_Costa_Rica._-_panoramio.jpg",
+  "alt_es": "Puente de Río Tempisque (Puente La Amistad)",
+  "alt_en": "Puente de Río Tempisque (Puente La Amistad)",
+  "width": 1280,
+  "height": 960
  },
  "puente-del-rio-tarcoles": {
   "src": "/photos/puente-del-rio-tarcoles.webp",
@@ -494,6 +1682,17 @@
   "width": 1280,
   "height": 850
  },
+ "refugio-de-vida-silvestre-barra-del-colorado": {
+  "src": "/photos/refugio-de-vida-silvestre-barra-del-colorado.webp",
+  "author": "Carlos Baquero",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Barra_del_Colorado_Waterway.jpg",
+  "alt_es": "Refugio de Vida Silvestre Barra del Colorado",
+  "alt_en": "Refugio de Vida Silvestre Barra del Colorado",
+  "width": 1280,
+  "height": 1280
+ },
  "refugio-de-vida-silvestre-curu": {
   "src": "/photos/refugio-de-vida-silvestre-curu.webp",
   "author": "Vlad Podvorny",
@@ -505,6 +1704,50 @@
   "width": 1280,
   "height": 853
  },
+ "refugio-de-vida-silvestre-la-tirimbina": {
+  "src": "/photos/refugio-de-vida-silvestre-la-tirimbina.webp",
+  "author": "Julián Monge-Nájera",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:La_Tirimbina,Sarapiqui,_Heredia,_Costa_Rica_04.jpg",
+  "alt_es": "Refugio de Vida Silvestre La Tirimbina",
+  "alt_en": "Refugio de Vida Silvestre La Tirimbina",
+  "width": 1280,
+  "height": 733
+ },
+ "refugio-de-vida-silvestre-playa-hermosa-punta-mala": {
+  "src": "/photos/refugio-de-vida-silvestre-playa-hermosa-punta-mala.webp",
+  "author": "Rodtico21",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Playa_Hermosa._Puntarenas._Costa_Rica_(3).JPG",
+  "alt_es": "Refugio de Vida Silvestre Playa Hermosa-Punta Mala",
+  "alt_en": "Refugio de Vida Silvestre Playa Hermosa-Punta Mala",
+  "width": 640,
+  "height": 360
+ },
+ "refugio-nacional-de-vida-silvestre-curi-cancha": {
+  "src": "/photos/refugio-nacional-de-vida-silvestre-curi-cancha.webp",
+  "author": "Cephas",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Curi_Cancha_10.jpg",
+  "alt_es": "Refugio Nacional de Vida Silvestre Curi-Cancha",
+  "alt_en": "Refugio Nacional de Vida Silvestre Curi-Cancha",
+  "width": 1280,
+  "height": 853
+ },
+ "represa-de-cachi": {
+  "src": "/photos/represa-de-cachi.webp",
+  "author": "Peloy (Allan H.M.)",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Represa_de_Cach%C3%AD,_Cartago,_Costa_Rica_-_panoramio.jpg",
+  "alt_es": "Represa de Cachí",
+  "alt_en": "Represa de Cachí",
+  "width": 1280,
+  "height": 960
+ },
  "reserva-biologica-isla-del-cano": {
   "src": "/photos/reserva-biologica-isla-del-cano.webp",
   "author": "Lukas Zangl",
@@ -513,6 +1756,17 @@
   "page_url": "https://commons.wikimedia.org/wiki/File:Ostracion_meleagris_458206058.jpg",
   "alt_es": "Pez cofre en Isla del Caño",
   "alt_en": "Boxfish at Caño Island",
+  "width": 1280,
+  "height": 853
+ },
+ "reserva-bosque-nuboso-santa-elena": {
+  "src": "/photos/reserva-bosque-nuboso-santa-elena.webp",
+  "author": "Cephas",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Santa_Elena_Reserve_03.jpg",
+  "alt_es": "Reserva Bosque Nuboso Santa Elena",
+  "alt_en": "Reserva Bosque Nuboso Santa Elena",
   "width": 1280,
   "height": 853
  },
@@ -538,6 +1792,17 @@
   "width": 1280,
   "height": 960
  },
+ "reserva-natural-absoluta-nicolas-wessberg": {
+  "src": "/photos/reserva-natural-absoluta-nicolas-wessberg.webp",
+  "author": "Wikipedro",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Reserva_natural_absoluta_Nicolas_Wessberg,_sentier_menant_vers_la_maison_des_garde_forestiers.jpg",
+  "alt_es": "Reserva Natural Absoluta Nicolas Wessberg",
+  "alt_en": "Reserva Natural Absoluta Nicolas Wessberg",
+  "width": 1280,
+  "height": 960
+ },
  "rio-celeste-tramo-de-tubing": {
   "src": "/photos/rio-celeste-tramo-de-tubing.webp",
   "author": "MongeNajera",
@@ -548,6 +1813,17 @@
   "alt_en": "Río Celeste, tramo de tubing",
   "width": 1280,
   "height": 960
+ },
+ "rio-pacuare": {
+  "src": "/photos/rio-pacuare.webp",
+  "author": "Grez",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Rio_Pacuare_Costa_Rica_002.JPG",
+  "alt_es": "Río Pacuare",
+  "alt_en": "Río Pacuare",
+  "width": 1280,
+  "height": 958
  },
  "rio-penas-blancas": {
   "src": "/photos/rio-penas-blancas.webp",
@@ -560,6 +1836,17 @@
   "width": 1280,
   "height": 1801
  },
+ "rio-sarapiqui": {
+  "src": "/photos/rio-sarapiqui.webp",
+  "author": "Victor Quirós A",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:R%C3%ADo_Sarapiqu%C3%AD.jpg",
+  "alt_es": "Río Sarapiquí",
+  "alt_en": "Río Sarapiquí",
+  "width": 1280,
+  "height": 853
+ },
  "rio-savegre": {
   "src": "/photos/rio-savegre.webp",
   "author": "Rodtico21",
@@ -570,6 +1857,17 @@
   "alt_en": "Río Savegre",
   "width": 1280,
   "height": 720
+ },
+ "ruinas-de-santiago-apostol": {
+  "src": "/photos/ruinas-de-santiago-apostol.webp",
+  "author": "kajikawa",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Ruinas_de_la_Iglesia_de_Santiago_Ap%C3%B3stol_-_panoramio_(1).jpg",
+  "alt_es": "Ruinas de Santiago Apóstol",
+  "alt_en": "Ruinas de Santiago Apóstol",
+  "width": 1280,
+  "height": 960
  },
  "ruinas-de-ujarras": {
   "src": "/photos/ruinas-de-ujarras.webp",
@@ -593,6 +1891,17 @@
   "width": 1280,
   "height": 852
  },
+ "sanatorio-dr-carlos-duran-cartin": {
+  "src": "/photos/sanatorio-dr-carlos-duran-cartin.webp",
+  "author": "Rodtico21",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Sanatorio_Duran_(3).JPG",
+  "alt_es": "Sanatorio Dr. Carlos Durán Cartín",
+  "alt_en": "Sanatorio Dr. Carlos Durán Cartín",
+  "width": 768,
+  "height": 576
+ },
  "sarchi": {
   "src": "/photos/sarchi.webp",
   "author": "The LEAF Project",
@@ -603,6 +1912,17 @@
   "alt_en": "Sarchí",
   "width": 1280,
   "height": 853
+ },
+ "selvatura-park": {
+  "src": "/photos/selvatura-park.webp",
+  "author": "Katherine Baumann",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Selvatura_Park_Suspension_Bridge.jpg",
+  "alt_es": "Selvatura Park",
+  "alt_en": "Selvatura Park",
+  "width": 1280,
+  "height": 1029
  },
  "sitio-museo-finca-6": {
   "src": "/photos/sitio-museo-finca-6.webp",
@@ -615,6 +1935,17 @@
   "width": 1280,
   "height": 853
  },
+ "teatro-melico-salazar": {
+  "src": "/photos/teatro-melico-salazar.webp",
+  "author": "Haakon S. Krohn",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Teatro_Popular_Melico_Salazar.jpg",
+  "alt_es": "Teatro Melico Salazar",
+  "alt_en": "Teatro Melico Salazar",
+  "width": 1280,
+  "height": 939
+ },
  "teatro-nacional-de-costa-rica": {
   "src": "/photos/teatro-nacional-de-costa-rica.webp",
   "author": "Richie Diesterheft\nderivative work: MrPanyGoff",
@@ -625,6 +1956,61 @@
   "alt_en": "Teatro Nacional de Costa Rica",
   "width": 1280,
   "height": 980
+ },
+ "teatro-variedades": {
+  "src": "/photos/teatro-variedades.webp",
+  "author": "Guanlong D.",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Teatro_Variedades_SJCR.jpg",
+  "alt_es": "Teatro Variedades",
+  "alt_en": "Teatro Variedades",
+  "width": 1280,
+  "height": 960
+ },
+ "treetopia-park": {
+  "src": "/photos/treetopia-park.webp",
+  "author": "Cephas",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Tenorio_volcano_02.jpg",
+  "alt_es": "Vista hacia el volcán Tenorio desde Monteverde",
+  "alt_en": "View toward Tenorio Volcano from Monteverde",
+  "width": 1280,
+  "height": 853
+ },
+ "valle-de-orosi": {
+  "src": "/photos/valle-de-orosi.webp",
+  "author": "Peloy (Allan H.M.)",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Valle_de_Orosi,_Cartago,_Costa_Rica_-_panoramio.jpg",
+  "alt_es": "Valle de Orosi",
+  "alt_en": "Valle de Orosi",
+  "width": 1280,
+  "height": 960
+ },
+ "veragua-rainforest-eco-adventure": {
+  "src": "/photos/veragua-rainforest-eco-adventure.webp",
+  "author": "Dr. Thomas Liptak",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Costa_Rica,_Lim%C3%B3n,_Veragua_Rainforest.jpg",
+  "alt_es": "Veragua Rainforest Eco-Adventure",
+  "alt_en": "Veragua Rainforest Eco-Adventure",
+  "width": 1280,
+  "height": 853
+ },
+ "vista-de-la-laguna-botos": {
+  "src": "/photos/vista-de-la-laguna-botos.webp",
+  "author": "belemita",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Volcano_-_panoramio_(14).jpg",
+  "alt_es": "Vísta de la Laguna Botos",
+  "alt_en": "Vísta de la Laguna Botos",
+  "width": 1280,
+  "height": 960
  },
  "volcan-arenal": {
   "src": "/photos/volcan-arenal.webp",
@@ -637,6 +2023,39 @@
   "width": 1280,
   "height": 853
  },
+ "volcan-barva": {
+  "src": "/photos/volcan-barva.webp",
+  "author": "MadriCR",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Volc%C3%A1n_Barva,_Costa_Rica.jpg",
+  "alt_es": "La laguna del volcán Barva",
+  "alt_en": "The lake on Barva Volcano",
+  "width": 1280,
+  "height": 960
+ },
+ "volcan-cacho-negro": {
+  "src": "/photos/volcan-cacho-negro.webp",
+  "author": "Victor Quirós A",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Volc%C3%A1n_Cacho_Negro.jpg",
+  "alt_es": "Volcán Cacho Negro",
+  "alt_en": "Volcán Cacho Negro",
+  "width": 1280,
+  "height": 854
+ },
+ "volcan-irazu": {
+  "src": "/photos/volcan-irazu.webp",
+  "author": "Manuel Velazquez",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:VOLCAN_IRAZU_AGOSTO_2010_(2)_-_panoramio.jpg",
+  "alt_es": "Volcán Irazú",
+  "alt_en": "Volcán Irazú",
+  "width": 1280,
+  "height": 850
+ },
  "volcan-miravalles": {
   "src": "/photos/volcan-miravalles.webp",
   "author": "Andrés Berrocal Soto",
@@ -647,6 +2066,28 @@
   "alt_en": "Volcán Miravalles",
   "width": 1280,
   "height": 960
+ },
+ "volcan-orosi": {
+  "src": "/photos/volcan-orosi.webp",
+  "author": "ErickWikiLoco",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Volc%C3%A1n_Oros%C3%AD.jpg",
+  "alt_es": "Volcán Orosí",
+  "alt_en": "Volcán Orosí",
+  "width": 1280,
+  "height": 719
+ },
+ "volcan-platanar": {
+  "src": "/photos/volcan-platanar.webp",
+  "author": "Green Mostaza",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Volc%C3%A1n_Platanar,_AA_2009.jpg",
+  "alt_es": "Volcán Platanar",
+  "alt_en": "Volcán Platanar",
+  "width": 1280,
+  "height": 908
  },
  "volcan-poas": {
   "src": "/photos/volcan-poas.webp",
@@ -669,5 +2110,27 @@
   "alt_en": "Mud pots at Rincón de la Vieja",
   "width": 1280,
   "height": 764
+ },
+ "volcan-tenorio": {
+  "src": "/photos/volcan-tenorio.webp",
+  "author": "Cindy Stine, USGS",
+  "license": "Public domain",
+  "license_url": "https://commons.wikimedia.org/wiki/File:Tenorio_volcano.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Tenorio_volcano.jpg",
+  "alt_es": "Volcán Tenorio",
+  "alt_en": "Volcán Tenorio",
+  "width": 640,
+  "height": 428
+ },
+ "volcan-turrialba": {
+  "src": "/photos/volcan-turrialba.webp",
+  "author": "Luis Manuel Madrigal Mena",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Volc%C3%A1n_Turrialba_desde_Santuario_Los_Quetzales.jpg",
+  "alt_es": "Volcán Turrialba",
+  "alt_en": "Volcán Turrialba",
+  "width": 1280,
+  "height": 851
  }
 }

@@ -15,6 +15,7 @@ for i, n in picks.items():
     src = f"{T}/{hashlib.sha1(c['title'].encode()).hexdigest()[:12]}.jpg"
     jobs.append([src, f"public/photos/{i}.webp"])
     out[i] = {"src": f"/photos/{i}.webp", **{k: c[k] for k in ("author", "license", "license_url", "page_url")}, "alt_es": es, "alt_en": en}
+    out[i]["author"] = c["author"].split("@")[0]  # some authors sign with an email address
 js = 'const s=require("sharp");Promise.all(JSON.parse(process.argv[1]).map(async([a,b])=>{const r=await s(a).rotate().webp({quality:78}).toFile(b);return[b,r.width,r.height]})).then(x=>console.log(JSON.stringify(x)))'
 for f, w, h in json.loads(subprocess.run(["node", "-e", js, json.dumps(jobs)], check=True, capture_output=True, text=True).stdout):
     out[os.path.basename(f)[:-5]].update(width=w, height=h)
