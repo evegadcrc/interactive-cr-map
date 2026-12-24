@@ -1,24 +1,24 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { CARDS, getPlace, inCategory, nearby, PLACES, toCard, type FullPlace } from "@/lib/places";
-import { CATEGORY_NAME, categoryFromSlug, categoryPath, DICT, HOT_SPRING_NOTICE, homePath, pagePath, placePath, STATIC_SLUG, SUBCATEGORY_NAME, WARNING_TEXT, type Lang } from "@/lib/i18n";
+import { byPicture, CARDS, getPlace, inCategory, nearby, PLACES, toCard, type FullPlace } from "@/lib/places";
+import { CATEGORY_NAME, categoryFromSlug, categoryPath, DICT, HOT_SPRING_NOTICE, homePath, pagePath, placePath, STATIC_SLUG, WARNING_SHORT, WARNING_TEXT, type Lang } from "@/lib/i18n";
 import { CATEGORIES, WARNINGS, type Category, type Source } from "@/lib/schema";
 import { SITE_URL } from "@/lib/site";
 import { meta } from "@/lib/seo";
-import { hasWater } from "@/lib/filter";
-import { Explorer } from "./explorer";
-import { Header, type View } from "./header";
+import { Explorer, type View } from "./explorer";
+import { Footer, Header } from "./header";
 import { TrackVisit } from "./track-visit";
-import { Actions, FeaturedSlot, Labels, Picture } from "./place-bits";
+import { openQuestions } from "@/lib/open-questions";
+import { Actions, Picture } from "./place-bits";
 
 const OTHER = { es: "en", en: "es" } as const;
 const TITLE: Record<Lang, Record<View, string>> = {
-  es: { map: "Lugares para visitar en Costa Rica: mapa de playas, cataratas y montañas", explore: "Fotos de lugares", discover: "Descubrir lugares en Costa Rica", favorites: "Lugares guardados" },
-  en: { map: "Places to visit in Costa Rica: map of beaches, waterfalls and mountains", explore: "Photos of places", discover: "Discover places in Costa Rica", favorites: "Saved places" },
+  es: { map: "Lugares para visitar en Costa Rica: mapa de playas, cataratas y montañas", explore: "Fotos de lugares en Costa Rica", discover: "Descubrir lugares en Costa Rica", favorites: "Lugares guardados" },
+  en: { map: "Places to visit in Costa Rica: map of beaches, waterfalls and mountains", explore: "Photos of places in Costa Rica", discover: "Discover places in Costa Rica", favorites: "Saved places" },
 };
-type Slug = "explore" | "discover" | "favorites";
-const slugView = (lang: Lang, slug: string) => (Object.entries(STATIC_SLUG[lang]) as [Slug, string][]).find(([, s]) => s === slug)?.[0];
+type Slug = Exclude<View, "map">;
+const slugView = (lang: Lang, slug: string) => (Object.entries(STATIC_SLUG[lang]) as [Slug | "credits", string][]).find(([, s]) => s === slug)?.[0];
 const find = (lang: Lang, category: string, id: string) => {
   const p = getPlace(id), c = categoryFromSlug(lang, category);
   return p && c === p.categories[0] ? p : null;
@@ -42,7 +42,7 @@ export function HomePage({ lang }: { lang: Lang }) {
 export const slugParams = (lang: Lang) => [...Object.values(STATIC_SLUG[lang]), ...CATEGORIES.map((c) => categoryPath(lang, c).split("/").pop()!)].map((category) => ({ category }));
 export function slugMeta(lang: Lang, slug: string): Metadata {
   const v = slugView(lang, slug);
-  if (v) return meta({ lang, title: `${TITLE[lang][v]} | ¿Adónde vamos?`, description: DICT[lang].tagline, paths: { es: pagePath("es", v), en: pagePath("en", v) } });
+  if (v) return meta({ lang, title: `${v === "credits" ? DICT[lang].credits : TITLE[lang][v]} | ¿Adónde vamos?`, description: DICT[lang].tagline, paths: { es: pagePath("es", v), en: pagePath("en", v) } });
   const c = categoryFromSlug(lang, slug);
   if (!c) return {};
   const n = inCategory(c).length, name = CATEGORY_NAME[lang][c];
@@ -54,6 +54,7 @@ export function slugMeta(lang: Lang, slug: string): Metadata {
 }
 export function SlugPage({ lang, slug }: { lang: Lang; slug: string }) {
   const v = slugView(lang, slug);
+  if (v === "credits") return <CreditsPage lang={lang} />;
   if (v) return <Explorer lang={lang} view={v} cards={CARDS} title={TITLE[lang][v]} />;
   const c = categoryFromSlug(lang, slug);
   if (!c) notFound();
@@ -61,32 +62,42 @@ export function SlugPage({ lang, slug }: { lang: Lang; slug: string }) {
 }
 
 function CategoryPage({ lang, category }: { lang: Lang; category: Category }) {
-  const t = DICT[lang], places = inCategory(category), name = CATEGORY_NAME[lang][category];
-  const provinces = [...new Set(places.map((p) => p.province))].sort((a, b) => a.localeCompare(b, "es"));
+  const t = DICT[lang], places = byPicture(inCategory(category)), name = CATEGORY_NAME[lang][category];
   return (<>
     <TrackVisit />
     <Header lang={lang} other={categoryPath(OTHER[lang], category)} />
-    <main className="mx-auto max-w-6xl px-4 pb-16">
+    <main className="mx-auto max-w-[1240px] px-5 min-[900px]:px-8">
       <Json data={{ "@context": "https://schema.org", "@type": "ItemList", name, itemListElement: places.map((p, i) => ({ "@type": "ListItem", position: i + 1, name: p.name, url: SITE_URL + placePath(lang, p) })) }} />
-      <h1 className="mt-8 text-4xl font-black min-[900px]:text-5xl">{lang === "es" ? `${name} en Costa Rica` : `${name} in Costa Rica`}</h1>
-      <p className="mt-3"><Link className="font-bold text-leaf underline underline-offset-4" href={`${homePath(lang)}?c=${category}`}>{lang === "es" ? "Ver en el mapa" : "See on the map"}</Link></p>
-      {provinces.map((pr) => (
-        <section key={pr} className="mt-10"><h2 className="border-b-4 border-sign pb-1 text-2xl font-black">{pr}</h2>
-          <ul className="mt-4 grid gap-6 min-[600px]:grid-cols-2 min-[900px]:grid-cols-3">{places.filter((p) => p.province === pr).map((p) => <li key={p.id}><Tile p={p} lang={lang} /></li>)}</ul></section>
-      ))}
-      <div className="mt-10"><FeaturedSlot lang={lang} /></div>
-      <nav className="mt-10 flex flex-wrap gap-x-5 gap-y-2">{CATEGORIES.filter((c) => c !== category).map((c) => <Link key={c} className="py-1 font-semibold underline" href={categoryPath(lang, c)}>{CATEGORY_NAME[lang][c]}</Link>)}</nav>
-      <p className="sr-only">{t.site}</p>
+      <div className="flex flex-wrap items-end justify-between gap-x-10 gap-y-3 pt-8 pb-8 min-[900px]:pt-16 min-[900px]:pb-12">
+        <h1 className="text-[40px] leading-none min-[900px]:text-[64px]"><span className="sr-only">{lang === "es" ? "Lugares en Costa Rica: " : "Places in Costa Rica: "}</span>{name}</h1>
+        <Link className="py-2 underline decoration-line underline-offset-8 hover:decoration-ink" href={`${homePath(lang)}?c=${category}`}>{t.goMap}</Link>
+      </div>
+      <Tiles places={places} lang={lang} />
     </main>
+    <Footer lang={lang} />
   </>);
 }
 
-function Tile({ p, lang }: { p: FullPlace; lang: Lang }) {
-  return (<Link href={placePath(lang, p)} className="group block">
-    <Picture card={toCard(p)} lang={lang} sizes="(min-width: 900px) 33vw, 100vw" className="aspect-[3/2] rounded-lg" />
-    <h3 className="mt-2 text-lg font-bold group-hover:underline">{p.name}</h3><p className="text-sm text-soft">{p.area}, {p.province}</p>
-    <p className="mt-1 text-[15px] leading-snug">{lang === "es" ? p.text_es : p.text_en}</p>
-  </Link>);
+function Tiles({ places, lang, row = false }: { places: FullPlace[]; lang: Lang; row?: boolean }) {
+  return <ul className={`${row ? "min-[900px]:grid-cols-4" : "min-[900px]:grid-cols-3"} grid grid-cols-2 gap-x-3 gap-y-7 min-[900px]:gap-x-6 min-[900px]:gap-y-12`}>{places.map((p) => <li key={p.id}><Link prefetch={false} href={placePath(lang, p)} className="zoom block">
+    <Picture card={toCard(p)} lang={lang} sizes="(min-width: 900px) 390px, 50vw" className="aspect-[4/5] rounded-2xl" />
+    <h3 className="mt-2.5 leading-snug tracking-normal">{p.name}</h3><p className="text-small text-soft">{p.province}</p>
+  </Link></li>)}</ul>;
+}
+
+function CreditsPage({ lang }: { lang: Lang }) {
+  return (<>
+    <Header lang={lang} other={pagePath(OTHER[lang], "credits")} />
+    <main className="mx-auto max-w-[760px] px-5 pt-8 min-[900px]:pt-16"><h1 className="mb-8 text-[40px] leading-none">{DICT[lang].credits}</h1>
+      <ul className="divide-y divide-line">{PLACES.filter((p) => p.photo).map((p) => <li key={p.id} className="flex flex-wrap justify-between gap-x-6 py-3"><Link href={placePath(lang, p)}>{p.name}</Link><PhotoCredit p={p} /></li>)}</ul>
+      <p className="mt-8 text-small text-soft">{DICT[lang].terrain}: <a className="underline decoration-line underline-offset-4 hover:decoration-ink" href="https://registry.opendata.aws/terrain-tiles/" target="_blank" rel="noopener">Terrain Tiles</a>, Mapzen, AWS.</p>
+    </main><Footer lang={lang} />
+  </>);
+}
+
+function PhotoCredit({ p }: { p: FullPlace }) {
+  const f = p.photo!, a = "underline decoration-line underline-offset-4 hover:decoration-ink";
+  return <span className="text-small text-soft"><a className={a} href={f.page_url} target="_blank" rel="noopener">{f.author}</a>, <a className={a} href={f.license_url} target="_blank" rel="noopener">{f.license}</a></span>;
 }
 
 /* Place */
@@ -101,26 +112,29 @@ export function placeMeta(lang: Lang, category: string, id: string): Metadata {
   });
 }
 
-function Cite({ s, lang }: { s: Source | null; lang: Lang }) {
-  if (!s) return null;
-  const t = DICT[lang];
-  return <span className="block text-xs text-soft">{t.source}: <a className="underline" href={s.url} target="_blank" rel="noopener">{s.name}</a>. {t.checked} {s.checked_on}{s.published ? `. ${t.published} ${s.published}` : ""}</span>;
+type Row = { label: string; text: string; warn?: boolean; note?: Source; source: Source };
+
+/** Only what is known. Everything else goes in one line under the list. */
+function facts(p: FullPlace, lang: Lang): Row[] {
+  const t = DICT[lang], rows: Row[] = [];
+  for (const k of WARNINGS) { const f = p.warnings[k]; if (f.source) rows.push({ label: WARNING_SHORT[lang][k], text: WARNING_TEXT[lang][k][f.value], warn: f.value === "yes", source: f.source }); }
+  rows.sort((a, b) => Number(b.warn) - Number(a.warn));
+  for (const k of ["price", "hours"] as const) { const f = p[k]; if (f) rows.push({ label: t[k], text: f[lang], source: f.source }); }
+  if (!p.price && p.free.source && p.free.value === "yes") rows.push({ label: t.price, text: t.free, source: p.free.source });
+  if (p.dogs.source) rows.push({ label: t.dogsWord, text: p.dogs.value === "welcome" ? t.dogsWelcome : t.dogsNo, note: p.dogs.value === "welcome" ? p.dogs.source : undefined, source: p.dogs.source });
+  if (p.kids.source) rows.push({ label: t.kids, text: t[p.kids.value], source: p.kids.source });
+  return rows;
 }
 
 export function PlacePage({ lang, category, id }: { lang: Lang; category: string; id: string }) {
   const p = find(lang, category, id);
   if (!p) notFound();
-  const t = DICT[lang], w = WARNING_TEXT[lang], card = toCard(p), main = p.categories[0];
-  const rows: [string, string, Source | null][] = [
-    ...WARNINGS.filter((k) => k !== "strong-currents" || hasWater(p.categories) || p.warnings[k].value !== "unknown").map((k) => [w[k][p.warnings[k].value], p.warnings[k].value, p.warnings[k].source] as [string, string, Source | null]),
-    [{ welcome: t.dogsWelcome, "not-allowed": t.dogsNo, unknown: t.dogsUnknown }[p.dogs.value], p.dogs.value, p.dogs.source],
-    [`${t.kids}: ${t[p.kids.value].toLowerCase()}`, p.kids.value, p.kids.source],
-    [`${t.free}: ${t[p.free.value].toLowerCase()}`, p.free.value, p.free.source],
-  ];
+  const t = DICT[lang], card = toCard(p), main = p.categories[0], rows = facts(p, lang), hot = p.categories.includes("hot-springs");
+  const open = [...openQuestions(card, lang), ...(!p.price && p.free.value !== "yes" ? [t.price.toLowerCase()] : []), ...(!p.hours ? [t.hours.toLowerCase()] : []), ...(p.kids.value === "unknown" ? [lang === "es" ? "si es para niños" : "good for kids"] : [])];
+  const sources = [...new Map([...(p.official_url ? [{ name: new URL(p.official_url).hostname.replace(/^www\./, ""), url: p.official_url, checked_on: "", published: null }] : []), ...rows.map((r) => r.source), ...p.subcategories.map((s) => s.source), ...(hot ? [HOT_SPRING_NOTICE.source] : []), ...p.links].map((s) => [s.url, s])).values()];
   return (<>
     <TrackVisit place={p.id} />
-    <Header lang={lang} other={placePath(OTHER[lang], p)} />
-    <main className="mx-auto max-w-5xl pb-16">
+    <main>
       <Json data={[{
         "@context": "https://schema.org", "@type": main === "beaches" ? "Beach" : main === "parks" ? "Park" : "TouristAttraction", name: p.name, ...(p.name_en && { alternateName: p.name_en }),
         description: lang === "es" ? p.text_es : p.text_en, url: SITE_URL + placePath(lang, p), geo: { "@type": "GeoCoordinates", latitude: p.lat, longitude: p.lon },
@@ -132,37 +146,39 @@ export function PlacePage({ lang, category, id }: { lang: Lang; category: string
           { "@type": "ListItem", position: 2, name: CATEGORY_NAME[lang][main], item: SITE_URL + categoryPath(lang, main) },
           { "@type": "ListItem", position: 3, name: p.name, item: SITE_URL + placePath(lang, p) }],
       }]} />
-      <Picture card={card} lang={lang} sizes="(min-width: 1024px) 1024px, 100vw" className="h-[42vh] min-h-64 min-[1024px]:mt-4 min-[1024px]:rounded-xl" eager credit />
-      <div className="grid gap-10 px-4 pt-6 min-[900px]:grid-cols-[1.2fr_1fr]">
+      <div className="relative">
+        <Header lang={lang} other={placePath(OTHER[lang], p)} over />
+        <Picture card={card} lang={lang} sizes="100vw" className="h-[58dvh] min-h-[340px] min-[900px]:h-[70dvh]" eager />
+        <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 h-44 bg-gradient-to-b from-ink/80 via-ink/68 via-35% to-transparent" />
+      </div>
+      <div className="mx-auto grid max-w-[1240px] gap-x-20 px-5 pt-8 min-[900px]:grid-cols-[1.15fr_1fr] min-[900px]:px-8 min-[900px]:pt-14">
         <div>
-          <Link href={categoryPath(lang, main)} className="inline-block py-1 font-bold text-leaf underline underline-offset-4">{CATEGORY_NAME[lang][main]}</Link>
-          <h1 className="mt-1 text-4xl leading-none font-black min-[900px]:text-5xl">{p.name}</h1>
-          <p className="mt-2 text-soft">{lang === "en" && p.name_en ? `${p.name_en}. ` : ""}{p.area}, {p.province}{card.approx ? `. ${t.approx}` : ""}</p>
-          <p className="mt-5 text-lg leading-relaxed">{lang === "es" ? p.text_es : p.text_en}</p>
-          <div className="mt-5"><Labels card={card} lang={lang} /></div>
-          <div className="mt-5"><Actions card={{ id: p.id, name: p.name, lat: p.lat, lon: p.lon, categories: p.categories }} lang={lang} /></div>
-          <p className="mt-3"><Link className="py-1 font-bold underline underline-offset-4" href={`${homePath(lang)}?p=${p.id}`}>{t.goMap}</Link></p>
-          {p.subcategories.length > 0 && <ul className="mt-5 flex flex-wrap gap-2 text-sm">{p.subcategories.map((s) => <li key={s.id} className="rounded border border-line bg-white px-2 py-1"><a href={s.source.url} title={s.source.name} target="_blank" rel="noopener">{SUBCATEGORY_NAME[lang][s.id]}</a></li>)}</ul>}
-          {p.videos.length > 0 && <section className="mt-8"><h2 className="text-xl font-black">{t.videos}</h2><ul className="mt-2 space-y-2">{p.videos.map((v) => <li key={v.url}><a className="underline" href={v.url} target="_blank" rel="noopener">{v.title}</a> <span className="text-sm text-soft">{v.author}, {v.platform}</span></li>)}</ul></section>}
-          {p.links.length > 0 && <section className="mt-8"><h2 className="text-xl font-black">{t.links}</h2><ul className="mt-2 space-y-2">{p.links.map((l) => <li key={l.url}><a className="underline" href={l.url} target="_blank" rel="noopener">{l.name}</a></li>)}</ul></section>}
+          <h1 className="text-[40px] leading-[1.02] min-[900px]:text-[64px]">{lang === "en" && p.name_en ? p.name_en : p.name}</h1>
+          <p className="mt-3 text-soft">{p.area.includes(p.province) ? p.area : `${p.area}, ${p.province}`}</p>
+          <p className="mt-6 max-w-[34em] text-[19px] leading-[1.55]">{lang === "es" ? p.text_es : p.text_en}</p>
+          <div className="mt-8"><Actions card={{ id: p.id, name: p.name, lat: p.lat, lon: p.lon, categories: p.categories }} lang={lang} />{card.approx && <p className="mt-3 text-small text-soft">{t.approx}</p>}</div>
         </div>
-        <section><h2 className="text-xl font-black">{t.before}</h2>
-          {p.categories.includes("hot-springs") && <div className="mt-3 rounded-lg bg-sign p-4"><p className="font-bold">{HOT_SPRING_NOTICE[lang]}</p><Cite s={HOT_SPRING_NOTICE.source} lang={lang} /></div>}
-          <dl className="mt-3 divide-y divide-line border-y border-line">
-            {(["price", "hours"] as const).map((k) => <div key={k} className="py-3"><dt className="font-bold">{t[k]}</dt><dd className={p[k] ? "" : "text-soft"}>{p[k]?.[lang] ?? t.unknown}<Cite s={p[k]?.source ?? null} lang={lang} /></dd></div>)}
-          </dl>
-          <ul className="divide-y divide-line">{rows.map(([label, value, source]) => <li key={label} className="py-3"><span className={value === "unknown" ? "text-soft" : "font-bold"}>{label}</span><Cite s={source} lang={lang} /></li>)}</ul>
-          <div className="mt-6"><FeaturedSlot lang={lang} /></div>
+        <section className="mt-14 min-[900px]:mt-3"><h2 className="text-title">{t.before}</h2>
+          {hot && <p className="mt-4 text-warn">{HOT_SPRING_NOTICE[lang]}</p>}
+          <dl className="mt-4 divide-y divide-line border-y border-line">{rows.map((r) => <div key={r.label} className="grid grid-cols-[7.5rem_1fr] gap-4 py-3.5"><dt className="text-soft first-letter:uppercase">{r.label}</dt><dd className={r.warn ? "font-medium text-warn" : ""}>{r.text}{r.note && <a className="block text-small text-soft underline decoration-line underline-offset-4" href={r.note.url} target="_blank" rel="noopener">{r.note.name}, {t.checked} {r.note.checked_on}</a>}</dd></div>)}</dl>
+          {open.length > 0 && <p className="mt-4 text-small text-soft">{t.unknown}: {open.join(", ")}.</p>}
+          <details className="mt-3 text-small"><summary className="py-2 underline decoration-line underline-offset-4 hover:decoration-ink">{t.sources}</summary>
+            <ul className="mt-2 space-y-2 text-soft">{sources.map((s) => <li key={s.url}><a className="text-ink underline decoration-line underline-offset-4" href={s.url} target="_blank" rel="noopener">{s.name}</a>{s.published ? `, ${t.published} ${s.published}` : ""}{s.checked_on ? `, ${t.checked} ${s.checked_on}` : ""}</li>)}
+              {p.photo && <li>{t.photoBy}: <PhotoCredit p={p} /></li>}</ul></details>
         </section>
       </div>
-      <section className="mt-12 px-4"><h2 className="text-2xl font-black">{t.nearby}</h2><ul className="mt-4 grid grid-cols-2 gap-4 min-[900px]:grid-cols-4">{nearby(p).map((q) => <li key={q.id}><Link href={placePath(lang, q)} className="group block"><Picture card={toCard(q)} lang={lang} sizes="(min-width: 900px) 25vw, 50vw" className="aspect-square rounded-lg" /><span className="mt-2 block leading-tight font-bold group-hover:underline">{q.name}</span></Link></li>)}</ul></section>
+      <section className="mx-auto max-w-[1240px] px-5 pt-20 min-[900px]:px-8 min-[900px]:pt-32"><div className="mb-6 flex items-baseline justify-between"><h2 className="text-title">{t.nearby}</h2><Link className="py-2 underline decoration-line underline-offset-8 hover:decoration-ink" href={`${homePath(lang)}?p=${p.id}`}>{t.goMap}</Link></div>
+        <Tiles places={nearby(p)} lang={lang} row />
+        <Link href={categoryPath(lang, main)} className="mt-12 inline-block py-2 underline decoration-line underline-offset-8 hover:decoration-ink">{t.all}: {CATEGORY_NAME[lang][main]}</Link>
+      </section>
     </main>
+    <Footer lang={lang} />
   </>);
 }
 
 export function NotFoundPage() {
-  return (<><Header lang="es" other={homePath("en")} /><main className="px-4 py-24 text-center">
-    <h1 className="text-3xl font-black">{DICT.es.notFound}</h1><Link className="mt-3 inline-block py-2 font-bold underline" href={homePath("es")}>{DICT.es.goMap}</Link>
-    <div lang="en" className="mt-10"><p className="text-xl font-bold">{DICT.en.notFound}</p><a className="mt-2 inline-block py-2 font-bold underline" href={homePath("en")}>{DICT.en.goMap}</a></div>
+  return (<><Header lang="es" other={homePath("en")} /><main className="px-5 py-32 text-center">
+    <h1 className="text-[40px] leading-none">{DICT.es.notFound}</h1><Link className="mt-4 inline-block py-2 underline underline-offset-8" href={homePath("es")}>{DICT.es.home}</Link>
+    <div lang="en" className="mt-12 text-soft"><p>{DICT.en.notFound}</p><a className="inline-block py-2 underline underline-offset-8" href={homePath("en")}>{DICT.en.home}</a></div>
   </main></>);
 }

@@ -2,15 +2,16 @@
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { Fragment, Suspense, useCallback, useDeferredValue, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
+import { Suspense, useCallback, useDeferredValue, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import type { Card } from "@/lib/places";
 import { matches, NO_FILTERS, type Filters } from "@/lib/filter";
-import { CATEGORY_NAME, DICT, homePath, pagePath, placePath, SUBCATEGORY_NAME, type Lang } from "@/lib/i18n";
+import { DICT, homePath, pagePath, placePath, type Lang } from "@/lib/i18n";
 import { CATEGORIES, SUBCATEGORIES, type Category } from "@/lib/schema";
 import { track } from "@/lib/track";
-import { Header, type View } from "./header";
+import { Finder } from "./finder";
+import { Footer, Header } from "./header";
 import { Icon } from "./icon";
-import { Actions, DogSource, FeaturedSlot, Labels, Picture } from "./place-bits";
+import { Heads, Picture, SaveButton } from "./place-bits";
 import { useFavorites } from "./use-favorites";
 
 const MapView = dynamic(() => import("./map-view"), { ssr: false });
@@ -47,7 +48,7 @@ function QueryWatcher() {
   return null;
 }
 
-const chip = "shrink-0 inline-flex min-h-10 items-center gap-1.5 rounded-md bg-white px-3 text-sm font-bold whitespace-nowrap text-forest ring-1 ring-line hover:ring-forest aria-pressed:bg-forest aria-pressed:text-white aria-pressed:ring-forest";
+export type View = "map" | "explore" | "discover" | "favorites";
 
 export function Explorer({ lang, view, cards, title }: { lang: Lang; view: View; cards: Card[]; title: string }) {
   const t = DICT[lang];
@@ -56,8 +57,8 @@ export function Explorer({ lang, view, cards, title }: { lang: Lang; view: View;
   const { place: selected, ...filters } = state;
   const { favorites } = useFavorites();
   const [flat, setFlat] = useState(false);
+  const [away, setAway] = useState(false);
   const [resetKey, setReset] = useState(0);
-  const [listOpen, setListOpen] = useState(false);
   const card = useRef<HTMLElement>(null);
   const opener = useRef<HTMLElement | null>(null);
   const deferred = useDeferredValue(state);
@@ -69,11 +70,10 @@ export function Explorer({ lang, view, cards, title }: { lang: Lang; view: View;
     history.replaceState(null, "", location.pathname + toQuery(f, place));
     dispatchEvent(new Event(CHANGED));
   }, []);
-  const set = (patch: Partial<Filters>) => write({ ...filters, ...patch });
   const select = useCallback((id: string | null) => {
-    if (id) { track("place_open", id); opener.current = document.activeElement as HTMLElement | null; setListOpen(false); }
+    if (id) { track("place_open", id); opener.current = document.activeElement as HTMLElement | null; }
     write(parse(location.search), id);
-  }, [write, setListOpen]);
+  }, [write]);
   useEffect(() => { track("visit"); }, [view]);
 
   const active = selected ? cards.find((c) => c.id === selected) ?? null : null;
@@ -84,145 +84,107 @@ export function Explorer({ lang, view, cards, title }: { lang: Lang; view: View;
     card.current?.focus({ preventScroll: true });
     return () => { if (opener.current?.isConnected) opener.current.focus({ preventScroll: true }); };
   }, [activeId]);
-  const any = toQuery(filters) !== "";
-  const query = toQuery(filters);
-  const other = view === "map" ? homePath(lang === "es" ? "en" : "es") : pagePath(lang === "es" ? "en" : "es", view);
-  const hasSubs = (s: string) => cards.some((c) => c.subs.includes(s));
 
-  // On a phone, Discover hides search and filters until one is in use, to leave room for the picture.
-  const controls = view !== "favorites" && (
-    <div className="relative z-20 space-y-2 border-b border-line bg-paper py-2.5">
-      <div className={`gap-2 px-4 ${view === "discover" && !any ? "hidden min-[900px]:flex" : "flex"}`}>
-        <input type="search" value={filters.q} onChange={(e) => set({ q: e.target.value })} placeholder={t.search} aria-label={t.search}
-          className="min-h-11 w-full min-w-0 rounded-md bg-white px-3 text-base ring-1 ring-line placeholder:text-soft min-[900px]:max-w-sm" />
-        {any && <button className="shrink-0 px-2 text-sm font-bold underline" onClick={() => write(NO_FILTERS)}>{t.clear}</button>}
-      </div>
-      <div className="scroll-hide flex gap-2 overflow-x-auto px-4 py-0.5">
-        {CATEGORIES.map((c) => (
-          <button key={c} className={chip} aria-pressed={filters.category === c} onClick={() => set({ category: filters.category === c ? null : c, sub: null })}>
-            <Icon name={c} className="size-4" />{CATEGORY_NAME[lang][c]}
-          </button>
-        ))}
-      </div>
-      <div className={`scroll-hide gap-2 overflow-x-auto px-4 py-0.5 ${view === "discover" && !any ? "hidden min-[900px]:flex" : "flex"}`}>
-        {(["kids", "dogs", "free"] as const).map((k) => <button key={k} className={chip} aria-pressed={filters[k]} onClick={() => set({ [k]: !filters[k] })}>{t[k]}</button>)}
-        {filters.category && SUBCATEGORIES[filters.category].filter(hasSubs).map((s) => (
-          <button key={s} className={`${chip} border-l-4 border-sign`} aria-pressed={filters.sub === s} onClick={() => set({ sub: filters.sub === s ? null : s })}>{SUBCATEGORY_NAME[lang][s]}</button>
-        ))}
-      </div>
-    </div>
+  const query = toQuery(filters), o = lang === "es" ? "en" : "es";
+  const other = (view === "map" ? homePath(o) : pagePath(o, view)) + (view === "favorites" ? "" : toQuery(filters, selected));
+  const finder = <Finder lang={lang} filters={filters} count={list.length} hasSub={(s) => cards.some((c) => c.subs.includes(s))} onChange={(f) => write(f)} />;
+  const empty = <p className="px-5 py-24 text-center text-soft">{view === "favorites" ? t.noFavorites : t.noResults}</p>;
+  const tabs = (
+    <nav className="fixed bottom-6 left-1/2 z-20 flex -translate-x-1/2 rounded-full bg-ink p-1 text-white shadow-[0_8px_32px_rgb(19_32_27/0.25)]">
+      {([["map", homePath(lang)], ["explore", pagePath(lang, "explore")]] as const).map(([v, href]) => <Link key={v} href={href + query} aria-current={v === view ? "page" : undefined} className="press flex h-11 items-center rounded-full px-6 font-medium aria-[current=page]:bg-white aria-[current=page]:text-ink">{t[v]}</Link>)}
+    </nav>
   );
-  const empty = <p className="p-6 text-center font-semibold text-soft">{view === "favorites" ? t.noFavorites : t.noResults}</p>;
-  const count = <p aria-live="polite" className="text-sm font-semibold text-soft">{list.length} {list.length === 1 ? t.result : t.results}</p>;
+  const round = "press grid size-12 place-items-center rounded-full bg-white shadow-[0_4px_24px_rgb(19_32_27/0.12)] text-small font-medium";
 
   if (view === "map") return (
     <div className="flex h-dvh flex-col overflow-hidden">
       <Suspense><QueryWatcher /></Suspense>
-      <Header lang={lang} view={view} other={other} query={query} otherQuery={toQuery(filters, selected)} />
-      {controls}
-      <main className={`relative flex min-h-0 flex-1 ${active ? "has-card" : ""}`}>
+      <Header lang={lang} other={other}><Wide>{finder}</Wide></Header>
+      <main className="relative flex min-h-0 flex-1">
         <h1 className="sr-only">{title}</h1>
-        <section aria-label={t.results} id="place-list" className={`${listOpen ? "absolute inset-0 z-20 block bg-paper" : "hidden"} shrink-0 overflow-y-auto border-line min-[900px]:static min-[900px]:block min-[900px]:w-[380px] min-[900px]:border-r`}>
-          <div className="flex items-center justify-between px-4 pt-3">{count}<button className="min-h-11 px-2 font-bold underline min-[900px]:hidden" onClick={() => setListOpen(false)}>{t.map}</button></div>
+        <section id="place-list" aria-label={t.results} className="hidden w-[340px] shrink-0 overflow-y-auto px-8 pb-8 min-[900px]:block">
           {!list.length && empty}
-          <ul className="p-2">
-            {list.map((c) => (
-              <li key={c.id}><button onClick={() => select(c.id)} aria-pressed={c.id === selected} className="flex w-full items-center gap-3 rounded-lg p-2 text-left hover:bg-white aria-pressed:bg-sign">
-                <Picture card={c} lang={lang} sizes="64px" className="size-16 shrink-0 rounded-md" />
-                <span className="min-w-0"><span className="block font-bold">{c.name}</span><span className="block text-sm text-soft">{c.area}, {c.province}</span></span>
-              </button></li>
-            ))}
-          </ul>
-          <div className="p-4 pt-0"><FeaturedSlot lang={lang} /></div>
+          <ul className="space-y-7 pt-2">{list.map((c) => <li key={c.id}><button onClick={() => select(c.id)} aria-pressed={c.id === selected} className="zoom block w-full text-left">
+            <Picture card={c} lang={lang} sizes="280px" className="aspect-[4/3] rounded-2xl" /><span className="mt-2.5 block font-medium">{c.name}</span><span className="block text-small text-soft">{c.province}</span>
+          </button></li>)}</ul>
         </section>
-        <div className="relative min-w-0 flex-1">
-          <MapView cards={list} lang={lang} flat={flat} selected={selected} onSelect={select} resetKey={resetKey} />
-          <div className="absolute top-3 left-3 flex gap-2">
-            <button aria-expanded={listOpen} aria-controls="place-list" onClick={() => setListOpen(true)} className="min-h-11 rounded-md bg-white px-3 text-sm font-bold shadow ring-1 ring-line min-[900px]:hidden">{t.list}</button>
-            <div className="flex overflow-hidden rounded-md bg-white shadow ring-1 ring-line">
-              {[false, true].map((f) => <button key={String(f)} aria-pressed={flat === f} onClick={() => setFlat(f)} className="min-h-11 min-w-12 px-3 text-sm font-bold aria-pressed:bg-forest aria-pressed:text-white">{f ? t.view2d : t.view3d}</button>)}
-            </div>
-            <button onClick={() => { select(null); setReset((n) => n + 1); }} className="min-h-11 rounded-md bg-white px-3 text-sm font-bold shadow ring-1 ring-line">{t.reset}</button>
+        <div className="relative min-w-0 flex-1 overflow-hidden min-[900px]:rounded-tl-3xl">
+          <MapView cards={list} lang={lang} flat={flat} selected={selected} onSelect={select} onAway={setAway} resetKey={resetKey} />
+          <div className="absolute inset-x-4 top-3 z-10 min-[900px]:hidden"><Narrow>{finder}</Narrow></div>
+          <div className="absolute top-[76px] right-4 z-10 flex flex-col gap-2 min-[900px]:top-4">
+            <button aria-label={`${t.viewSwitch} ${flat ? t.view3d : t.view2d}`} onClick={() => setFlat(!flat)} className={round}>{flat ? t.view3d : t.view2d}</button>
+            {away && <button aria-label={t.reset} onClick={() => { select(null); setReset((n) => n + 1); }} className={round}><Icon name="country" /></button>}
           </div>
-          {!list.length && <div className="absolute inset-x-4 top-20 mx-auto max-w-sm rounded-lg bg-white shadow min-[900px]:hidden">{empty}</div>}
+          {!list.length && <p className="absolute inset-x-4 top-40 z-10 mx-auto w-fit rounded-full bg-white px-5 py-3 shadow-lg min-[900px]:hidden">{t.noResults}</p>}
           {active && (
-            <article ref={card} tabIndex={-1} aria-label={active.name} onKeyDown={(e) => { if (e.key === "Escape") select(null); }} data-testid="place-card" className="outline-none absolute inset-x-2 bottom-2 z-10 max-h-[62%] overflow-y-auto rounded-xl bg-paper p-4 shadow-xl min-[900px]:right-auto min-[900px]:left-4 min-[900px]:w-[400px] min-[900px]:bottom-4">
-              <button onClick={() => select(null)} aria-label={t.close} className="absolute top-2 right-2 grid size-11 place-items-center text-2xl leading-none">×</button>
-              <div className="flex gap-3 pr-10">
-                <Picture card={active} lang={lang} sizes="96px" className="size-20 shrink-0 rounded-lg" />
-                <div className="min-w-0"><h2 className="text-xl leading-tight font-black">{active.name}</h2><p className="text-sm text-soft">{active.area}, {active.province}</p>
-                  <Link href={placePath(lang, active)} className="mt-1 inline-block py-1 font-bold text-leaf underline underline-offset-4">{t.details}</Link></div>
-              </div>
-              <p className="my-3 leading-snug">{lang === "es" ? active.text_es : active.text_en}</p>
-              <Labels card={active} lang={lang} />
-              <div className="mt-2"><DogSource card={active} lang={lang} /></div>
-              <div className="mt-3"><Actions card={active} lang={lang} /></div>
+            <article ref={card} tabIndex={-1} aria-label={active.name} onKeyDown={(e) => { if (e.key === "Escape") select(null); }} data-testid="place-card" className="absolute inset-x-3 bottom-3 z-30 overflow-hidden rounded-3xl bg-white shadow-[0_12px_48px_rgb(19_32_27/0.2)] outline-none min-[900px]:right-auto min-[900px]:left-6 min-[900px]:bottom-6 min-[900px]:w-[380px]">
+              <Link href={placePath(lang, active)} className="zoom block">
+                <Picture card={active} lang={lang} sizes="(min-width: 900px) 380px, 100vw" className="aspect-[2/1]" eager />
+                <div className="px-5 pt-4 pb-5"><h2 className="text-title">{active.name}</h2><p className="mb-2 text-small text-soft">{active.province}</p><Heads card={active} lang={lang} /></div>
+              </Link>
+              <button onClick={() => select(null)} aria-label={t.close} className="press absolute top-3 right-3 grid size-11 place-items-center rounded-full bg-white"><Icon name="close" className="size-5" /></button>
             </article>
           )}
         </div>
       </main>
+      {!active && tabs}
     </div>
   );
 
   if (view === "discover") return (
-    <div className="flex h-dvh flex-col overflow-hidden">
+    <div className="relative h-dvh overflow-hidden bg-ink">
       <Suspense><QueryWatcher /></Suspense>
-      <Header lang={lang} view={view} other={other} query={query} otherQuery={toQuery(filters, selected)} />
-      {controls}
       <h1 className="sr-only">{title}</h1>
-      <Feed key={query} cards={list} start={selected} lang={lang} empty={empty} />
+      <Link href={pagePath(lang, "explore") + query} aria-label={t.back} className="press absolute top-4 left-4 z-20 grid size-12 place-items-center rounded-full bg-white"><Icon name="back" /></Link>
+      {list.length ? <Feed key={query} cards={list} start={selected} lang={lang} /> : <main className="grid h-full place-content-center gap-4 text-center text-white"><p>{t.noResults}</p><button className="press mx-auto h-12 rounded-full bg-white px-6 font-medium text-ink" onClick={() => write(NO_FILTERS)}>{t.clear}</button></main>}
     </div>
   );
 
-  return (
-    <>
-      <Suspense><QueryWatcher /></Suspense>
-      <Header lang={lang} view={view} other={other} query={query} />
-      {controls}
-      <main className="mx-auto max-w-7xl p-1 min-[900px]:p-4">
-        <div className="flex items-baseline justify-between px-3 py-3"><h1 className="text-2xl font-black">{title}</h1>{count}</div>
-        {!list.length && empty}
-        <ul className="grid grid-cols-3 gap-1 min-[900px]:grid-cols-4 min-[900px]:gap-2 min-[1200px]:grid-cols-5">
-          {list.map((c, i) => (
-            <Fragment key={c.id}>
-              <li><Link prefetch={false} href={view === "favorites" ? placePath(lang, c) : pagePath(lang, "discover") + toQuery(filters, c.id)} className="group relative block aspect-[4/5]">
-                <Picture card={c} lang={lang} sizes="(min-width: 900px) 25vw, 33vw" className="size-full" eager={i < 6} />
-                <span className="absolute inset-x-0 bottom-0 bg-forest/90 px-2 py-1.5 text-[13px] leading-tight font-bold text-white group-hover:bg-sign group-hover:text-forest">{c.name}</span>
-                {c.dogs === "welcome" && <span className="absolute top-1.5 right-1.5 grid size-7 place-items-center rounded-full bg-sign"><Icon name="paw" className="size-4" /><span className="sr-only">{t.dogsWelcome}</span></span>}
-              </Link></li>
-              {i === 8 && view === "explore" && <li className="col-span-full p-2"><FeaturedSlot lang={lang} /></li>}
-            </Fragment>
-          ))}
-        </ul>
-      </main>
-    </>
-  );
+  return (<>
+    <Suspense><QueryWatcher /></Suspense>
+    <Header lang={lang} other={other}>{view === "explore" && <Wide>{finder}</Wide>}</Header>
+    {view === "explore" && <div className="sticky top-0 z-20 px-4 py-2 min-[900px]:hidden"><Narrow>{finder}</Narrow></div>}
+    <main className="mx-auto max-w-[1240px] px-5 pt-3 min-[900px]:px-8 min-[900px]:pt-8">
+      <h1 className={view === "explore" ? "sr-only" : "mb-8 text-[40px] leading-none"}>{title}</h1>
+      {!list.length && empty}
+      <ul className="grid grid-cols-2 gap-x-3 gap-y-7 min-[900px]:grid-cols-3 min-[900px]:gap-x-6 min-[900px]:gap-y-12">
+        {list.map((c, i) => <li key={c.id} className="first:col-span-2"><Link prefetch={false} href={view === "favorites" ? placePath(lang, c) : pagePath(lang, "discover") + toQuery(filters, c.id)} className="zoom block">
+          <Picture card={c} lang={lang} sizes={i ? "(min-width: 900px) 390px, 50vw" : "(min-width: 900px) 800px, 100vw"} className={`rounded-2xl ${i ? "aspect-[4/5]" : "aspect-[4/5] min-[900px]:aspect-[1.645]"}`} eager={i < 3} />
+          <span className="mt-2.5 block leading-snug font-medium">{c.name}</span>
+        </Link></li>)}
+      </ul>
+    </main>
+    <Footer lang={lang} />
+    {view === "explore" && tabs}
+  </>);
 }
 
-function Feed({ cards, start, lang, empty }: { cards: Card[]; start: string | null; lang: Lang; empty: React.ReactNode }) {
-  const box = useRef<HTMLElement>(null);
+/** The finder has one home on a phone and another on a wide screen; only one is ever mounted, so its dialog exists once. */
+const wide = "(min-width: 900px)";
+const onResize = (fn: () => void) => { const m = matchMedia(wide); m.addEventListener("change", fn); return () => m.removeEventListener("change", fn); };
+const useWide = () => useSyncExternalStore(onResize, () => matchMedia(wide).matches, () => false);
+function Wide({ children }: { children: React.ReactNode }) { return useWide() ? children : null; }
+function Narrow({ children }: { children: React.ReactNode }) { return useWide() ? null : children; }
+
+function Feed({ cards, start, lang }: { cards: Card[]; start: string | null; lang: Lang }) {
   const t = DICT[lang];
   // Only the slides around the visible one are drawn in full; the rest hold their place.
   const [at, setAt] = useState(() => Math.max(0, cards.findIndex((c) => c.id === start)));
   const [shown, setShown] = useState(start);
   if (start !== shown) { setShown(start); const i = cards.findIndex((c) => c.id === start); if (i >= 0) setAt(i); }
-  useEffect(() => {
-    if (start) document.getElementById(`feed-${start}`)?.scrollIntoView({ block: "start", behavior: "instant" });
-  }, [start]);
-  if (!cards.length) return <main>{empty}</main>;
+  useEffect(() => { if (start) document.getElementById(`feed-${start}`)?.scrollIntoView({ block: "start", behavior: "instant" }); }, [start]);
   return (
-    <main ref={box} onScroll={(e) => setAt(Math.round(e.currentTarget.scrollTop / e.currentTarget.clientHeight))} tabIndex={0} aria-label={t.discover} className="min-h-0 flex-1 snap-y snap-mandatory overflow-y-auto bg-forest">
+    <main onScroll={(e) => setAt(Math.round(e.currentTarget.scrollTop / e.currentTarget.clientHeight))} tabIndex={0} aria-label={t.discover} className="h-full snap-y snap-mandatory overflow-y-auto">
       {cards.map((c, i) => (
-        <article key={c.id} id={`feed-${c.id}`} className="relative mx-auto flex h-full max-w-xl snap-start snap-always flex-col bg-paper">
+        <article key={c.id} id={`feed-${c.id}`} className="relative h-full snap-start snap-always">
           {Math.abs(i - at) > 2 ? <h2><Link prefetch={false} href={placePath(lang, c)} tabIndex={-1}>{c.name}</Link></h2> : <>
-          <Picture card={c} lang={lang} sizes="(min-width: 600px) 576px, 100vw" className="min-h-0 flex-1" eager={i === 0} credit />
-          <div className="max-h-[65%] space-y-3 overflow-y-auto p-4">
-            <div><h2 className="text-2xl leading-tight font-black"><Link href={placePath(lang, c)}>{c.name}</Link></h2><p className="text-sm text-soft">{c.area}, {c.province}</p></div>
-            <p className="leading-snug">{lang === "es" ? c.text_es : c.text_en}</p>
-            <Labels card={c} lang={lang} /><DogSource card={c} lang={lang} />
-            {c.videos.length > 0 && <p className="flex flex-wrap gap-3 text-sm font-bold">{c.videos.map((v) => <a key={v.url} href={v.url} onClick={() => track("video", c.id)} target="_blank" rel="noopener" className="text-leaf underline">{{ youtube: "YouTube", tiktok: "TikTok", instagram: "Instagram" }[v.platform]}: {v.author}</a>)}</p>}
-            <Actions card={c} lang={lang} />
-          </div></>}
+            <Picture card={c} lang={lang} sizes="100vw" className="size-full" eager={i === at} />
+            <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink via-ink/75 to-transparent pt-40 text-white">
+              <div className="pointer-events-auto mx-auto flex max-w-[1240px] items-end justify-between gap-4 px-5 pb-8 min-[900px]:px-8 min-[900px]:pb-12">
+                <Link href={placePath(lang, c)} className="min-w-0"><h2 className="text-[40px] leading-[1.02] min-[900px]:text-[64px]">{c.name}</h2><p className="mt-2 mb-2">{c.province}</p><Heads card={c} lang={lang} light /></Link>
+                <SaveButton id={c.id} lang={lang} className="bg-white text-ink" />
+              </div>
+            </div></>}
         </article>
       ))}
     </main>

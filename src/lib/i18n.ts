@@ -44,45 +44,43 @@ export const WARNING_TEXT: Record<Lang, Record<Warning, { yes: string; no: strin
   es: {
     "4x4": { yes: "Se necesita 4x4", no: "No hace falta 4x4", unknown: "Acceso sin confirmar" },
     "rainy-season": { yes: "En época lluviosa el paso puede cerrarse", no: "Acceso normal en época lluviosa", unknown: "Época lluviosa sin confirmar" },
-    "strong-currents": { yes: "Corrientes fuertes: no es seguro nadar", no: "Sin corrientes fuertes reportadas", unknown: "Seguridad para nadar sin confirmar" },
+    "strong-currents": { yes: "Corrientes fuertes, no es seguro nadar", no: "Sin corrientes fuertes reportadas", unknown: "Seguridad para nadar sin confirmar" },
     "booking-required": { yes: "Hay que reservar", no: "No hace falta reservar", unknown: "Reserva sin confirmar" },
     "guide-required": { yes: "Hay que ir con guía", no: "Se puede ir sin guía", unknown: "Guía sin confirmar" },
   },
   en: {
     "4x4": { yes: "4x4 needed", no: "No 4x4 needed", unknown: "Access not confirmed" },
     "rainy-season": { yes: "Road or crossing may close in rainy season", no: "Normal access in rainy season", unknown: "Rainy season not confirmed" },
-    "strong-currents": { yes: "Strong currents: not safe for swimming", no: "No strong currents reported", unknown: "Swimming safety not confirmed" },
+    "strong-currents": { yes: "Strong currents, not safe for swimming", no: "No strong currents reported", unknown: "Swimming safety not confirmed" },
     "booking-required": { yes: "Booking required", no: "No booking needed", unknown: "Booking not confirmed" },
     "guide-required": { yes: "Guide required", no: "No guide needed", unknown: "Guide not confirmed" },
   },
 };
 
 const es = {
-  site: "¿Adónde vamos?", tagline: "Lugares para salir en Costa Rica, con los datos revisados",
-  map: "Mapa", explore: "Fotos", discover: "Descubrir", favorites: "Guardados", all: "Todo",
-  search: "Buscar lugar o provincia", clear: "Quitar filtros", results: "lugares", result: "lugar",
-  kids: "Para niños", dogs: "Con perro", free: "Gratis", view3d: "3D", view2d: "2D", reset: "Ver todo el país",
-  directions: "Cómo llegar", save: "Guardar", saved: "Guardado", share: "Compartir", copied: "Enlace copiado", details: "Ver detalles", close: "Cerrar", list: "Lista", noDogsWord: "perros",
-  yes: "Sí", no: "No", unknown: "Sin confirmar", dogsWelcome: "Perros bienvenidos", dogsNo: "No se permiten perros", dogsUnknown: "Perros: sin confirmar",
-  source: "Fuente", checked: "Revisado", published: "Publicado", price: "Precio", hours: "Horario", before: "Antes de ir", videos: "Videos", links: "Más información",
-  nearby: "Cerca de aquí", approx: "Ubicación aproximada", noPhoto: "Todavía sin foto", photoBy: "Foto", featured: "Espacio destacado", paid: "Pagado",
-  featuredEmpty: "Este espacio está disponible para un negocio local. Siempre se marcará como pagado.",
-  noResults: "Ningún lugar cumple con todos esos filtros. Quite alguno para ver más.", noFavorites: "Todavía no ha guardado lugares. Toque Guardar en cualquier lugar y aparecerá aquí.",
-  mapError: "El mapa no pudo cargar. Puede seguir viendo los lugares en Fotos.", language: "English", notFound: "Esta página no existe", goMap: "Ir al mapa",
+  site: "¿Adónde vamos?", tagline: "Playas, cataratas y montañas de Costa Rica, con acceso, precio y seguridad revisados.",
+  map: "Mapa", explore: "Fotos", discover: "Descubrir", favorites: "Guardados", credits: "Créditos de fotos",
+  prompt: "Buscar un lugar", search: "Lugar o provincia", what: "Tipo de lugar", only: "Solo lugares", clear: "Quitar filtros", result: "lugar", results: "lugares", show: "Ver", all: "Todos",
+  kids: "Para niños", dogs: "Con perro", free: "Gratis", view3d: "3D", view2d: "2D", viewSwitch: "Cambiar a vista", reset: "Ver todo el país",
+  directions: "Cómo llegar", save: "Guardar", saved: "Guardado", share: "Compartir", copied: "Enlace copiado", close: "Cerrar", back: "Volver",
+  yes: "Sí", no: "No", unknown: "Sin confirmar", dogsWord: "Perros", dogsWelcome: "Bienvenidos", dogsNo: "No se permiten", dogsUnknown: "perros",
+  price: "Precio", hours: "Horario", before: "Antes de ir", sources: "Fuentes y enlaces", checked: "revisado", published: "publicado", nearby: "Cerca",
+  approx: "Ubicación aproximada", terrain: "Relieve de la zona", photoBy: "Foto",
+  noResults: "Ningún lugar cumple con todo eso.", noFavorites: "Aquí aparecen los lugares que usted guarde.",
+  mapError: "El mapa no pudo cargar. Los lugares siguen disponibles en Fotos.", language: "English", notFound: "Esta página no existe", goMap: "Ver en el mapa", home: "Ir al inicio",
 };
 export type Dict = typeof es;
 const en: Dict = {
-  site: "¿Adónde vamos?", tagline: "Places to go in Costa Rica, with the details checked",
-  map: "Map", explore: "Photos", discover: "Discover", favorites: "Saved", all: "All",
-  search: "Search a place or province", clear: "Clear filters", results: "places", result: "place",
-  kids: "Good for kids", dogs: "Dogs welcome", free: "Free", view3d: "3D", view2d: "2D", reset: "Show the whole country",
-  directions: "Directions", save: "Save", saved: "Saved", share: "Share", copied: "Link copied", details: "See details", close: "Close", list: "List", noDogsWord: "dogs",
-  yes: "Yes", no: "No", unknown: "Not confirmed", dogsWelcome: "Dogs welcome", dogsNo: "Dogs not allowed", dogsUnknown: "Dogs: not confirmed",
-  source: "Source", checked: "Checked", published: "Published", price: "Price", hours: "Hours", before: "Before you go", videos: "Videos", links: "More information",
-  nearby: "Nearby", approx: "Approximate location", noPhoto: "No photo yet", photoBy: "Photo", featured: "Featured spot", paid: "Paid",
-  featuredEmpty: "This spot is open to a local business. It will always be labeled as paid.",
-  noResults: "No place matches all of those filters. Remove one to see more.", noFavorites: "You haven't saved any places yet. Tap Save on any place and it will show up here.",
-  mapError: "The map couldn't load. You can still browse the places in Photos.", language: "Español", notFound: "This page doesn't exist", goMap: "Go to the map",
+  site: "¿Adónde vamos?", tagline: "Beaches, waterfalls and mountains in Costa Rica, with access, price and safety checked.",
+  map: "Map", explore: "Photos", discover: "Discover", favorites: "Saved", credits: "Photo credits",
+  prompt: "Find a place", search: "Place or province", what: "Kind of place", only: "Only places that are", clear: "Clear filters", result: "place", results: "places", show: "Show", all: "All",
+  kids: "Good for kids", dogs: "Dogs welcome", free: "Free", view3d: "3D", view2d: "2D", viewSwitch: "Switch to", reset: "Show the whole country",
+  directions: "Directions", save: "Save", saved: "Saved", share: "Share", copied: "Link copied", close: "Close", back: "Back",
+  yes: "Yes", no: "No", unknown: "Not confirmed", dogsWord: "Dogs", dogsWelcome: "Welcome", dogsNo: "Not allowed", dogsUnknown: "dogs",
+  price: "Price", hours: "Hours", before: "Before you go", sources: "Sources and links", checked: "checked", published: "published", nearby: "Nearby",
+  approx: "Approximate location", terrain: "Terrain of the area", photoBy: "Photo",
+  noResults: "No place matches all of that.", noFavorites: "Places you save will show up here.",
+  mapError: "The map couldn't load. The places are still available in Photos.", language: "Español", notFound: "This page doesn't exist", goMap: "See on the map", home: "Go to the home page",
 };
 export const DICT: Record<Lang, Dict> = { es, en };
 
@@ -100,8 +98,8 @@ export const HOT_SPRING_NOTICE = {
 };
 
 export const STATIC_SLUG = {
-  es: { explore: "fotos", discover: "descubrir", favorites: "guardados" },
-  en: { explore: "photos", discover: "discover", favorites: "saved" },
+  es: { explore: "fotos", discover: "descubrir", favorites: "guardados", credits: "creditos" },
+  en: { explore: "photos", discover: "discover", favorites: "saved", credits: "credits" },
 } as const;
 
 const root = (lang: Lang) => (lang === "es" ? "" : "/en");

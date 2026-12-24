@@ -20,7 +20,11 @@ export const toCard = (p: FullPlace) => ({
   photo: p.photo, videos: p.videos,
 });
 export type Card = ReturnType<typeof toCard>;
-export const CARDS = PLACES.map(toCard);
+/** The strongest photos open the photo views. The rest follow: places with a photo, then those shown by their terrain. */
+const LEAD = ["catarata-rio-celeste", "playa-tamarindo", "volcan-poas", "sarchi", "parque-nacional-manuel-antonio", "reserva-cloudbridge", "laguna-de-hule", "playa-santa-teresa", "refugio-de-vida-silvestre-curu", "parque-nacional-los-quetzales", "monumento-nacional-guayabo", "playa-carrillo", "volcan-arenal", "teatro-nacional-de-costa-rica", "mirador-de-orosi", "parque-nacional-marino-ballena", "iglesia-de-nuestra-senora-de-las-mercedes-grecia", "isla-tortuga", "san-gerardo-de-dota", "playa-avellanas"];
+const rank = (p: { id: string; photo: Photo | null }) => { const i = LEAD.indexOf(p.id); return i >= 0 ? i : p.photo ? LEAD.length : LEAD.length + 1; };
+export const byPicture = <T extends { id: string; photo: Photo | null }>(list: T[]) => [...list].sort((a, b) => rank(a) - rank(b));
+export const CARDS = byPicture(PLACES).map(toCard);
 
 export function nearby(p: FullPlace, n = 4) {
   const d = (q: FullPlace) => Math.hypot(q.lat - p.lat, (q.lon - p.lon) * Math.cos((p.lat * Math.PI) / 180));
