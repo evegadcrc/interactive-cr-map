@@ -1,0 +1,1310 @@
+{
+ "places": [
+  {
+   "id": "arenal",
+   "categories": [
+    "mountains"
+   ],
+   "name": "Volcán Arenal",
+   "lat": 10.463,
+   "lon": -84.703,
+   "province": "Alajuela",
+   "text_es": "Cono casi perfecto sobre La Fortuna. Las coladas de lava viejas se recorren a pie.",
+   "text_en": "A near-perfect cone above La Fortuna. You can walk over its old lava flows.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "chirripo",
+   "categories": [
+    "mountains",
+    "parks"
+   ],
+   "name": "Cerro Chirripó",
+   "lat": 9.484,
+   "lon": -83.489,
+   "province": "San José",
+   "text_es": "El punto más alto del país, 3820 m. Requiere permiso y casi siempre se duerme en el refugio.",
+   "text_en": "The highest point in the country at 3,820 m. Needs a permit, and most hikers sleep at the lodge.",
+   "dogs_raw": "n"
+  },
+  {
+   "id": "irazu",
+   "categories": [
+    "mountains",
+    "parks"
+   ],
+   "name": "Volcán Irazú",
+   "lat": 9.979,
+   "lon": -83.852,
+   "province": "Cartago",
+   "text_es": "Cráteres a 3432 m a los que se llega en carro. Lleve abrigo, incluso en verano.",
+   "text_en": "Craters at 3,432 m that you can drive to. Bring a jacket, even in dry season.",
+   "dogs_raw": "n"
+  },
+  {
+   "id": "poas",
+   "categories": [
+    "mountains",
+    "parks"
+   ],
+   "name": "Volcán Poás",
+   "lat": 10.198,
+   "lon": -84.231,
+   "province": "Alajuela",
+   "text_es": "Mirador sobre un cráter activo enorme. Puede cerrar por actividad volcánica.",
+   "text_en": "A lookout over a huge active crater. It can close because of volcanic activity.",
+   "dogs_raw": "n"
+  },
+  {
+   "id": "rincon",
+   "categories": [
+    "mountains",
+    "parks",
+    "hot-springs"
+   ],
+   "name": "Volcán Rincón de la Vieja",
+   "lat": 10.8,
+   "lon": -85.335,
+   "province": "Guanacaste",
+   "text_es": "Fumarolas, pailas de barro y bosque seco en un mismo sendero.",
+   "text_en": "Steam vents, mud pots and dry forest on a single trail.",
+   "dogs_raw": "n"
+  },
+  {
+   "id": "turrialba",
+   "categories": [
+    "mountains",
+    "parks"
+   ],
+   "name": "Volcán Turrialba",
+   "lat": 10.025,
+   "lon": -83.767,
+   "province": "Cartago",
+   "text_es": "Volcán activo vecino del Irazú. El acceso depende de su actividad.",
+   "text_en": "An active volcano beside Irazú. Access depends on its activity.",
+   "dogs_raw": "n"
+  },
+  {
+   "id": "barva",
+   "categories": [
+    "mountains",
+    "parks"
+   ],
+   "name": "Volcán Barva",
+   "lat": 10.135,
+   "lon": -84.1,
+   "province": "Heredia",
+   "text_es": "Una laguna en el cráter rodeada de bosque nuboso, cerca de Heredia.",
+   "text_en": "A crater lake ringed by cloud forest, close to Heredia.",
+   "dogs_raw": "n"
+  },
+  {
+   "id": "muerte",
+   "categories": [
+    "mountains"
+   ],
+   "name": "Cerro de la Muerte",
+   "lat": 9.57,
+   "lon": -83.75,
+   "province": "San José",
+   "text_es": "Páramo frío a más de 3400 m, junto a la Interamericana Sur.",
+   "text_en": "Cold, open highland above 3,400 m, right beside the Interamericana Sur.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "dota",
+   "categories": [
+    "mountains",
+    "rivers"
+   ],
+   "name": "San Gerardo de Dota",
+   "lat": 9.55,
+   "lon": -83.8,
+   "province": "San José",
+   "text_es": "Valle de montaña con río de aguas frías, famoso por los quetzales.",
+   "text_en": "A mountain valley with a cold river, famous for quetzals.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "monteverde",
+   "categories": [
+    "mountains"
+   ],
+   "name": "Monteverde",
+   "lat": 10.3,
+   "lon": -84.8,
+   "province": "Puntarenas",
+   "text_es": "Bosque nuboso con puentes colgantes, canopy y caminatas nocturnas.",
+   "text_en": "Cloud forest with hanging bridges, zip lines and night walks.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "miravalles",
+   "categories": [
+    "mountains",
+    "hot-springs"
+   ],
+   "name": "Volcán Miravalles",
+   "lat": 10.71,
+   "lon": -85.19,
+   "province": "Guanacaste",
+   "text_es": "Zona geotérmica con piscinas termales y barro volcánico.",
+   "text_en": "A geothermal area with hot pools and volcanic mud.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "rioceleste",
+   "categories": [
+    "waterfalls",
+    "rivers",
+    "parks"
+   ],
+   "name": "Catarata Río Celeste",
+   "lat": 10.7,
+   "lon": -84.99,
+   "province": "Alajuela",
+   "text_es": "Agua turquesa dentro del Parque Tenorio. Si llovió fuerte, se ve café.",
+   "text_en": "Turquoise water inside Tenorio park. After heavy rain it turns brown.",
+   "dogs_raw": "n"
+  },
+  {
+   "id": "fortuna",
+   "categories": [
+    "waterfalls"
+   ],
+   "name": "Catarata La Fortuna",
+   "lat": 10.44,
+   "lon": -84.67,
+   "province": "Alajuela",
+   "text_es": "Una caída de unos 70 m. Son alrededor de 500 gradas de bajada, y de subida.",
+   "text_en": "A drop of about 70 m. Around 500 steps down, and back up.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "nauyaca",
+   "categories": [
+    "waterfalls"
+   ],
+   "name": "Cataratas Nauyaca",
+   "lat": 9.27,
+   "lon": -83.82,
+   "province": "San José",
+   "text_es": "Dos caídas en la selva con una poza grande. Se llega caminando, a caballo o en carro 4x4.",
+   "text_en": "Two jungle falls with a big pool. Reached on foot, on horseback or by 4x4.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "toro",
+   "categories": [
+    "waterfalls"
+   ],
+   "name": "Catarata del Toro",
+   "lat": 10.25,
+   "lon": -84.27,
+   "province": "Alajuela",
+   "text_es": "Cae unos 90 m dentro de un cráter extinto. Cerca están las cataratas celestes de Bajos del Toro.",
+   "text_en": "Falls about 90 m into an extinct crater. The blue falls of Bajos del Toro are nearby.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "lapaz",
+   "categories": [
+    "waterfalls"
+   ],
+   "name": "Catarata La Paz",
+   "lat": 10.2,
+   "lon": -84.16,
+   "province": "Alajuela",
+   "text_es": "Varias caídas camino al Poás, con jardines y pasarelas.",
+   "text_en": "Several falls on the way to Poás, with gardens and walkways.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "montezumac",
+   "categories": [
+    "waterfalls"
+   ],
+   "name": "Catarata Montezuma",
+   "lat": 9.65,
+   "lon": -85.07,
+   "province": "Puntarenas",
+   "text_es": "A pie desde el pueblo, entre piedras y raíces. Lleve zapatos que agarren.",
+   "text_en": "A walk from the village over rocks and roots. Wear shoes that grip.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "cortes",
+   "categories": [
+    "waterfalls"
+   ],
+   "name": "Catarata Llanos de Cortés",
+   "lat": 10.53,
+   "lon": -85.29,
+   "province": "Guanacaste",
+   "text_es": "Cortina ancha con playita de arena, cerca de Bagaces. Buena para familias.",
+   "text_en": "A wide curtain with a small sandy beach near Bagaces. Good for families.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "viento",
+   "categories": [
+    "waterfalls"
+   ],
+   "name": "Cataratas Viento Fresco",
+   "lat": 10.43,
+   "lon": -84.93,
+   "province": "Guanacaste",
+   "text_es": "Varias caídas en una finca entre Tilarán y Monteverde, con poca gente.",
+   "text_en": "Several falls on a farm between Tilarán and Monteverde, with few people.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "leona",
+   "categories": [
+    "waterfalls",
+    "rivers"
+   ],
+   "name": "Catarata La Leona",
+   "lat": 10.72,
+   "lon": -85.41,
+   "province": "Guanacaste",
+   "text_es": "Se camina y se nada por un cañón de agua celeste. Se visita con guía.",
+   "text_en": "You hike and swim through a canyon of blue water. Visited with a guide.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "bijagual",
+   "categories": [
+    "waterfalls"
+   ],
+   "name": "Catarata Bijagual",
+   "lat": 9.74,
+   "lon": -84.58,
+   "province": "Puntarenas",
+   "text_es": "Una de las más altas del país. La subida de regreso es exigente.",
+   "text_en": "One of the tallest in the country. The climb back is hard.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "uvitac",
+   "categories": [
+    "waterfalls",
+    "rivers"
+   ],
+   "name": "Catarata Uvita",
+   "lat": 9.18,
+   "lon": -83.73,
+   "province": "Puntarenas",
+   "text_es": "Tobogán natural y pozas a pocos minutos del pueblo.",
+   "text_en": "A natural rock slide and pools a few minutes from town.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "salto",
+   "categories": [
+    "rivers"
+   ],
+   "name": "Poza El Salto",
+   "lat": 10.46,
+   "lon": -84.64,
+   "province": "Alajuela",
+   "text_es": "Poza de río con mecate para tirarse, a la salida de La Fortuna.",
+   "text_en": "A river pool with a rope swing on the edge of La Fortuna.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "pozaazul",
+   "categories": [
+    "rivers",
+    "waterfalls"
+   ],
+   "name": "Poza Azul",
+   "lat": 9.23,
+   "lon": -83.84,
+   "province": "Puntarenas",
+   "text_es": "Poza con catarata pequeña cerca de Dominical. En verano baja mucho el agua.",
+   "text_en": "A pool with a small waterfall near Dominical. Water runs low in dry season.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "tarcoles",
+   "categories": [
+    "rivers"
+   ],
+   "name": "Puente del río Tárcoles",
+   "lat": 9.8,
+   "lon": -84.61,
+   "province": "Puntarenas",
+   "text_es": "Cocodrilos enormes vistos desde el puente. Aquí no se nada.",
+   "text_en": "Huge crocodiles seen from the bridge. No swimming here.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "pacuare",
+   "categories": [
+    "rivers"
+   ],
+   "name": "Río Pacuare",
+   "lat": 9.95,
+   "lon": -83.55,
+   "province": "Cartago",
+   "text_es": "Rafting entre cañones y selva, uno de los más conocidos del mundo.",
+   "text_en": "Rafting through canyons and jungle, among the best known in the world.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "sarapiqui",
+   "categories": [
+    "rivers"
+   ],
+   "name": "Río Sarapiquí",
+   "lat": 10.45,
+   "lon": -84.01,
+   "province": "Heredia",
+   "text_es": "Rafting, kayak y paseos en bote para ver fauna.",
+   "text_en": "Rafting, kayaking and boat rides to see wildlife.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "canonegro",
+   "categories": [
+    "rivers"
+   ],
+   "name": "Caño Negro",
+   "lat": 10.89,
+   "lon": -84.79,
+   "province": "Alajuela",
+   "text_es": "Humedal del norte lleno de aves, caimanes y monos. Se recorre en bote.",
+   "text_en": "A northern wetland full of birds, caimans and monkeys. Explored by boat.",
+   "dogs_raw": "n"
+  },
+  {
+   "id": "lagoarenal",
+   "categories": [
+    "rivers"
+   ],
+   "name": "Laguna de Arenal",
+   "lat": 10.52,
+   "lon": -84.86,
+   "province": "Guanacaste",
+   "text_es": "El lago más grande del país, con viento para windsurf y vista al volcán.",
+   "text_en": "The largest lake in the country, with wind for windsurfing and volcano views.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "terraba",
+   "categories": [
+    "rivers"
+   ],
+   "name": "Humedal Térraba-Sierpe",
+   "lat": 8.86,
+   "lon": -83.5,
+   "province": "Puntarenas",
+   "text_es": "Manglares inmensos y puerta de entrada en bote hacia Bahía Drake.",
+   "text_en": "Vast mangroves and the boat gateway to Drake Bay.",
+   "dogs_raw": "n"
+  },
+  {
+   "id": "tamarindo",
+   "categories": [
+    "beaches",
+    "pets"
+   ],
+   "name": "Playa Tamarindo",
+   "lat": 10.3,
+   "lon": -85.84,
+   "province": "Guanacaste",
+   "text_es": "Surf para principiantes, restaurantes y vida nocturna.",
+   "text_en": "Beginner surf, restaurants and nightlife.",
+   "dogs_raw": "y:chi"
+  },
+  {
+   "id": "conchal",
+   "categories": [
+    "beaches"
+   ],
+   "name": "Playa Conchal",
+   "lat": 10.4,
+   "lon": -85.81,
+   "province": "Guanacaste",
+   "text_es": "Orilla hecha de conchitas trituradas y agua clara.",
+   "text_en": "A shoreline of crushed shells and clear water.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "grande",
+   "categories": [
+    "beaches",
+    "parks"
+   ],
+   "name": "Playa Grande",
+   "lat": 10.33,
+   "lon": -85.85,
+   "province": "Guanacaste",
+   "text_es": "Buen surf y anidación de tortuga baula en el Parque Las Baulas.",
+   "text_en": "Good surf and leatherback turtle nesting in Las Baulas park.",
+   "dogs_raw": "n"
+  },
+  {
+   "id": "coco",
+   "categories": [
+    "beaches",
+    "pets"
+   ],
+   "name": "Playas del Coco",
+   "lat": 10.55,
+   "lon": -85.7,
+   "province": "Guanacaste",
+   "text_es": "Pueblo costero y punto de salida para bucear.",
+   "text_en": "A coastal town and a base for diving.",
+   "dogs_raw": "y:eco"
+  },
+  {
+   "id": "guiones",
+   "categories": [
+    "beaches"
+   ],
+   "name": "Playa Guiones, Nosara",
+   "lat": 9.94,
+   "lon": -85.67,
+   "province": "Guanacaste",
+   "text_es": "Playa larga de surf, yoga y bosque hasta la arena.",
+   "text_en": "A long beach for surf and yoga, with forest down to the sand.",
+   "dogs_raw": "n"
+  },
+  {
+   "id": "ostional",
+   "categories": [
+    "beaches"
+   ],
+   "name": "Playa Ostional",
+   "lat": 9.99,
+   "lon": -85.7,
+   "province": "Guanacaste",
+   "text_es": "Llegadas masivas de tortuga lora. Se visita con guía local.",
+   "text_en": "Mass arrivals of olive ridley turtles. Visited with a local guide.",
+   "dogs_raw": "n"
+  },
+  {
+   "id": "samara",
+   "categories": [
+    "beaches"
+   ],
+   "name": "Playa Sámara",
+   "lat": 9.88,
+   "lon": -85.53,
+   "province": "Guanacaste",
+   "text_es": "Bahía protegida de oleaje suave, muy buena con niños.",
+   "text_en": "A sheltered bay with gentle waves, great with kids.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "santateresa",
+   "categories": [
+    "beaches",
+    "pets"
+   ],
+   "name": "Santa Teresa",
+   "lat": 9.64,
+   "lon": -85.17,
+   "province": "Puntarenas",
+   "text_es": "Surf, atardeceres y ambiente relajado al sur de Nicoya.",
+   "text_en": "Surf, sunsets and a laid-back feel in southern Nicoya.",
+   "dogs_raw": "y:nac"
+  },
+  {
+   "id": "tortuga",
+   "categories": [
+    "beaches"
+   ],
+   "name": "Isla Tortuga",
+   "lat": 9.77,
+   "lon": -84.89,
+   "province": "Puntarenas",
+   "text_es": "Arena clara y snorkel en el Golfo de Nicoya. Se llega en bote.",
+   "text_en": "Pale sand and snorkeling in the Gulf of Nicoya. Reached by boat.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "jaco",
+   "categories": [
+    "beaches"
+   ],
+   "name": "Playa Jacó",
+   "lat": 9.61,
+   "lon": -84.63,
+   "province": "Puntarenas",
+   "text_es": "De las playas más cercanas a San José, con surf y mucho movimiento.",
+   "text_en": "One of the closest beaches to San José, with surf and plenty going on.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "dominical",
+   "categories": [
+    "beaches"
+   ],
+   "name": "Playa Dominical",
+   "lat": 9.25,
+   "lon": -83.86,
+   "province": "Puntarenas",
+   "text_es": "Olas fuertes para surf con experiencia. Cuidado con las corrientes.",
+   "text_en": "Strong waves for experienced surfers. Watch the currents.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "pavones",
+   "categories": [
+    "beaches"
+   ],
+   "name": "Pavones",
+   "lat": 8.39,
+   "lon": -83.14,
+   "province": "Puntarenas",
+   "text_es": "Una de las izquierdas más largas del mundo, casi en Panamá.",
+   "text_en": "One of the longest left-hand waves in the world, almost in Panama.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "puertoviejo",
+   "categories": [
+    "beaches",
+    "pets"
+   ],
+   "name": "Puerto Viejo y Cocles",
+   "lat": 9.65,
+   "lon": -82.74,
+   "province": "Limón",
+   "text_es": "Surf, bici y comida caribeña en el Caribe Sur.",
+   "text_en": "Surf, bikes and Caribbean food on the southern Caribbean coast.",
+   "dogs_raw": "y:chi"
+  },
+  {
+   "id": "puntauva",
+   "categories": [
+    "beaches"
+   ],
+   "name": "Punta Uva",
+   "lat": 9.64,
+   "lon": -82.69,
+   "province": "Limón",
+   "text_es": "Agua tranquila y palmeras. Muchos la llaman la más linda del Caribe.",
+   "text_en": "Calm water and palms. Many call it the prettiest on the Caribbean side.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "manzanillo",
+   "categories": [
+    "beaches"
+   ],
+   "name": "Manzanillo",
+   "lat": 9.63,
+   "lon": -82.65,
+   "province": "Limón",
+   "text_es": "Refugio con senderos costeros, miradores y arrecife.",
+   "text_en": "A wildlife refuge with coastal trails, lookouts and reef.",
+   "dogs_raw": "n"
+  },
+  {
+   "id": "manuelantonio",
+   "categories": [
+    "parks",
+    "beaches"
+   ],
+   "name": "Manuel Antonio",
+   "lat": 9.39,
+   "lon": -84.14,
+   "province": "Puntarenas",
+   "text_es": "Playas blancas, monos y perezosos en un parque pequeño y muy visitado.",
+   "text_en": "White beaches, monkeys and sloths in a small, very popular park.",
+   "dogs_raw": "n"
+  },
+  {
+   "id": "corcovado",
+   "categories": [
+    "parks"
+   ],
+   "name": "Corcovado",
+   "lat": 8.54,
+   "lon": -83.57,
+   "province": "Puntarenas",
+   "text_es": "Selva remota en la Península de Osa. Solo se entra con guía.",
+   "text_en": "Remote rainforest on the Osa Peninsula. Entry only with a guide.",
+   "dogs_raw": "n"
+  },
+  {
+   "id": "tortuguero",
+   "categories": [
+    "parks",
+    "rivers"
+   ],
+   "name": "Tortuguero",
+   "lat": 10.54,
+   "lon": -83.51,
+   "province": "Limón",
+   "text_es": "Canales en la selva y anidación de tortuga verde. Se llega en bote o avioneta.",
+   "text_en": "Jungle canals and green turtle nesting. Reached by boat or small plane.",
+   "dogs_raw": "n"
+  },
+  {
+   "id": "cahuita",
+   "categories": [
+    "parks",
+    "beaches"
+   ],
+   "name": "Cahuita",
+   "lat": 9.74,
+   "lon": -82.83,
+   "province": "Limón",
+   "text_es": "Sendero plano junto al mar, arrecife de coral y muchos animales.",
+   "text_en": "A flat trail beside the sea, coral reef and lots of wildlife.",
+   "dogs_raw": "n"
+  },
+  {
+   "id": "santarosa",
+   "categories": [
+    "parks",
+    "beaches"
+   ],
+   "name": "Santa Rosa",
+   "lat": 10.84,
+   "lon": -85.62,
+   "province": "Guanacaste",
+   "text_es": "Bosque seco, historia nacional y playas salvajes como Naranjo.",
+   "text_en": "Dry forest, national history and wild beaches such as Naranjo.",
+   "dogs_raw": "n"
+  },
+  {
+   "id": "braulio",
+   "categories": [
+    "parks"
+   ],
+   "name": "Braulio Carrillo",
+   "lat": 10.16,
+   "lon": -83.97,
+   "province": "San José",
+   "text_es": "Bosque lluvioso denso cruzado por la ruta al Caribe.",
+   "text_en": "Dense rainforest crossed by the highway to the Caribbean.",
+   "dogs_raw": "n"
+  },
+  {
+   "id": "tapanti",
+   "categories": [
+    "parks",
+    "rivers"
+   ],
+   "name": "Tapantí",
+   "lat": 9.75,
+   "lon": -83.78,
+   "province": "Cartago",
+   "text_es": "Uno de los lugares más lluviosos del país, con ríos y senderos cortos.",
+   "text_en": "One of the wettest places in the country, with rivers and short trails.",
+   "dogs_raw": "n"
+  },
+  {
+   "id": "carara",
+   "categories": [
+    "parks"
+   ],
+   "name": "Carara",
+   "lat": 9.77,
+   "lon": -84.6,
+   "province": "Puntarenas",
+   "text_es": "Lapas rojas donde se juntan el bosque seco y el húmedo.",
+   "text_en": "Scarlet macaws where dry and wet forest meet.",
+   "dogs_raw": "n"
+  },
+  {
+   "id": "ballena",
+   "categories": [
+    "parks",
+    "beaches"
+   ],
+   "name": "Marino Ballena",
+   "lat": 9.15,
+   "lon": -83.75,
+   "province": "Puntarenas",
+   "text_es": "La Cola de Ballena aparece con marea baja. Hay ballenas jorobadas en temporada.",
+   "text_en": "The Whale’s Tail sandbar appears at low tide. Humpback whales in season.",
+   "dogs_raw": "n"
+  },
+  {
+   "id": "paloverde",
+   "categories": [
+    "parks",
+    "rivers"
+   ],
+   "name": "Palo Verde",
+   "lat": 10.35,
+   "lon": -85.35,
+   "province": "Guanacaste",
+   "text_es": "Humedal del Tempisque, de lo mejor para ver aves acuáticas.",
+   "text_en": "Tempisque wetland, among the best places to see water birds.",
+   "dogs_raw": "n"
+  },
+  {
+   "id": "barrahonda",
+   "categories": [
+    "parks"
+   ],
+   "name": "Barra Honda",
+   "lat": 10.18,
+   "lon": -85.37,
+   "province": "Guanacaste",
+   "text_es": "Cavernas de piedra caliza que se bajan con guía y equipo.",
+   "text_en": "Limestone caves you descend with a guide and gear.",
+   "dogs_raw": "n"
+  },
+  {
+   "id": "choyin",
+   "categories": [
+    "hot-springs",
+    "rivers"
+   ],
+   "name": "Río termal El Choyín",
+   "lat": 10.49,
+   "lon": -84.72,
+   "province": "Alajuela",
+   "text_es": "Río de agua caliente natural, de acceso público, cerca de Tabacón.",
+   "text_en": "A naturally hot river with public access, near Tabacón.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "bosque",
+   "categories": [
+    "hot-springs"
+   ],
+   "name": "Termales del Bosque",
+   "lat": 10.36,
+   "lon": -84.39,
+   "province": "Alajuela",
+   "text_es": "Piscinas termales entre el bosque, cerca de Ciudad Quesada.",
+   "text_en": "Hot pools in the forest near Ciudad Quesada.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "orosi",
+   "categories": [
+    "hot-springs",
+    "mountains"
+   ],
+   "name": "Valle de Orosi",
+   "lat": 9.8,
+   "lon": -83.86,
+   "province": "Cartago",
+   "text_es": "Cafetales, iglesia colonial y balnearios de agua tibia.",
+   "text_en": "Coffee farms, a colonial church and warm-water pools.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "potrero",
+   "categories": [
+    "beaches",
+    "pets"
+   ],
+   "name": "Playa Potrero",
+   "lat": 10.47,
+   "lon": -85.77,
+   "province": "Guanacaste",
+   "text_es": "Bahía tranquila de arena oscura, con restaurantes frente al mar.",
+   "text_en": "A calm bay with dark sand and seafront restaurants.",
+   "dogs_raw": "y:eco"
+  },
+  {
+   "id": "cariblanco",
+   "categories": [
+    "mountains",
+    "waterfalls",
+    "pets"
+   ],
+   "name": "Montañas de Cariblanco",
+   "lat": 9.885,
+   "lon": -84.167,
+   "province": "San José",
+   "text_es": "Senderos entre cafetales, río y catarata en Santa Ana. Abre fines de semana.",
+   "text_en": "Trails through coffee fields, a river and a waterfall in Santa Ana. Open on weekends.",
+   "dogs_raw": "y:fm"
+  },
+  {
+   "id": "chimba",
+   "categories": [
+    "mountains",
+    "pets"
+   ],
+   "name": "Hacienda La Chimba",
+   "lat": 9.919,
+   "lon": -84.194,
+   "province": "San José",
+   "text_es": "Finca cafetalera con senderos y la mano gigante de Mantra. Hay tramos empinados y sin sombra.",
+   "text_en": "A coffee farm with trails and the giant Mantra hand. Some stretches are steep and unshaded.",
+   "dogs_raw": "y:mac"
+  },
+  {
+   "id": "hule",
+   "categories": [
+    "rivers",
+    "pets"
+   ],
+   "name": "Laguna de Hule",
+   "lat": 10.295,
+   "lon": -84.21,
+   "province": "Alajuela",
+   "text_es": "Laguna en un cráter de Río Cuarto, con kayak y senderos.",
+   "text_en": "A crater lake in Río Cuarto with kayaks and trails.",
+   "dogs_raw": "y:fm"
+  },
+  {
+   "id": "arboleda",
+   "categories": [
+    "mountains",
+    "pets"
+   ],
+   "name": "Senderos La Arboleda",
+   "lat": 9.937,
+   "lon": -84.29,
+   "province": "Alajuela",
+   "text_es": "Seis kilómetros fáciles en La Guácima, compartidos con bicicletas.",
+   "text_en": "Six easy kilometers in La Guácima, shared with mountain bikes.",
+   "dogs_raw": "y:mov"
+  },
+  {
+   "id": "upaz",
+   "categories": [
+    "mountains",
+    "pets"
+   ],
+   "name": "Parque de la Universidad para la Paz",
+   "lat": 9.919,
+   "lon": -84.273,
+   "province": "San José",
+   "text_es": "Lago, áreas de picnic y bosque en las montañas de Ciudad Colón.",
+   "text_en": "A lake, picnic areas and forest in the hills of Ciudad Colón.",
+   "dogs_raw": "y:mac"
+  },
+  {
+   "id": "hoja",
+   "categories": [
+    "mountains",
+    "pets"
+   ],
+   "name": "Bosque de la Hoja",
+   "lat": 10.053,
+   "lon": -84.1,
+   "province": "Heredia",
+   "text_es": "Bosque fresco para picnic y caminar, cerca de San Rafael de Heredia.",
+   "text_en": "Cool woods for picnics and walks near San Rafael de Heredia.",
+   "dogs_raw": "y:mov"
+  },
+  {
+   "id": "picoblanco",
+   "categories": [
+    "mountains",
+    "viewpoints",
+    "pets"
+   ],
+   "name": "Pico Blanco",
+   "lat": 9.877,
+   "lon": -84.142,
+   "province": "San José",
+   "text_es": "Subida exigente en Escazú con vista al Valle Central.",
+   "text_en": "A demanding climb in Escazú with views of the Central Valley.",
+   "dogs_raw": "y:mov"
+  },
+  {
+   "id": "pelado",
+   "categories": [
+    "mountains",
+    "viewpoints",
+    "pets"
+   ],
+   "name": "Cerro Pelado",
+   "lat": 10.369,
+   "lon": -85.014,
+   "province": "Guanacaste",
+   "text_es": "Filos abiertos y amaneceres famosos en Guanacaste. El último tramo es angosto.",
+   "text_en": "Open ridges and famous sunrises in Guanacaste. The last stretch is narrow.",
+   "dogs_raw": "y:mov"
+  },
+  {
+   "id": "montecruz",
+   "categories": [
+    "viewpoints",
+    "mountains"
+   ],
+   "name": "Monte de la Cruz",
+   "lat": 10.068,
+   "lon": -84.077,
+   "province": "Heredia",
+   "text_es": "Bosque, ranchitos para asar y vista al valle sobre Heredia.",
+   "text_en": "Woods, barbecue shelters and valley views above Heredia.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "miradororosi",
+   "categories": [
+    "viewpoints"
+   ],
+   "name": "Mirador de Orosi",
+   "lat": 9.819,
+   "lon": -83.858,
+   "province": "Cartago",
+   "text_es": "Vista al valle de Orosi con zonas verdes para picnic.",
+   "text_en": "A view of the Orosi valley with lawns for picnics.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "salinas",
+   "categories": [
+    "viewpoints"
+   ],
+   "name": "Mirador de Bahía Salinas",
+   "lat": 11.07,
+   "lon": -85.64,
+   "province": "Guanacaste",
+   "text_es": "Atardecer sobre el Pacífico desde La Cruz, casi en Nicaragua.",
+   "text_en": "Sunset over the Pacific from La Cruz, almost in Nicaragua.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "guayabo",
+   "categories": [
+    "culture"
+   ],
+   "name": "Monumento Nacional Guayabo",
+   "lat": 9.971,
+   "lon": -83.69,
+   "province": "Cartago",
+   "text_es": "La ciudad precolombina más importante del país: calzadas, montículos y acueductos.",
+   "text_en": "The country’s most important pre-Columbian city: causeways, mounds and aqueducts.",
+   "dogs_raw": "n"
+  },
+  {
+   "id": "finca6",
+   "categories": [
+    "culture"
+   ],
+   "name": "Museo Finca 6",
+   "lat": 8.911,
+   "lon": -83.479,
+   "province": "Puntarenas",
+   "text_es": "Esferas de piedra precolombinas en su sitio original, Patrimonio Mundial.",
+   "text_en": "Pre-Columbian stone spheres in their original place, a World Heritage site.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "ujarras",
+   "categories": [
+    "culture"
+   ],
+   "name": "Ruinas de Ujarrás",
+   "lat": 9.828,
+   "lon": -83.836,
+   "province": "Cartago",
+   "text_es": "Restos de una iglesia colonial del siglo XVII entre jardines.",
+   "text_en": "Remains of a 17th-century colonial church among gardens.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "basilica",
+   "categories": [
+    "culture"
+   ],
+   "name": "Basílica de los Ángeles",
+   "lat": 9.864,
+   "lon": -83.913,
+   "province": "Cartago",
+   "text_es": "La iglesia de la romería, en Cartago, llena cada 2 de agosto.",
+   "text_en": "The pilgrimage church in Cartago, packed every August 2.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "teatro",
+   "categories": [
+    "culture"
+   ],
+   "name": "Teatro Nacional",
+   "lat": 9.933,
+   "lon": -84.077,
+   "province": "San José",
+   "text_es": "El edificio más querido de San José, de 1897.",
+   "text_en": "San José’s best-loved building, from 1897.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "sarchi",
+   "categories": [
+    "culture"
+   ],
+   "name": "Sarchí",
+   "lat": 10.092,
+   "lon": -84.347,
+   "province": "Alajuela",
+   "text_es": "Cuna de la carreta pintada, con talleres de artesanos.",
+   "text_en": "Home of the painted oxcart, with craft workshops.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "zarcero",
+   "categories": [
+    "culture"
+   ],
+   "name": "Parque de Zarcero",
+   "lat": 10.185,
+   "lon": -84.392,
+   "province": "Alajuela",
+   "text_es": "Arcos y figuras recortadas en ciprés frente a la iglesia.",
+   "text_en": "Arches and figures clipped from cypress in front of the church.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "grecia",
+   "categories": [
+    "culture"
+   ],
+   "name": "Iglesia metálica de Grecia",
+   "lat": 10.073,
+   "lon": -84.311,
+   "province": "Alajuela",
+   "text_es": "Templo rojo de hierro traído de Bélgica.",
+   "text_en": "A red iron church shipped from Belgium.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "nicoya",
+   "categories": [
+    "culture"
+   ],
+   "name": "Iglesia colonial de Nicoya",
+   "lat": 10.143,
+   "lon": -85.453,
+   "province": "Guanacaste",
+   "text_es": "Una de las iglesias más antiguas del país, en el corazón de Nicoya.",
+   "text_en": "One of the oldest churches in the country, in the heart of Nicoya.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "guaitil",
+   "categories": [
+    "culture"
+   ],
+   "name": "Guaitil",
+   "lat": 10.268,
+   "lon": -85.512,
+   "province": "Guanacaste",
+   "text_es": "Pueblo de cerámica chorotega hecha a mano.",
+   "text_en": "A village known for handmade Chorotega pottery.",
+   "dogs_raw": ""
+  },
+  {
+   "id": "dsabana",
+   "categories": [
+    "pets"
+   ],
+   "name": "La Sabana, zona canina",
+   "lat": 9.936,
+   "lon": -84.105,
+   "province": "San José",
+   "text_es": "Zona cercada junto al Estadio Nacional y senderos para pasear con correa.",
+   "text_en": "A fenced area beside the Estadio Nacional, plus paths for leashed walks.",
+   "dogs_raw": "y:mac"
+  },
+  {
+   "id": "dfreses",
+   "categories": [
+    "pets"
+   ],
+   "name": "Parque de perros Freses",
+   "lat": 9.93,
+   "lon": -84.037,
+   "province": "San José",
+   "text_es": "Espacio cercado en San Pedro con obstáculos para perros.",
+   "text_en": "A fenced space in San Pedro with dog obstacles.",
+   "dogs_raw": "y:"
+  },
+  {
+   "id": "dsuper",
+   "categories": [
+    "pets"
+   ],
+   "name": "Súper Perro Park",
+   "lat": 9.925,
+   "lon": -84.032,
+   "province": "San José",
+   "text_es": "Parque cercado con piscina para perros en Vía Guayabos, Curridabat.",
+   "text_en": "A fenced park with a dog pool at Vía Guayabos, Curridabat.",
+   "dogs_raw": "y:"
+  },
+  {
+   "id": "dguayabos",
+   "categories": [
+    "pets"
+   ],
+   "name": "Parque de perros de Guayabos",
+   "lat": 9.923,
+   "lon": -84.025,
+   "province": "San José",
+   "text_es": "Área cercada con túneles y rampas en Curridabat.",
+   "text_en": "A fenced area with tunnels and ramps in Curridabat.",
+   "dogs_raw": "y:"
+  },
+  {
+   "id": "dayarco",
+   "categories": [
+    "pets"
+   ],
+   "name": "Parque de perros de Ayarco",
+   "lat": 9.905,
+   "lon": -84.022,
+   "province": "San José",
+   "text_es": "Parque municipal junto a juegos para niños.",
+   "text_en": "A municipal dog park next to a playground.",
+   "dogs_raw": "y:"
+  },
+  {
+   "id": "dzeledon",
+   "categories": [
+    "pets"
+   ],
+   "name": "Parque de perros José María Zeledón",
+   "lat": 9.917,
+   "lon": -84.039,
+   "province": "San José",
+   "text_es": "Parque municipal de barrio en Curridabat.",
+   "text_en": "A municipal neighborhood park in Curridabat.",
+   "dogs_raw": "y:"
+  },
+  {
+   "id": "dboa",
+   "categories": [
+    "pets"
+   ],
+   "name": "Parque para perros La Boa",
+   "lat": 9.935,
+   "lon": -84.141,
+   "province": "San José",
+   "text_es": "Espacio con sombra en Trejos Montealegre, Escazú.",
+   "text_en": "A shady space in Trejos Montealegre, Escazú.",
+   "dogs_raw": "y:"
+  },
+  {
+   "id": "dchaito",
+   "categories": [
+    "pets"
+   ],
+   "name": "Parque canino Chaíto",
+   "lat": 9.912,
+   "lon": -84.135,
+   "province": "San José",
+   "text_es": "Parque fresco en San Antonio de Escazú.",
+   "text_en": "A cool, shady park in San Antonio de Escazú.",
+   "dogs_raw": "y:"
+  },
+  {
+   "id": "dsantaana",
+   "categories": [
+    "pets"
+   ],
+   "name": "Parque de perros de Santa Ana",
+   "lat": 9.938,
+   "lon": -84.182,
+   "province": "San José",
+   "text_es": "Área amplia y cercada en un barrio tranquilo.",
+   "text_en": "A large fenced area in a quiet neighborhood.",
+   "dogs_raw": "y:"
+  },
+  {
+   "id": "dfatima",
+   "categories": [
+    "pets"
+   ],
+   "name": "Parque canino Fátima",
+   "lat": 10.004,
+   "lon": -84.122,
+   "province": "Heredia",
+   "text_es": "El parque canino del barrio Fátima, en Heredia centro.",
+   "text_en": "The dog park of the Fátima neighborhood in central Heredia.",
+   "dogs_raw": "y:"
+  },
+  {
+   "id": "dsanpablo",
+   "categories": [
+    "pets"
+   ],
+   "name": "Parque canino de San Pablo",
+   "lat": 10.0,
+   "lon": -84.092,
+   "province": "Heredia",
+   "text_es": "Espacio grande con agua para perros en San Pablo de Heredia.",
+   "text_en": "A large space with water for dogs in San Pablo de Heredia.",
+   "dogs_raw": "y:"
+  },
+  {
+   "id": "demilia",
+   "categories": [
+    "pets"
+   ],
+   "name": "Parque canino La Emilia",
+   "lat": 9.993,
+   "lon": -84.128,
+   "province": "Heredia",
+   "text_es": "Parque municipal en San Francisco de Heredia.",
+   "text_en": "A municipal park in San Francisco de Heredia.",
+   "dogs_raw": "y:"
+  },
+  {
+   "id": "dsanrafael",
+   "categories": [
+    "pets"
+   ],
+   "name": "Parque para perros de San Rafael",
+   "lat": 10.014,
+   "lon": -84.099,
+   "province": "Heredia",
+   "text_es": "Área cercada con doble portón en San Rafael de Heredia.",
+   "text_en": "A fenced area with a double gate in San Rafael de Heredia.",
+   "dogs_raw": "y:"
+  },
+  {
+   "id": "dcanela",
+   "categories": [
+    "pets"
+   ],
+   "name": "Canela Dog’s Park",
+   "lat": 10.011,
+   "lon": -84.204,
+   "province": "Alajuela",
+   "text_es": "Parque para perros en Plaza Real, Alajuela.",
+   "text_en": "A dog park at Plaza Real, Alajuela.",
+   "dogs_raw": "y:"
+  }
+ ],
+ "dogSources": {
+  "eco": [
+   "elEconomista, 2022",
+   "https://www.eleconomista.net/tendencias/Donde-llevar-de-paseo-a-un-perro-super-activo-Duenos-nos-cuentan-sus-lugares-preferidos-20221223-0018.html"
+  ],
+  "nac": [
+   "La Nación",
+   "https://www.nacion.com/ciencia/medio-ambiente/vacaciones-con-su-perro-ensenele-a-seguir/RQN3DIFXKRAX5MSLD5KO7FKJPI/story/"
+  ],
+  "chi": [
+   "El Diario de Chichi, 2023",
+   "https://eldiariodechichi.com/costa-rica-tips-de-viaje-pet-friendly/"
+  ],
+  "fm": [
+   "Flightmode, 2024",
+   "https://www.flightmode.blog/post/lugares-pet-friendly-cerca-de-san-jos%C3%A9-costa-rica"
+  ],
+  "mac": [
+   "Miss Maca, 2024",
+   "https://missmaca.com/2024/10/28/otros-paseos-pet-friendly/"
+  ],
+  "mov": [
+   "Movete en el Mundo, 2021",
+   "https://moveteenelmundo.com/lugares-pet-friendly-en-costa-rica/"
+  ],
+  "voz": [
+   "La Voz de Guanacaste",
+   "https://vozdeguanacaste.com/en/what-are-the-risks-if-you-take-your-pet-to-a-protected-beach/"
+  ]
+ }
+}
