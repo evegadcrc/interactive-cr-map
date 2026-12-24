@@ -1,0 +1,2992 @@
+[
+ {
+  "id": "parque-nacional-manuel-antonio",
+  "country": "cr",
+  "name": "Parque Nacional Manuel Antonio",
+  "name_en": null,
+  "province": "Puntarenas",
+  "area": "Quepos",
+  "lat": 9.38084,
+  "lon": -84.14477,
+  "coord_quality": "osm",
+  "coord_ref": "way/25440532",
+  "categories": [
+   "parks",
+   "beaches"
+  ],
+  "subcategories": [
+   {
+    "id": "wildlife",
+    "source": {
+     "name": "SINAC - Parque Nacional Manuel Antonio",
+     "url": "https://www.sinac.go.cr/ES/ac/acopac/pnma/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   {
+    "id": "guided-walks",
+    "source": {
+     "name": "SINAC - Parque Nacional Manuel Antonio",
+     "url": "https://www.sinac.go.cr/ES/ac/acopac/pnma/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   {
+    "id": "wheelchair-access",
+    "source": {
+     "name": "The Tico Times - Manuel Antonio accessible boardwalk",
+     "url": "https://ticotimes.net/2022/03/27/costa-ricas-manuel-antonio-national-park-inaugurates-accessible-boardwalk",
+     "published": "2022-03-27",
+     "checked_on": "2026-12-23"
+    }
+   },
+   {
+    "id": "snorkeling",
+    "source": {
+     "name": "SINAC - Parque Nacional Manuel Antonio",
+     "url": "https://www.sinac.go.cr/ES/ac/acopac/pnma/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   }
+  ],
+  "text_es": "Bosque y playas cerca de Quepos, con monos, perezosos y miradores. Cierra los martes y no tiene parqueo propio. El sendero de Punta Catedral estaba cerrado en noviembre de 2026.",
+  "text_en": "Forest and beaches near Quepos, with monkeys, sloths and lookouts. Closed on Tuesdays and has no parking of its own. The Punta Catedral trail was closed in November 2026.",
+  "kids": {
+   "value": "unknown",
+   "source": null
+  },
+  "free": {
+   "value": "no",
+   "source": {
+    "name": "SINAC - Parque Nacional Manuel Antonio",
+    "url": "https://www.sinac.go.cr/ES/ac/acopac/pnma/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "dogs": {
+   "value": "not-allowed",
+   "source": {
+    "name": "SINAC - Parque Nacional Manuel Antonio",
+    "url": "https://www.sinac.go.cr/ES/ac/acopac/pnma/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "warnings": {
+   "4x4": {
+    "value": "unknown",
+    "source": null
+   },
+   "rainy-season": {
+    "value": "unknown",
+    "source": null
+   },
+   "strong-currents": {
+    "value": "unknown",
+    "source": null
+   },
+   "booking-required": {
+    "value": "yes",
+    "source": {
+     "name": "SINAC - Parque Nacional Manuel Antonio",
+     "url": "https://www.sinac.go.cr/ES/ac/acopac/pnma/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   "guide-required": {
+    "value": "unknown",
+    "source": null
+   }
+  },
+  "price": {
+   "es": "Adultos: ¢1808 residentes, $18,08 extranjeros. Niños de 2 a 12 años extranjeros $5,65; residentes de 6 a 12 ¢565. IVA incluido.",
+   "en": "Adults: ¢1808 residents, US$18.08 non-residents. Non-resident children 2-12 US$5.65; resident children 6-12 ¢565. Tax included.",
+   "source": {
+    "name": "SINAC - Parque Nacional Manuel Antonio",
+    "url": "https://www.sinac.go.cr/ES/ac/acopac/pnma/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "hours": {
+   "es": "Miércoles a lunes, 7 a.m. a 3 p.m. Cerrado los martes.",
+   "en": "Wednesday to Monday, 7 a.m. to 3 p.m. Closed Tuesdays.",
+   "source": {
+    "name": "SINAC - Parque Nacional Manuel Antonio",
+    "url": "https://www.sinac.go.cr/ES/ac/acopac/pnma/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "official_url": "https://www.sinac.go.cr/ES/ac/acopac/pnma/Paginas/default.aspx",
+  "videos": [],
+  "links": [
+   {
+    "name": "SINAC - Parque Nacional Manuel Antonio",
+    "url": "https://www.sinac.go.cr/ES/ac/acopac/pnma/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "SINAC - Servicios en línea (preguntas frecuentes)",
+    "url": "https://serviciosenlinea.sinac.go.cr/",
+    "published": null,
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "The Tico Times - 5 parks with closed trails or new rules",
+    "url": "https://ticotimes.net/2026/11/12/costa-rica-park-trails-closed-high-season",
+    "published": "2026-11-12",
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "The Tico Times - Manuel Antonio accessible boardwalk",
+    "url": "https://ticotimes.net/2022/03/27/costa-ricas-manuel-antonio-national-park-inaugurates-accessible-boardwalk",
+    "published": "2022-03-27",
+    "checked_on": "2026-12-23"
+   }
+  ]
+ },
+ {
+  "id": "parque-nacional-corcovado",
+  "country": "cr",
+  "name": "Parque Nacional Corcovado",
+  "name_en": null,
+  "province": "Puntarenas",
+  "area": "Península de Osa",
+  "lat": 8.46819,
+  "lon": -83.59202,
+  "coord_quality": "osm",
+  "coord_ref": "way/505238669",
+  "categories": [
+   "parks"
+  ],
+  "subcategories": [
+   {
+    "id": "wildlife",
+    "source": {
+     "name": "SINAC - Parque Nacional Corcovado",
+     "url": "https://www.sinac.go.cr/ES/ac/acosa/pnc/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   {
+    "id": "guided-walks",
+    "source": {
+     "name": "SINAC - Parque Nacional Corcovado",
+     "url": "https://www.sinac.go.cr/ES/ac/acosa/pnc/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   }
+  ],
+  "text_es": "Selva remota en la península de Osa. Debe reservar antes de ir. Hay corrientes fuertes en la playa y no se debe nadar. En octubre de 2026 cerraron Sirena, Los Patos y El Tigre por lluvias y mantenimiento.",
+  "text_en": "Remote rainforest on the Osa Peninsula. You must book before going. The beach has strong currents and swimming is not allowed. Sirena, Los Patos and El Tigre closed in October 2026 for rains and maintenance.",
+  "kids": {
+   "value": "unknown",
+   "source": null
+  },
+  "free": {
+   "value": "no",
+   "source": {
+    "name": "SINAC - Parque Nacional Corcovado",
+    "url": "https://www.sinac.go.cr/ES/ac/acosa/pnc/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "dogs": {
+   "value": "not-allowed",
+   "source": {
+    "name": "SINAC - Parque Nacional Corcovado",
+    "url": "https://www.sinac.go.cr/ES/ac/acosa/pnc/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "warnings": {
+   "4x4": {
+    "value": "unknown",
+    "source": null
+   },
+   "rainy-season": {
+    "value": "yes",
+    "source": {
+     "name": "The Tico Times - 5 parks with closed trails or new rules",
+     "url": "https://ticotimes.net/2026/11/12/costa-rica-park-trails-closed-high-season",
+     "published": "2026-11-12",
+     "checked_on": "2026-12-23"
+    }
+   },
+   "strong-currents": {
+    "value": "yes",
+    "source": {
+     "name": "SINAC - Parque Nacional Corcovado",
+     "url": "https://www.sinac.go.cr/ES/ac/acosa/pnc/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   "booking-required": {
+    "value": "yes",
+    "source": {
+     "name": "SINAC - Parque Nacional Corcovado",
+     "url": "https://www.sinac.go.cr/ES/ac/acosa/pnc/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   "guide-required": {
+    "value": "yes",
+    "source": {
+     "name": "ICT visitcostarica - Corcovado FAQ",
+     "url": "https://www.visitcostarica.com/faq/md/attractions/corcovada-national-park.md",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   }
+  },
+  "price": {
+   "es": "¢1808 nacionales, $16,95 extranjeros; niños ¢565 y $5,65. El guía se paga aparte.",
+   "en": "¢1808 nationals, US$16.95 non-residents; children ¢565 and US$5.65. Guide costs extra.",
+   "source": {
+    "name": "SINAC - Parque Nacional Corcovado",
+    "url": "https://www.sinac.go.cr/ES/ac/acosa/pnc/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "hours": {
+   "es": "Lunes a domingo, 7 a.m. a 3 p.m.",
+   "en": "Every day, 7 a.m. to 3 p.m.",
+   "source": {
+    "name": "SINAC - Parque Nacional Corcovado",
+    "url": "https://www.sinac.go.cr/ES/ac/acosa/pnc/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "official_url": "https://www.sinac.go.cr/ES/ac/acosa/pnc/Paginas/default.aspx",
+  "videos": [],
+  "links": [
+   {
+    "name": "SINAC - Parque Nacional Corcovado",
+    "url": "https://www.sinac.go.cr/ES/ac/acosa/pnc/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "The Tico Times - 5 parks with closed trails or new rules",
+    "url": "https://ticotimes.net/2026/11/12/costa-rica-park-trails-closed-high-season",
+    "published": "2026-11-12",
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "ICT visitcostarica - Corcovado FAQ",
+    "url": "https://www.visitcostarica.com/faq/md/attractions/corcovada-national-park.md",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  ]
+ },
+ {
+  "id": "parque-nacional-tortuguero",
+  "country": "cr",
+  "name": "Parque Nacional Tortuguero",
+  "name_en": null,
+  "province": "Limón",
+  "area": "Tortuguero",
+  "lat": 10.54272,
+  "lon": -83.5017,
+  "coord_quality": "osm",
+  "coord_ref": "relation/20112341",
+  "categories": [
+   "parks",
+   "rivers",
+   "beaches"
+  ],
+  "subcategories": [
+   {
+    "id": "wildlife",
+    "source": {
+     "name": "SINAC - Parque Nacional Tortuguero",
+     "url": "https://www.sinac.go.cr/ES/ac/acto/pnt/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   {
+    "id": "kayaking",
+    "source": {
+     "name": "SINAC - Parque Nacional Tortuguero",
+     "url": "https://www.sinac.go.cr/ES/ac/acto/pnt/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   {
+    "id": "turtle-nesting",
+    "source": {
+     "name": "SINAC - Parque Nacional Tortuguero",
+     "url": "https://www.sinac.go.cr/ES/ac/acto/pnt/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   }
+  ],
+  "text_es": "Canales en la selva y playas donde anidan tortugas marinas. Se llega por agua o por avioneta. No se recomienda nadar en la laguna ni en el mar.",
+  "text_en": "Jungle canals and beaches where sea turtles nest. Reached by water or small plane. Swimming in the lagoon or the sea is not recommended.",
+  "kids": {
+   "value": "unknown",
+   "source": null
+  },
+  "free": {
+   "value": "no",
+   "source": {
+    "name": "SINAC - Parque Nacional Tortuguero",
+    "url": "https://www.sinac.go.cr/ES/ac/acto/pnt/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "dogs": {
+   "value": "not-allowed",
+   "source": {
+    "name": "ICT visitcostarica - folleto Tortuguero",
+    "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/17_PN%20Tortuguero.pdf",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "warnings": {
+   "4x4": {
+    "value": "unknown",
+    "source": null
+   },
+   "rainy-season": {
+    "value": "unknown",
+    "source": null
+   },
+   "strong-currents": {
+    "value": "unknown",
+    "source": null
+   },
+   "booking-required": {
+    "value": "yes",
+    "source": {
+     "name": "SINAC - Parque Nacional Tortuguero",
+     "url": "https://www.sinac.go.cr/ES/ac/acto/pnt/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   "guide-required": {
+    "value": "unknown",
+    "source": null
+   }
+  },
+  "price": {
+   "es": "Cuatro Esquinas y Jalova: adulto residente ¢1130, niño ¢565; extranjero $16,95, niño $5,65.",
+   "en": "Cuatro Esquinas and Jalova: resident adult ¢1130, child ¢565; non-resident US$16.95, child US$5.65.",
+   "source": {
+    "name": "SINAC - Parque Nacional Tortuguero",
+    "url": "https://www.sinac.go.cr/ES/ac/acto/pnt/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "hours": {
+   "es": "Todos los días, 6 a.m. a 12 md y 1 a 4 p.m.",
+   "en": "Every day, 6 a.m. to noon and 1 to 4 p.m.",
+   "source": {
+    "name": "SINAC - Parque Nacional Tortuguero",
+    "url": "https://www.sinac.go.cr/ES/ac/acto/pnt/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "official_url": "https://www.sinac.go.cr/ES/ac/acto/pnt/Paginas/default.aspx",
+  "videos": [],
+  "links": [
+   {
+    "name": "SINAC - Parque Nacional Tortuguero",
+    "url": "https://www.sinac.go.cr/ES/ac/acto/pnt/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "SINAC - Servicios en línea (preguntas frecuentes)",
+    "url": "https://serviciosenlinea.sinac.go.cr/",
+    "published": null,
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "ICT visitcostarica - folleto Tortuguero",
+    "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/17_PN%20Tortuguero.pdf",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  ]
+ },
+ {
+  "id": "parque-nacional-cahuita",
+  "country": "cr",
+  "name": "Parque Nacional Cahuita",
+  "name_en": null,
+  "province": "Limón",
+  "area": "Cahuita",
+  "lat": 9.73534,
+  "lon": -82.83397,
+  "coord_quality": "osm",
+  "coord_ref": "way/33557842",
+  "categories": [
+   "parks",
+   "beaches"
+  ],
+  "subcategories": [
+   {
+    "id": "wildlife",
+    "source": {
+     "name": "SINAC - Parque Nacional Cahuita",
+     "url": "https://www.sinac.go.cr/ES/ac/aclac/pnc/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   {
+    "id": "snorkeling",
+    "source": {
+     "name": "SINAC - Parque Nacional Cahuita",
+     "url": "https://www.sinac.go.cr/ES/ac/aclac/pnc/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   {
+    "id": "guided-walks",
+    "source": {
+     "name": "SINAC - Parque Nacional Cahuita",
+     "url": "https://www.sinac.go.cr/ES/ac/aclac/pnc/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   }
+  ],
+  "text_es": "Senderos por la costa caribeña, playas de arena blanca y arrecife de coral. Cuide las corrientes marinas y no nade en las zonas señaladas como peligrosas.",
+  "text_en": "Trails along the Caribbean coast, white sand beaches and a coral reef. Watch for sea currents and do not swim in areas marked as dangerous.",
+  "kids": {
+   "value": "unknown",
+   "source": null
+  },
+  "free": {
+   "value": "yes",
+   "source": {
+    "name": "SINAC - Parque Nacional Cahuita",
+    "url": "https://www.sinac.go.cr/ES/ac/aclac/pnc/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "dogs": {
+   "value": "not-allowed",
+   "source": {
+    "name": "SINAC - Parque Nacional Cahuita",
+    "url": "https://www.sinac.go.cr/ES/ac/aclac/pnc/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "warnings": {
+   "4x4": {
+    "value": "unknown",
+    "source": null
+   },
+   "rainy-season": {
+    "value": "unknown",
+    "source": null
+   },
+   "strong-currents": {
+    "value": "yes",
+    "source": {
+     "name": "ICT visitcostarica - folleto Cahuita",
+     "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/3_PN%20Cahuita.pdf",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   "booking-required": {
+    "value": "unknown",
+    "source": null
+   },
+   "guide-required": {
+    "value": "unknown",
+    "source": null
+   }
+  },
+  "price": {
+   "es": "Entrada Playa Blanca: contribución voluntaria en efectivo. Puerto Vargas: residentes ¢1130, niños ¢565, extranjeros $5,65.",
+   "en": "Playa Blanca entrance: voluntary cash contribution. Puerto Vargas: residents ¢1130, children ¢565, non-residents US$5.65.",
+   "source": {
+    "name": "SINAC - Parque Nacional Cahuita",
+    "url": "https://www.sinac.go.cr/ES/ac/aclac/pnc/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "hours": {
+   "es": "Ambos sectores, todos los días de 8 a.m. a 4 p.m.",
+   "en": "Both sectors, every day 8 a.m. to 4 p.m.",
+   "source": {
+    "name": "SINAC - Parque Nacional Cahuita",
+    "url": "https://www.sinac.go.cr/ES/ac/aclac/pnc/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "official_url": "https://www.sinac.go.cr/ES/ac/aclac/pnc/Paginas/default.aspx",
+  "videos": [],
+  "links": [
+   {
+    "name": "SINAC - Parque Nacional Cahuita",
+    "url": "https://www.sinac.go.cr/ES/ac/aclac/pnc/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "ICT visitcostarica - folleto Cahuita",
+    "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/3_PN%20Cahuita.pdf",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  ]
+ },
+ {
+  "id": "parque-nacional-santa-rosa",
+  "country": "cr",
+  "name": "Parque Nacional Santa Rosa",
+  "name_en": null,
+  "province": "Guanacaste",
+  "area": "Liberia",
+  "lat": 10.83599,
+  "lon": -85.61383,
+  "coord_quality": "osm",
+  "coord_ref": "node/13043474701",
+  "categories": [
+   "parks",
+   "beaches",
+   "culture"
+  ],
+  "subcategories": [
+   {
+    "id": "wildlife",
+    "source": {
+     "name": "SINAC - Parque Nacional Santa Rosa",
+     "url": "https://www.sinac.go.cr/ES/ac/acg/pnsr/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   {
+    "id": "surfing",
+    "source": {
+     "name": "SINAC - Parque Nacional Santa Rosa",
+     "url": "https://www.sinac.go.cr/ES/ac/acg/pnsr/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   {
+    "id": "museums",
+    "source": {
+     "name": "SINAC - Parque Nacional Santa Rosa",
+     "url": "https://www.sinac.go.cr/ES/ac/acg/pnsr/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   }
+  ],
+  "text_es": "Bosque seco y el museo La Casona, con asfalto hasta el sitio histórico. Playa Naranjo exige 4x4, no admite carros en época lluviosa y tiene oleaje fuerte y corrientes peligrosas.",
+  "text_en": "Dry forest and the La Casona museum, paved to the historic site. Playa Naranjo needs a 4x4, allows no vehicles in the rainy season and has heavy surf and dangerous currents.",
+  "kids": {
+   "value": "unknown",
+   "source": null
+  },
+  "free": {
+   "value": "no",
+   "source": {
+    "name": "SINAC - Parque Nacional Santa Rosa",
+    "url": "https://www.sinac.go.cr/ES/ac/acg/pnsr/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "dogs": {
+   "value": "not-allowed",
+   "source": {
+    "name": "SINAC - Servicios en línea (preguntas frecuentes)",
+    "url": "https://serviciosenlinea.sinac.go.cr/",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "warnings": {
+   "4x4": {
+    "value": "no",
+    "source": {
+     "name": "SINAC - Parque Nacional Santa Rosa",
+     "url": "https://www.sinac.go.cr/ES/ac/acg/pnsr/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   "rainy-season": {
+    "value": "yes",
+    "source": {
+     "name": "ICT visitcostarica - folleto Santa Rosa",
+     "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/15_PN%20Santa%20Rosa.pdf",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   "strong-currents": {
+    "value": "yes",
+    "source": {
+     "name": "ICT visitcostarica - folleto Santa Rosa",
+     "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/15_PN%20Santa%20Rosa.pdf",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   "booking-required": {
+    "value": "yes",
+    "source": {
+     "name": "SINAC - Parque Nacional Santa Rosa",
+     "url": "https://www.sinac.go.cr/ES/ac/acg/pnsr/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   "guide-required": {
+    "value": "unknown",
+    "source": null
+   }
+  },
+  "price": {
+   "es": "Adultos ¢1243, niños ¢565; extranjeros $16,95 y niños $5,65. Acampar: $4 más la entrada.",
+   "en": "Adults ¢1243, children ¢565; non-residents US$16.95, children US$5.65. Camping: US$4 plus entry.",
+   "source": {
+    "name": "SINAC - Parque Nacional Santa Rosa",
+    "url": "https://www.sinac.go.cr/ES/ac/acg/pnsr/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "hours": {
+   "es": "Miércoles a lunes, 8 a.m. a 3:30 p.m., con reserva previa.",
+   "en": "Wednesday to Monday, 8 a.m. to 3:30 p.m., with advance booking.",
+   "source": {
+    "name": "SINAC - Parque Nacional Santa Rosa",
+    "url": "https://www.sinac.go.cr/ES/ac/acg/pnsr/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "official_url": "https://reservaciones.acguanacaste.ac.cr/",
+  "videos": [],
+  "links": [
+   {
+    "name": "SINAC - Parque Nacional Santa Rosa",
+    "url": "https://www.sinac.go.cr/ES/ac/acg/pnsr/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "ACG - Reservaciones Playa Naranjo",
+    "url": "https://reservaciones.acguanacaste.ac.cr/en/naranjo",
+    "published": null,
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "ICT visitcostarica - folleto Santa Rosa",
+    "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/15_PN%20Santa%20Rosa.pdf",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  ]
+ },
+ {
+  "id": "parque-nacional-braulio-carrillo",
+  "country": "cr",
+  "name": "Parque Nacional Braulio Carrillo",
+  "name_en": null,
+  "province": "Heredia",
+  "area": "Ruta 32, sector Quebrada González",
+  "lat": 10.15794,
+  "lon": -83.94049,
+  "coord_quality": "osm",
+  "coord_ref": "way/698751114",
+  "categories": [
+   "parks",
+   "mountains"
+  ],
+  "subcategories": [
+   {
+    "id": "wildlife",
+    "source": {
+     "name": "SINAC - Parque Nacional Braulio Carrillo",
+     "url": "https://www.sinac.go.cr/ES/ac/accvc/pnbc/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   {
+    "id": "birdwatching",
+    "source": {
+     "name": "SINAC - Parque Nacional Braulio Carrillo",
+     "url": "https://www.sinac.go.cr/ES/ac/accvc/pnbc/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   {
+    "id": "camping",
+    "source": {
+     "name": "SINAC - Parque Nacional Braulio Carrillo",
+     "url": "https://www.sinac.go.cr/ES/ac/accvc/pnbc/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   }
+  ],
+  "text_es": "Bosque lluvioso denso junto a la carretera a Guápiles. En Quebrada González hay tres senderos cortos, miradores y parqueo. El sector Volcán Barva tiene rutas de montaña y zona para acampar.",
+  "text_en": "Dense rainforest beside the road to Guápiles. Quebrada González has three short trails, lookouts and parking. The Barva Volcano sector has mountain routes and a camping area.",
+  "kids": {
+   "value": "unknown",
+   "source": null
+  },
+  "free": {
+   "value": "no",
+   "source": {
+    "name": "SINAC - Parque Nacional Braulio Carrillo",
+    "url": "https://www.sinac.go.cr/ES/ac/accvc/pnbc/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "dogs": {
+   "value": "not-allowed",
+   "source": {
+    "name": "SINAC - Parque Nacional Braulio Carrillo",
+    "url": "https://www.sinac.go.cr/ES/ac/accvc/pnbc/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "warnings": {
+   "4x4": {
+    "value": "unknown",
+    "source": null
+   },
+   "rainy-season": {
+    "value": "unknown",
+    "source": null
+   },
+   "strong-currents": {
+    "value": "unknown",
+    "source": null
+   },
+   "booking-required": {
+    "value": "yes",
+    "source": {
+     "name": "SINAC - Parque Nacional Braulio Carrillo",
+     "url": "https://www.sinac.go.cr/ES/ac/accvc/pnbc/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   "guide-required": {
+    "value": "unknown",
+    "source": null
+   }
+  },
+  "price": {
+   "es": "Mayores de 13: ¢1130 nacionales, $13,56 extranjeros. Niños de 2 a 12: ¢565 y $5,65.",
+   "en": "Ages 13+: ¢1130 nationals, US$13.56 non-residents. Ages 2-12: ¢565 and US$5.65.",
+   "source": {
+    "name": "SINAC - Parque Nacional Braulio Carrillo",
+    "url": "https://www.sinac.go.cr/ES/ac/accvc/pnbc/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "hours": {
+   "es": "Todos los días, 8 a.m. a 3:30 p.m., incluidos feriados.",
+   "en": "Every day 8 a.m. to 3:30 p.m., holidays included.",
+   "source": {
+    "name": "SINAC - Parque Nacional Braulio Carrillo",
+    "url": "https://www.sinac.go.cr/ES/ac/accvc/pnbc/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "official_url": "https://www.sinac.go.cr/ES/ac/accvc/pnbc/Paginas/default.aspx",
+  "videos": [],
+  "links": [
+   {
+    "name": "SINAC - Parque Nacional Braulio Carrillo",
+    "url": "https://www.sinac.go.cr/ES/ac/accvc/pnbc/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "SINAC - Servicios en línea (preguntas frecuentes)",
+    "url": "https://serviciosenlinea.sinac.go.cr/",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  ]
+ },
+ {
+  "id": "parque-nacional-tapanti-macizo-de-la-muerte",
+  "country": "cr",
+  "name": "Parque Nacional Tapantí Macizo de la Muerte",
+  "name_en": null,
+  "province": "Cartago",
+  "area": "Orosi",
+  "lat": 9.76032,
+  "lon": -83.78442,
+  "coord_quality": "osm",
+  "coord_ref": "node/288612450",
+  "categories": [
+   "parks",
+   "rivers"
+  ],
+  "subcategories": [
+   {
+    "id": "wildlife",
+    "source": {
+     "name": "ICT visitcostarica - folleto Tapantí",
+     "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/16_PN%20Tapanti.pdf",
+     "published": "2023",
+     "checked_on": "2026-12-23"
+    }
+   }
+  ],
+  "text_es": "Bosque y ríos al sur de Orosi, con camino de lastre transitable en carro todo el año. Nadar en el río Orosi es peligroso y no se permite en el parque.",
+  "text_en": "Forest and rivers south of Orosi, on a gravel road passable by car all year. Swimming in the Orosi River is dangerous and not allowed in the park.",
+  "kids": {
+   "value": "unknown",
+   "source": null
+  },
+  "free": {
+   "value": "no",
+   "source": {
+    "name": "SINAC - Ficha Parque Nacional Tapantí",
+    "url": "https://demo.sinac.go.cr/ES/ASP/Ficha/pn-tapanti-macizo-de-la-muerte",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "dogs": {
+   "value": "not-allowed",
+   "source": {
+    "name": "SINAC - Ficha Parque Nacional Tapantí",
+    "url": "https://demo.sinac.go.cr/ES/ASP/Ficha/pn-tapanti-macizo-de-la-muerte",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "warnings": {
+   "4x4": {
+    "value": "no",
+    "source": {
+     "name": "ICT visitcostarica - folleto Tapantí",
+     "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/16_PN%20Tapanti.pdf",
+     "published": "2023",
+     "checked_on": "2026-12-23"
+    }
+   },
+   "rainy-season": {
+    "value": "unknown",
+    "source": null
+   },
+   "strong-currents": {
+    "value": "yes",
+    "source": {
+     "name": "ICT visitcostarica - folleto Tapantí",
+     "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/16_PN%20Tapanti.pdf",
+     "published": "2023",
+     "checked_on": "2026-12-23"
+    }
+   },
+   "booking-required": {
+    "value": "yes",
+    "source": {
+     "name": "ICT visitcostarica - folleto Tapantí",
+     "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/16_PN%20Tapanti.pdf",
+     "published": "2023",
+     "checked_on": "2026-12-23"
+    }
+   },
+   "guide-required": {
+    "value": "unknown",
+    "source": null
+   }
+  },
+  "price": {
+   "es": "Adultos ¢800 residentes, $10 extranjeros; niños de 2 a 12 ¢500 y $5. Sin IVA.",
+   "en": "Adults ¢800 residents, US$10 non-residents; children 2-12 ¢500 and US$5. Before tax.",
+   "source": {
+    "name": "SINAC - Ficha Parque Nacional Tapantí",
+    "url": "https://demo.sinac.go.cr/ES/ASP/Ficha/pn-tapanti-macizo-de-la-muerte",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "hours": {
+   "es": "Todos los días, 8 a.m. a 3:30 p.m., con ingreso por grupos.",
+   "en": "Every day 8 a.m. to 3:30 p.m., entry in groups.",
+   "source": {
+    "name": "SINAC - Ficha Parque Nacional Tapantí",
+    "url": "https://demo.sinac.go.cr/ES/ASP/Ficha/pn-tapanti-macizo-de-la-muerte",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "official_url": "https://demo.sinac.go.cr/ES/ASP/Ficha/pn-tapanti-macizo-de-la-muerte",
+  "videos": [],
+  "links": [
+   {
+    "name": "SINAC - Ficha Parque Nacional Tapantí",
+    "url": "https://demo.sinac.go.cr/ES/ASP/Ficha/pn-tapanti-macizo-de-la-muerte",
+    "published": null,
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "ICT visitcostarica - folleto Tapantí",
+    "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/16_PN%20Tapanti.pdf",
+    "published": "2023",
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "SINAC - Servicios en línea (preguntas frecuentes)",
+    "url": "https://serviciosenlinea.sinac.go.cr/",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  ]
+ },
+ {
+  "id": "parque-nacional-carara",
+  "country": "cr",
+  "name": "Parque Nacional Carara",
+  "name_en": null,
+  "province": "Puntarenas",
+  "area": "Tárcoles",
+  "lat": 9.79314,
+  "lon": -84.60227,
+  "coord_quality": "osm",
+  "coord_ref": "node/4818733922",
+  "categories": [
+   "parks"
+  ],
+  "subcategories": [
+   {
+    "id": "wildlife",
+    "source": {
+     "name": "SINAC - Parque Nacional Carara",
+     "url": "https://www.sinac.go.cr/ES/ac/acopac/pnc/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   {
+    "id": "wheelchair-access",
+    "source": {
+     "name": "SINAC - Parque Nacional Carara",
+     "url": "https://www.sinac.go.cr/ES/ac/acopac/pnc/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   }
+  ],
+  "text_es": "Bosque donde vive la lapa roja, cerca del río Tárcoles. Tiene un sendero de acceso universal de 1,2 km con bahías de descanso, baño adaptado y rotulación en braille.",
+  "text_en": "Forest home to the scarlet macaw, near the Tárcoles River. It has a 1.2 km universal access trail with rest bays, an adapted restroom and braille signs.",
+  "kids": {
+   "value": "unknown",
+   "source": null
+  },
+  "free": {
+   "value": "no",
+   "source": {
+    "name": "SINAC - Parque Nacional Carara",
+    "url": "https://www.sinac.go.cr/ES/ac/acopac/pnc/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "dogs": {
+   "value": "not-allowed",
+   "source": {
+    "name": "SINAC - Parque Nacional Carara",
+    "url": "https://www.sinac.go.cr/ES/ac/acopac/pnc/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "warnings": {
+   "4x4": {
+    "value": "unknown",
+    "source": null
+   },
+   "rainy-season": {
+    "value": "unknown",
+    "source": null
+   },
+   "strong-currents": {
+    "value": "unknown",
+    "source": null
+   },
+   "booking-required": {
+    "value": "yes",
+    "source": {
+     "name": "SINAC - Parque Nacional Carara",
+     "url": "https://www.sinac.go.cr/ES/ac/acopac/pnc/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   "guide-required": {
+    "value": "unknown",
+    "source": null
+   }
+  },
+  "price": {
+   "es": "Adultos ¢1000 + IVA residentes, $10 + IVA extranjeros; niños de 2 a 12 ¢500 y $5 + IVA.",
+   "en": "Adults ¢1000 + tax residents, US$10 + tax non-residents; children 2-12 ¢500 and US$5 + tax.",
+   "source": {
+    "name": "SINAC - Parque Nacional Carara",
+    "url": "https://www.sinac.go.cr/ES/ac/acopac/pnc/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "hours": {
+   "es": "Todos los días: 7 a.m. a 4 p.m. de diciembre a abril; 8 a.m. a 4 p.m. de mayo a noviembre.",
+   "en": "Daily: 7 a.m. to 4 p.m. December to April; 8 a.m. to 4 p.m. May to November.",
+   "source": {
+    "name": "SINAC - Tarifas de ingreso a áreas silvestres protegidas",
+    "url": "https://www.sinac.go.cr/ES/transprncia/rendcuent/27%20reas%20Silvestres%20Protegidas/Tarifas%20Ingreso%20ASP.pdf",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "official_url": "https://www.sinac.go.cr/ES/ac/acopac/pnc/Paginas/default.aspx",
+  "videos": [],
+  "links": [
+   {
+    "name": "SINAC - Parque Nacional Carara",
+    "url": "https://www.sinac.go.cr/ES/ac/acopac/pnc/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "SINAC - Servicios en línea (preguntas frecuentes)",
+    "url": "https://serviciosenlinea.sinac.go.cr/",
+    "published": null,
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "SINAC - Tarifas de ingreso a áreas silvestres protegidas",
+    "url": "https://www.sinac.go.cr/ES/transprncia/rendcuent/27%20reas%20Silvestres%20Protegidas/Tarifas%20Ingreso%20ASP.pdf",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  ]
+ },
+ {
+  "id": "parque-nacional-marino-ballena",
+  "country": "cr",
+  "name": "Parque Nacional Marino Ballena",
+  "name_en": null,
+  "province": "Puntarenas",
+  "area": "Uvita",
+  "lat": 9.15054,
+  "lon": -83.73523,
+  "coord_quality": "osm",
+  "coord_ref": "node/6281679287",
+  "categories": [
+   "parks",
+   "beaches"
+  ],
+  "subcategories": [
+   {
+    "id": "wildlife",
+    "source": {
+     "name": "SINAC - Parque Nacional Marino Ballena",
+     "url": "https://www.sinac.go.cr/ES/ac/acosa/pnmb/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   {
+    "id": "snorkeling",
+    "source": {
+     "name": "SINAC - Parque Nacional Marino Ballena",
+     "url": "https://www.sinac.go.cr/ES/ac/acosa/pnmb/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   {
+    "id": "surfing",
+    "source": {
+     "name": "SINAC - Parque Nacional Marino Ballena",
+     "url": "https://www.sinac.go.cr/ES/ac/acosa/pnmb/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   {
+    "id": "diving",
+    "source": {
+     "name": "SINAC - Parque Nacional Marino Ballena",
+     "url": "https://www.sinac.go.cr/ES/ac/acosa/pnmb/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   }
+  ],
+  "text_es": "La Cola de Ballena solo se recorre con marea baja: revise la tabla de mareas. Hay corrientes marinas y ballenas jorobadas en temporada. El sector Piñuela cerró en noviembre de 2026.",
+  "text_en": "The Whale's Tail can only be walked at low tide, so check the tide table. There are sea currents and seasonal humpback whales. The Piñuela sector closed in November 2026.",
+  "kids": {
+   "value": "unknown",
+   "source": null
+  },
+  "free": {
+   "value": "no",
+   "source": {
+    "name": "SINAC - Parque Nacional Marino Ballena",
+    "url": "https://www.sinac.go.cr/ES/ac/acosa/pnmb/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "dogs": {
+   "value": "not-allowed",
+   "source": {
+    "name": "SINAC - Parque Nacional Marino Ballena",
+    "url": "https://www.sinac.go.cr/ES/ac/acosa/pnmb/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "warnings": {
+   "4x4": {
+    "value": "unknown",
+    "source": null
+   },
+   "rainy-season": {
+    "value": "unknown",
+    "source": null
+   },
+   "strong-currents": {
+    "value": "yes",
+    "source": {
+     "name": "SINAC - Parque Nacional Marino Ballena",
+     "url": "https://www.sinac.go.cr/ES/ac/acosa/pnmb/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   "booking-required": {
+    "value": "no",
+    "source": {
+     "name": "SINAC - Parque Nacional Marino Ballena",
+     "url": "https://www.sinac.go.cr/ES/ac/acosa/pnmb/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   "guide-required": {
+    "value": "unknown",
+    "source": null
+   }
+  },
+  "price": {
+   "es": "Adulto residente ¢1130, niño ¢565; extranjero $6,78, niño $5,65. Pago solo con tarjeta.",
+   "en": "Resident adult ¢1130, child ¢565; non-resident US$6.78, child US$5.65. Cards only.",
+   "source": {
+    "name": "SINAC - Parque Nacional Marino Ballena",
+    "url": "https://www.sinac.go.cr/ES/ac/acosa/pnmb/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "hours": {
+   "es": "Uvita 7 a.m. a 5 p.m., Colonia 7 a.m. a 6 p.m., Ballena 8 a.m. a 4 p.m.",
+   "en": "Uvita 7 a.m. to 5 p.m., Colonia 7 a.m. to 6 p.m., Ballena 8 a.m. to 4 p.m.",
+   "source": {
+    "name": "SINAC - Parque Nacional Marino Ballena",
+    "url": "https://www.sinac.go.cr/ES/ac/acosa/pnmb/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "official_url": "https://www.sinac.go.cr/ES/ac/acosa/pnmb/Paginas/default.aspx",
+  "videos": [],
+  "links": [
+   {
+    "name": "SINAC - Parque Nacional Marino Ballena",
+    "url": "https://www.sinac.go.cr/ES/ac/acosa/pnmb/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "The Tico Times - 5 parks with closed trails or new rules",
+    "url": "https://ticotimes.net/2026/11/12/costa-rica-park-trails-closed-high-season",
+    "published": "2026-11-12",
+    "checked_on": "2026-12-23"
+   }
+  ]
+ },
+ {
+  "id": "parque-nacional-palo-verde",
+  "country": "cr",
+  "name": "Parque Nacional Palo Verde",
+  "name_en": null,
+  "province": "Guanacaste",
+  "area": "Bagaces",
+  "lat": 10.3501,
+  "lon": -85.30705,
+  "coord_quality": "osm",
+  "coord_ref": "relation/10323890",
+  "categories": [
+   "parks"
+  ],
+  "subcategories": [
+   {
+    "id": "wildlife",
+    "source": {
+     "name": "SINAC - Parque Nacional Palo Verde",
+     "url": "https://www.sinac.go.cr/ES/ac/acat/pnpv/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   }
+  ],
+  "text_es": "Humedal junto al río Tempisque para observar aves, con senderos y miradores. En época lluviosa es preferible llegar en 4x4 por el estado del camino.",
+  "text_en": "Wetland beside the Tempisque River for birdwatching, with trails and lookouts. In the rainy season a 4x4 is preferable because of the road.",
+  "kids": {
+   "value": "unknown",
+   "source": null
+  },
+  "free": {
+   "value": "no",
+   "source": {
+    "name": "SINAC - Parque Nacional Palo Verde",
+    "url": "https://www.sinac.go.cr/ES/ac/acat/pnpv/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "dogs": {
+   "value": "not-allowed",
+   "source": {
+    "name": "SINAC - Servicios en línea (preguntas frecuentes)",
+    "url": "https://serviciosenlinea.sinac.go.cr/",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "warnings": {
+   "4x4": {
+    "value": "unknown",
+    "source": null
+   },
+   "rainy-season": {
+    "value": "yes",
+    "source": {
+     "name": "SINAC - Parque Nacional Palo Verde",
+     "url": "https://www.sinac.go.cr/ES/ac/acat/pnpv/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   "strong-currents": {
+    "value": "unknown",
+    "source": null
+   },
+   "booking-required": {
+    "value": "unknown",
+    "source": null
+   },
+   "guide-required": {
+    "value": "unknown",
+    "source": null
+   }
+  },
+  "price": {
+   "es": "Residentes: adulto ¢1130, niño ¢565. Extranjeros: $13,56 y $5,65. Solo tarjeta.",
+   "en": "Residents: adult ¢1130, child ¢565. Non-residents: US$13.56 and US$5.65. Cards only.",
+   "source": {
+    "name": "SINAC - Parque Nacional Palo Verde",
+    "url": "https://www.sinac.go.cr/ES/ac/acat/pnpv/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "hours": {
+   "es": "Lunes a domingo, 8 a.m. a 4 p.m.",
+   "en": "Every day, 8 a.m. to 4 p.m.",
+   "source": {
+    "name": "SINAC - Parque Nacional Palo Verde",
+    "url": "https://www.sinac.go.cr/ES/ac/acat/pnpv/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "official_url": "https://www.sinac.go.cr/ES/ac/acat/pnpv/Paginas/default.aspx",
+  "videos": [],
+  "links": [
+   {
+    "name": "SINAC - Parque Nacional Palo Verde",
+    "url": "https://www.sinac.go.cr/ES/ac/acat/pnpv/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "SINAC - Servicios en línea (preguntas frecuentes)",
+    "url": "https://serviciosenlinea.sinac.go.cr/",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  ]
+ },
+ {
+  "id": "parque-nacional-barra-honda",
+  "country": "cr",
+  "name": "Parque Nacional Barra Honda",
+  "name_en": null,
+  "province": "Guanacaste",
+  "area": "Nicoya",
+  "lat": 10.17601,
+  "lon": -85.37215,
+  "coord_quality": "osm",
+  "coord_ref": "node/6762491489",
+  "categories": [
+   "parks"
+  ],
+  "subcategories": [
+   {
+    "id": "guided-walks",
+    "source": {
+     "name": "SINAC - Parque Nacional Barra Honda",
+     "url": "https://www.sinac.go.cr/ES/ac/act/pnbh2/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   }
+  ],
+  "text_es": "Cavernas de piedra caliza y senderos en bosque seco. A la caverna Terciopelo se baja por escalera con guía y equipo; se recomienda para mayores de 10 años y no para personas con hipertensión, vértigo o claustrofobia.",
+  "text_en": "Limestone caves and dry forest trails. Terciopelo cave is reached by ladder with a guide and gear; recommended over age 10 and not for people with high blood pressure, vertigo or claustrophobia.",
+  "kids": {
+   "value": "unknown",
+   "source": null
+  },
+  "free": {
+   "value": "no",
+   "source": {
+    "name": "SINAC - Ficha Parque Nacional Barra Honda",
+    "url": "https://demo.sinac.go.cr/ES/ASP/Ficha/pn-barra-honda",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "dogs": {
+   "value": "not-allowed",
+   "source": {
+    "name": "ICT visitcostarica - folleto Barra Honda",
+    "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/1_PN%20Barra%20Honda.pdf",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "warnings": {
+   "4x4": {
+    "value": "unknown",
+    "source": null
+   },
+   "rainy-season": {
+    "value": "unknown",
+    "source": null
+   },
+   "strong-currents": {
+    "value": "unknown",
+    "source": null
+   },
+   "booking-required": {
+    "value": "unknown",
+    "source": null
+   },
+   "guide-required": {
+    "value": "yes",
+    "source": {
+     "name": "SINAC - Parque Nacional Barra Honda",
+     "url": "https://www.sinac.go.cr/ES/ac/act/pnbh2/Paginas/default.aspx",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   }
+  },
+  "price": {
+   "es": "Entrada ¢1130 nacionales, $13,56 extranjeros (senderos y mirador). El guía de cavernas se paga aparte.",
+   "en": "Entry ¢1130 nationals, US$13.56 non-residents (trails and lookout). Cave guide costs extra.",
+   "source": {
+    "name": "SINAC - Ficha Parque Nacional Barra Honda",
+    "url": "https://demo.sinac.go.cr/ES/ASP/Ficha/pn-barra-honda",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "hours": {
+   "es": "Visitación de 8 a.m. a 3 p.m.; otra página de SINAC indica ingreso hasta la 1 p.m. Llegue temprano.",
+   "en": "Visits 8 a.m. to 3 p.m.; another SINAC page says last entry is 1 p.m. Arrive early.",
+   "source": {
+    "name": "SINAC - Ficha Parque Nacional Barra Honda",
+    "url": "https://demo.sinac.go.cr/ES/ASP/Ficha/pn-barra-honda",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "official_url": "https://www.sinac.go.cr/ES/ac/act/pnbh2/Paginas/default.aspx",
+  "videos": [],
+  "links": [
+   {
+    "name": "SINAC - Parque Nacional Barra Honda",
+    "url": "https://www.sinac.go.cr/ES/ac/act/pnbh2/Paginas/default.aspx",
+    "published": null,
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "SINAC - Ficha Parque Nacional Barra Honda",
+    "url": "https://demo.sinac.go.cr/ES/ASP/Ficha/pn-barra-honda",
+    "published": null,
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "ICT visitcostarica - folleto Barra Honda",
+    "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/1_PN%20Barra%20Honda.pdf",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  ]
+ },
+ {
+  "id": "rio-termal-el-choyin",
+  "country": "cr",
+  "name": "Río termal El Choyín",
+  "name_en": null,
+  "province": "Alajuela",
+  "area": "La Fortuna",
+  "lat": 10.4886,
+  "lon": -84.72397,
+  "coord_quality": "osm",
+  "coord_ref": "node/4368622601",
+  "categories": [
+   "hot-springs",
+   "rivers"
+  ],
+  "subcategories": [
+   {
+    "id": "hot-springs-free",
+    "source": {
+     "name": "Sally Sees - El Choyin free hot springs",
+     "url": "https://sallysees.com/?p=10778",
+     "published": "2025-04-01",
+     "checked_on": "2026-12-23"
+    }
+   }
+  ],
+  "text_es": "Tramo de río de agua caliente natural junto a la carretera, cerca de Tabacón, poco profundo y muy concurrido. Hay piedras filosas y cuidacarros que cobran sin ser oficiales. Existe además un local privado de nombre similar.",
+  "text_en": "A naturally warm stretch of river by the road near Tabacón, shallow and very crowded. Expect sharp rocks and unofficial parking attendants asking for money. A private business with a similar name also exists.",
+  "kids": {
+   "value": "unknown",
+   "source": null
+  },
+  "free": {
+   "value": "yes",
+   "source": {
+    "name": "Sally Sees - El Choyin free hot springs",
+    "url": "https://sallysees.com/?p=10778",
+    "published": "2025-04-01",
+    "checked_on": "2026-12-23"
+   }
+  },
+  "dogs": {
+   "value": "unknown",
+   "source": null
+  },
+  "warnings": {
+   "4x4": {
+    "value": "unknown",
+    "source": null
+   },
+   "rainy-season": {
+    "value": "unknown",
+    "source": null
+   },
+   "strong-currents": {
+    "value": "unknown",
+    "source": null
+   },
+   "booking-required": {
+    "value": "unknown",
+    "source": null
+   },
+   "guide-required": {
+    "value": "unknown",
+    "source": null
+   }
+  },
+  "price": null,
+  "hours": null,
+  "official_url": null,
+  "videos": [],
+  "links": [
+   {
+    "name": "Sally Sees - El Choyin free hot springs",
+    "url": "https://sallysees.com/?p=10778",
+    "published": "2025-04-01",
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "Walk My World - El Choyin",
+    "url": "https://walkmyworld.com/posts/el-choyin-free-hot-springs-la-fortuna",
+    "published": "2023-03-10",
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "Teletica - El Choyín",
+    "url": "https://www.teletica.com/masqn/el-choyin-disfrute-de-las-aguas-termales-del-rio-tabacon_373802",
+    "published": "2024-12-12",
+    "checked_on": "2026-12-23"
+   }
+  ]
+ },
+ {
+  "id": "termales-del-bosque",
+  "country": "cr",
+  "name": "Hotel Termales del Bosque",
+  "name_en": null,
+  "province": "Alajuela",
+  "area": "Ciudad Quesada",
+  "lat": 10.36834,
+  "lon": -84.38093,
+  "coord_quality": "osm",
+  "coord_ref": "node/365314379",
+  "categories": [
+   "hot-springs"
+  ],
+  "subcategories": [
+   {
+    "id": "hot-springs-paid",
+    "source": {
+     "name": "Hotel Termales del Bosque - sitio oficial",
+     "url": "https://termalesdelbosquecr.com/index/en/",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   }
+  ],
+  "text_es": "Hotel en San Carlos con ocho piscinas termales de distintas temperaturas entre el bosque y senderos. Además del hospedaje, anuncia pase de día; consulte el precio antes de ir.",
+  "text_en": "Hotel in San Carlos with eight thermal pools at different temperatures in the forest, plus trails. Besides lodging it advertises a day pass; ask for the price before going.",
+  "kids": {
+   "value": "unknown",
+   "source": null
+  },
+  "free": {
+   "value": "no",
+   "source": {
+    "name": "Hotel Termales del Bosque - sitio oficial",
+    "url": "https://termalesdelbosquecr.com/index/en/",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "dogs": {
+   "value": "unknown",
+   "source": null
+  },
+  "warnings": {
+   "4x4": {
+    "value": "unknown",
+    "source": null
+   },
+   "rainy-season": {
+    "value": "unknown",
+    "source": null
+   },
+   "strong-currents": {
+    "value": "unknown",
+    "source": null
+   },
+   "booking-required": {
+    "value": "unknown",
+    "source": null
+   },
+   "guide-required": {
+    "value": "unknown",
+    "source": null
+   }
+  },
+  "price": null,
+  "hours": null,
+  "official_url": "https://termalesdelbosquecr.com/index/en/",
+  "videos": [],
+  "links": [
+   {
+    "name": "Hotel Termales del Bosque - sitio oficial",
+    "url": "https://termalesdelbosquecr.com/index/en/",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  ]
+ },
+ {
+  "id": "valle-de-orosi",
+  "country": "cr",
+  "name": "Valle de Orosi",
+  "name_en": null,
+  "province": "Cartago",
+  "area": "Orosi",
+  "lat": 9.79747,
+  "lon": -83.85551,
+  "coord_quality": "osm",
+  "coord_ref": "way/517354437",
+  "categories": [
+   "hot-springs",
+   "mountains",
+   "culture"
+  ],
+  "subcategories": [
+   {
+    "id": "hot-springs-paid",
+    "source": {
+     "name": "Hola - Hacienda Orosi",
+     "url": "https://www.hola.com/viajes/20260712912172/chayanne-costa-rica-hacienda-orosi-piscinas-termales/",
+     "published": "2026-07-12",
+     "checked_on": "2026-12-23"
+    }
+   },
+   {
+    "id": "churches",
+    "source": {
+     "name": "CRHoy - Descubra Orosi",
+     "url": "https://crhoy.com/economia/quehacerhoy-tiene-planes-para-estos-dias-libres-descubra-los-tesoros-que-tiene-orosi/",
+     "published": "2023-03-31",
+     "checked_on": "2026-12-23"
+    }
+   }
+  ],
+  "text_es": "Valle de Cartago con su iglesia colonial, miradores y piscinas de aguas termales. Hacienda Orosi tiene varias piscinas de distintas temperaturas y senderos.",
+  "text_en": "A Cartago valley with its colonial church, lookouts and thermal pools. Hacienda Orosi has several pools at different temperatures and walking trails.",
+  "kids": {
+   "value": "yes",
+   "source": {
+    "name": "Teletica - Hacienda Orosi",
+    "url": "https://www.teletica.com/amp/7-estrellas/hacienda-orosi-naturaleza-descanso-y-bienestar-en-el-corazon-de-cartago_400914",
+    "published": "2026-01-22",
+    "checked_on": "2026-12-23"
+   }
+  },
+  "free": {
+   "value": "unknown",
+   "source": null
+  },
+  "dogs": {
+   "value": "unknown",
+   "source": null
+  },
+  "warnings": {
+   "4x4": {
+    "value": "no",
+    "source": {
+     "name": "CRHoy - Descubra Orosi",
+     "url": "https://crhoy.com/economia/quehacerhoy-tiene-planes-para-estos-dias-libres-descubra-los-tesoros-que-tiene-orosi/",
+     "published": "2023-03-31",
+     "checked_on": "2026-12-23"
+    }
+   },
+   "rainy-season": {
+    "value": "unknown",
+    "source": null
+   },
+   "strong-currents": {
+    "value": "unknown",
+    "source": null
+   },
+   "booking-required": {
+    "value": "unknown",
+    "source": null
+   },
+   "guide-required": {
+    "value": "unknown",
+    "source": null
+   }
+  },
+  "price": {
+   "es": "Hacienda Orosi: pase de día o de noche ¢30.000 con parqueo y toalla, según nota de julio 2026. Confirme.",
+   "en": "Hacienda Orosi: day or night pass ¢30,000 including parking and towel, per a July 2026 article. Confirm.",
+   "source": {
+    "name": "Hola - Hacienda Orosi",
+    "url": "https://www.hola.com/viajes/20260712912172/chayanne-costa-rica-hacienda-orosi-piscinas-termales/",
+    "published": "2026-07-12",
+    "checked_on": "2026-12-23"
+   }
+  },
+  "hours": {
+   "es": "Piscinas termales de Hacienda Orosi: todos los días de 9:00 a 21:00.",
+   "en": "Hacienda Orosi thermal pools: daily 9:00 to 21:00.",
+   "source": {
+    "name": "Hacienda Orosi - sitio oficial",
+    "url": "https://haciendaorosi.com/",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "official_url": null,
+  "videos": [],
+  "links": [
+   {
+    "name": "Hacienda Orosi - sitio oficial",
+    "url": "https://haciendaorosi.com/",
+    "published": null,
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "CRHoy - Descubra Orosi",
+    "url": "https://crhoy.com/economia/quehacerhoy-tiene-planes-para-estos-dias-libres-descubra-los-tesoros-que-tiene-orosi/",
+    "published": "2023-03-31",
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "Teletica - Hacienda Orosi",
+    "url": "https://www.teletica.com/amp/7-estrellas/hacienda-orosi-naturaleza-descanso-y-bienestar-en-el-corazon-de-cartago_400914",
+    "published": "2026-01-22",
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "Hola - Hacienda Orosi",
+    "url": "https://www.hola.com/viajes/20260712912172/chayanne-costa-rica-hacienda-orosi-piscinas-termales/",
+    "published": "2026-07-12",
+    "checked_on": "2026-12-23"
+   }
+  ]
+ },
+ {
+  "id": "montanas-de-cariblanco",
+  "country": "cr",
+  "name": "Montañas de Cariblanco",
+  "name_en": null,
+  "province": "San José",
+  "area": "Matinilla, Santa Ana",
+  "lat": 9.88165,
+  "lon": -84.16511,
+  "coord_quality": "osm",
+  "coord_ref": "way/1241533694",
+  "categories": [
+   "mountains",
+   "waterfalls",
+   "pets"
+  ],
+  "subcategories": [
+   {
+    "id": "hiking-moderate",
+    "source": {
+     "name": "Qué Buen Lugar - Cariblanco Mountains",
+     "url": "https://quebuenlugar.com/en/lugares/montanasdecariblanco",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   {
+    "id": "dog-mountain",
+    "source": {
+     "name": "Qué Buen Lugar - Cariblanco Mountains",
+     "url": "https://quebuenlugar.com/en/lugares/montanasdecariblanco",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   }
+  ],
+  "text_es": "Caminata corta con buena pendiente entre cafetales y río hasta una catarata; el final es técnico y tiene cables. No se permite bañarse en la catarata porque abastece tanques de agua potable.",
+  "text_en": "A short, steep hike through coffee fields and along a river to a waterfall; the last part is technical, with cables. Bathing at the waterfall is banned because it feeds drinking water tanks.",
+  "kids": {
+   "value": "yes",
+   "source": {
+    "name": "Qué Buen Lugar - Cariblanco Mountains",
+    "url": "https://quebuenlugar.com/en/lugares/montanasdecariblanco",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "free": {
+   "value": "no",
+   "source": {
+    "name": "Qué Buen Lugar - Cariblanco Mountains",
+    "url": "https://quebuenlugar.com/en/lugares/montanasdecariblanco",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "dogs": {
+   "value": "welcome",
+   "source": {
+    "name": "Qué Buen Lugar - Cariblanco Mountains",
+    "url": "https://quebuenlugar.com/en/lugares/montanasdecariblanco",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "warnings": {
+   "4x4": {
+    "value": "no",
+    "source": {
+     "name": "Qué Buen Lugar - Cariblanco Mountains",
+     "url": "https://quebuenlugar.com/en/lugares/montanasdecariblanco",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   "rainy-season": {
+    "value": "unknown",
+    "source": null
+   },
+   "strong-currents": {
+    "value": "unknown",
+    "source": null
+   },
+   "booking-required": {
+    "value": "yes",
+    "source": {
+     "name": "Qué Buen Lugar - Cariblanco Mountains",
+     "url": "https://quebuenlugar.com/en/lugares/montanasdecariblanco",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   "guide-required": {
+    "value": "unknown",
+    "source": null
+   }
+  },
+  "price": {
+   "es": "Menos de ¢5.000; confirme al reservar al 8843 9376.",
+   "en": "Under ¢5,000; confirm when booking at 8843 9376.",
+   "source": {
+    "name": "Qué Buen Lugar - Cariblanco Mountains",
+    "url": "https://quebuenlugar.com/en/lugares/montanasdecariblanco",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "hours": {
+   "es": "Sábados y domingos, 7 a.m. a 3 p.m.",
+   "en": "Saturdays and Sundays, 7 a.m. to 3 p.m.",
+   "source": {
+    "name": "Qué Buen Lugar - Cariblanco Mountains",
+    "url": "https://quebuenlugar.com/en/lugares/montanasdecariblanco",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "official_url": null,
+  "videos": [],
+  "links": [
+   {
+    "name": "Qué Buen Lugar - Cariblanco Mountains",
+    "url": "https://quebuenlugar.com/en/lugares/montanasdecariblanco",
+    "published": null,
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "Wanderlog - Montañas de Cariblanco",
+    "url": "https://app.wanderlog.com/place/details/2556431",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  ]
+ },
+ {
+  "id": "hacienda-la-chimba",
+  "country": "cr",
+  "name": "Hacienda La Chimba",
+  "name_en": null,
+  "province": "San José",
+  "area": "Santa Ana",
+  "lat": 9.9194,
+  "lon": -84.19333,
+  "coord_quality": "osm",
+  "coord_ref": "node/10537918800",
+  "categories": [
+   "mountains",
+   "pets"
+  ],
+  "subcategories": [
+   {
+    "id": "dog-mountain",
+    "source": {
+     "name": "La República - La Mano del Mantra",
+     "url": "https://www.larepublica.net/noticia/senderistas-una-caminata-de-diez-kilometros-le-permitira-llegar-a-la-mano-del-mantra",
+     "published": "2020-09-17",
+     "checked_on": "2026-12-23"
+    }
+   }
+  ],
+  "text_es": "Finca cafetalera con el sendero Mantra, de 3, 5 o 9 km, que lleva a una mano gigante con vista entre cafetales. Reciben mascotas; conviene que estén acostumbradas a caminar.",
+  "text_en": "Coffee farm with the Mantra trail, 3, 5 or 9 km, leading to a giant hand with views among the coffee. Pets are welcome, ideally ones used to walking.",
+  "kids": {
+   "value": "unknown",
+   "source": null
+  },
+  "free": {
+   "value": "no",
+   "source": {
+    "name": "La República - La Mano del Mantra",
+    "url": "https://www.larepublica.net/noticia/senderistas-una-caminata-de-diez-kilometros-le-permitira-llegar-a-la-mano-del-mantra",
+    "published": "2020-09-17",
+    "checked_on": "2026-12-23"
+   }
+  },
+  "dogs": {
+   "value": "welcome",
+   "source": {
+    "name": "Hacienda La Chimba - sitio oficial",
+    "url": "https://haciendalachimba.com/",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "warnings": {
+   "4x4": {
+    "value": "no",
+    "source": {
+     "name": "La República - La Mano del Mantra",
+     "url": "https://www.larepublica.net/noticia/senderistas-una-caminata-de-diez-kilometros-le-permitira-llegar-a-la-mano-del-mantra",
+     "published": "2020-09-17",
+     "checked_on": "2026-12-23"
+    }
+   },
+   "rainy-season": {
+    "value": "unknown",
+    "source": null
+   },
+   "strong-currents": {
+    "value": "unknown",
+    "source": null
+   },
+   "booking-required": {
+    "value": "unknown",
+    "source": null
+   },
+   "guide-required": {
+    "value": "unknown",
+    "source": null
+   }
+  },
+  "price": {
+   "es": "Sendero Mantra ¢5.000 por persona en 2020; confirme el precio actual.",
+   "en": "Mantra trail ¢5,000 per person in 2020; confirm the current price.",
+   "source": {
+    "name": "La República - La Mano del Mantra",
+    "url": "https://www.larepublica.net/noticia/senderistas-una-caminata-de-diez-kilometros-le-permitira-llegar-a-la-mano-del-mantra",
+    "published": "2020-09-17",
+    "checked_on": "2026-12-23"
+   }
+  },
+  "hours": {
+   "es": "Sendero Mantra: lunes a domingo, 5:30 a.m. a 2:30 p.m.",
+   "en": "Mantra trail: daily, 5:30 a.m. to 2:30 p.m.",
+   "source": {
+    "name": "Hacienda La Chimba - Mantra Trail",
+    "url": "https://lachimbacr.com/mantra-trail/",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "official_url": "https://haciendalachimba.com/",
+  "videos": [],
+  "links": [
+   {
+    "name": "Hacienda La Chimba - sitio oficial",
+    "url": "https://haciendalachimba.com/",
+    "published": null,
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "Hacienda La Chimba - Mantra Trail",
+    "url": "https://lachimbacr.com/mantra-trail/",
+    "published": null,
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "La República - La Mano del Mantra",
+    "url": "https://www.larepublica.net/noticia/senderistas-una-caminata-de-diez-kilometros-le-permitira-llegar-a-la-mano-del-mantra",
+    "published": "2020-09-17",
+    "checked_on": "2026-12-23"
+   }
+  ]
+ },
+ {
+  "id": "laguna-de-hule",
+  "country": "cr",
+  "name": "Laguna de Hule",
+  "name_en": null,
+  "province": "Alajuela",
+  "area": "Los Ángeles, Río Cuarto",
+  "lat": 10.29828,
+  "lon": -84.20798,
+  "coord_quality": "osm",
+  "coord_ref": "node/1252106071",
+  "categories": [
+   "rivers"
+  ],
+  "subcategories": [
+   {
+    "id": "kayaking",
+    "source": {
+     "name": "GO! Tours - Laguna de Hule",
+     "url": "https://gotourscostarica.com/blog/laguna-de-hule",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   }
+  ],
+  "text_es": "Laguna volcánica profunda dentro del refugio Bosque Alegre, a la que se llega a pie por un sendero en el bosque. Los últimos kilómetros son de lastre y empeoran con lluvia.",
+  "text_en": "A deep volcanic lake in the Bosque Alegre refuge, reached on foot by a forest path. The last kilometres are gravel and get worse in the rain.",
+  "kids": {
+   "value": "unknown",
+   "source": null
+  },
+  "free": {
+   "value": "unknown",
+   "source": null
+  },
+  "dogs": {
+   "value": "unknown",
+   "source": null
+  },
+  "warnings": {
+   "4x4": {
+    "value": "unknown",
+    "source": null
+   },
+   "rainy-season": {
+    "value": "yes",
+    "source": {
+     "name": "Qué Buen Lugar - Laguna Hule",
+     "url": "https://quebuenlugar.com/es/lugares/laguna-hule/",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   "strong-currents": {
+    "value": "unknown",
+    "source": null
+   },
+   "booking-required": {
+    "value": "unknown",
+    "source": null
+   },
+   "guide-required": {
+    "value": "unknown",
+    "source": null
+   }
+  },
+  "price": null,
+  "hours": null,
+  "official_url": null,
+  "videos": [],
+  "links": [
+   {
+    "name": "Qué Buen Lugar - Laguna Hule",
+    "url": "https://quebuenlugar.com/es/lugares/laguna-hule/",
+    "published": null,
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "EcuRed - Laguna Hule",
+    "url": "https://www.ecured.cu/Laguna_Hule",
+    "published": null,
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "Komoot - Laguna de Hule",
+    "url": "https://www.komoot.com/highlight/6370496",
+    "published": null,
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "GO! Tours - Laguna de Hule",
+    "url": "https://gotourscostarica.com/blog/laguna-de-hule",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  ]
+ },
+ {
+  "id": "senderos-la-arboleda",
+  "country": "cr",
+  "name": "Senderos La Arboleda",
+  "name_en": null,
+  "province": "Alajuela",
+  "area": "La Guácima",
+  "lat": 9.93681,
+  "lon": -84.29039,
+  "coord_quality": "osm",
+  "coord_ref": "node/10800426349",
+  "categories": [
+   "mountains",
+   "pets"
+  ],
+  "subcategories": [
+   {
+    "id": "hiking-moderate",
+    "source": {
+     "name": "Qué Buen Lugar - Senderos La Arboleda",
+     "url": "https://quebuenlugar.com/en/lugares/senderos-la-arboleda-la-guacima-2",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   {
+    "id": "biking",
+    "source": {
+     "name": "Qué Buen Lugar - Senderos La Arboleda",
+     "url": "https://quebuenlugar.com/en/lugares/senderos-la-arboleda-la-guacima-2",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   {
+    "id": "dog-mountain",
+    "source": {
+     "name": "Qué Buen Lugar - Senderos La Arboleda",
+     "url": "https://quebuenlugar.com/en/lugares/senderos-la-arboleda-la-guacima-2",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   }
+  ],
+  "text_es": "Finca con senderos de unos 6 km bajo sombra, para caminar o andar en bici, con mirador y parqueo. Hace mucho calor, así que lleve agua. No es accesible en silla de ruedas.",
+  "text_en": "A farm with about 6 km of shaded trails for walking or cycling, with a viewpoint and parking. It gets very hot, so bring water. Not wheelchair accessible.",
+  "kids": {
+   "value": "yes",
+   "source": {
+    "name": "Qué Buen Lugar - Senderos La Arboleda",
+    "url": "https://quebuenlugar.com/en/lugares/senderos-la-arboleda-la-guacima-2",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "free": {
+   "value": "no",
+   "source": {
+    "name": "Qué Buen Lugar - Senderos La Arboleda",
+    "url": "https://quebuenlugar.com/en/lugares/senderos-la-arboleda-la-guacima-2",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "dogs": {
+   "value": "welcome",
+   "source": {
+    "name": "Qué Buen Lugar - Senderos La Arboleda",
+    "url": "https://quebuenlugar.com/en/lugares/senderos-la-arboleda-la-guacima-2",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "warnings": {
+   "4x4": {
+    "value": "no",
+    "source": {
+     "name": "Qué Buen Lugar - Senderos La Arboleda",
+     "url": "https://quebuenlugar.com/en/lugares/senderos-la-arboleda-la-guacima-2",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   "rainy-season": {
+    "value": "unknown",
+    "source": null
+   },
+   "strong-currents": {
+    "value": "unknown",
+    "source": null
+   },
+   "booking-required": {
+    "value": "unknown",
+    "source": null
+   },
+   "guide-required": {
+    "value": "unknown",
+    "source": null
+   }
+  },
+  "price": {
+   "es": "¢2.000 por persona (sin fecha; confirme al 8920-8688).",
+   "en": "¢2,000 per person (undated; confirm at 8920-8688).",
+   "source": {
+    "name": "Qué Buen Lugar - Senderos La Arboleda",
+    "url": "https://quebuenlugar.com/en/lugares/senderos-la-arboleda-la-guacima-2",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "hours": null,
+  "official_url": null,
+  "videos": [],
+  "links": [
+   {
+    "name": "Qué Buen Lugar - Senderos La Arboleda",
+    "url": "https://quebuenlugar.com/en/lugares/senderos-la-arboleda-la-guacima-2",
+    "published": null,
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "Movete en el Mundo - lugares pet friendly",
+    "url": "https://moveteenelmundo.com/lugares-pet-friendly-en-costa-rica/",
+    "published": "2021-01-12",
+    "checked_on": "2026-12-23"
+   }
+  ]
+ },
+ {
+  "id": "parque-recreativo-universidad-para-la-paz",
+  "country": "cr",
+  "name": "Parque Recreativo de la Universidad para la Paz",
+  "name_en": null,
+  "province": "San José",
+  "area": "El Rodeo, Ciudad Colón",
+  "lat": 9.91912,
+  "lon": -84.27786,
+  "coord_quality": "osm",
+  "coord_ref": "way/352861237",
+  "categories": [
+   "mountains",
+   "pets"
+  ],
+  "subcategories": [
+   {
+    "id": "birdwatching",
+    "source": {
+     "name": "University for Peace - Recreational Park",
+     "url": "https://upeace.org/recreational-park/",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   {
+    "id": "biking",
+    "source": {
+     "name": "University for Peace - Recreational Park",
+     "url": "https://upeace.org/recreational-park/",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   {
+    "id": "dog-mountain",
+    "source": {
+     "name": "University for Peace - Recreational Park",
+     "url": "https://upeace.org/recreational-park/",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   }
+  ],
+  "text_es": "Parque en la zona protectora El Rodeo con lagos, senderos, miradores, juegos infantiles y ranchos de parrilla. Se admiten perros con correa.",
+  "text_en": "A park in the El Rodeo protected zone with lakes, trails, viewpoints, playgrounds and barbecue shelters. Leashed dogs are allowed.",
+  "kids": {
+   "value": "yes",
+   "source": {
+    "name": "University for Peace - Recreational Park",
+    "url": "https://upeace.org/recreational-park/",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "free": {
+   "value": "no",
+   "source": {
+    "name": "University for Peace - Recreational Park",
+    "url": "https://upeace.org/recreational-park/",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "dogs": {
+   "value": "welcome",
+   "source": {
+    "name": "University for Peace - Recreational Park",
+    "url": "https://upeace.org/recreational-park/",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "warnings": {
+   "4x4": {
+    "value": "unknown",
+    "source": null
+   },
+   "rainy-season": {
+    "value": "unknown",
+    "source": null
+   },
+   "strong-currents": {
+    "value": "unknown",
+    "source": null
+   },
+   "booking-required": {
+    "value": "unknown",
+    "source": null
+   },
+   "guide-required": {
+    "value": "unknown",
+    "source": null
+   }
+  },
+  "price": {
+   "es": "¢1.500 nacionales, $5 turistas; menores de 5 años gratis.",
+   "en": "¢1,500 nationals, US$5 tourists; under 5 free.",
+   "source": {
+    "name": "University for Peace - Recreational Park",
+    "url": "https://upeace.org/recreational-park/",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "hours": {
+   "es": "Sábados, domingos y feriados, 8 a.m. a 3 p.m. Grupos entre semana con reserva.",
+   "en": "Weekends and holidays, 8 a.m. to 3 p.m. Weekday groups must book.",
+   "source": {
+    "name": "University for Peace - Recreational Park",
+    "url": "https://upeace.org/recreational-park/",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "official_url": "https://upeace.org/recreational-park/",
+  "videos": [],
+  "links": [
+   {
+    "name": "University for Peace - Recreational Park",
+    "url": "https://upeace.org/recreational-park/",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  ]
+ },
+ {
+  "id": "bosque-de-la-hoja",
+  "country": "cr",
+  "name": "Bosque de la Hoja",
+  "name_en": null,
+  "province": "Heredia",
+  "area": "Los Ángeles de San Rafael",
+  "lat": 10.053,
+  "lon": -84.1,
+  "coord_quality": "approx",
+  "coord_ref": null,
+  "categories": [
+   "mountains",
+   "pets"
+  ],
+  "subcategories": [
+   {
+    "id": "hiking-easy",
+    "source": {
+     "name": "Qué Buen Lugar - Bosque de la Hoja",
+     "url": "https://quebuenlugar.com/en/lugares/bosque-de-la-hoja",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   {
+    "id": "dog-mountain",
+    "source": {
+     "name": "La República - paseos de un día en familia",
+     "url": "https://www.larepublica.net/noticia/conozca-estos-6-magicos-paseos-de-un-dia-en-familia-estas-vacaciones",
+     "published": "2023-06-30",
+     "checked_on": "2026-12-23"
+    }
+   }
+  ],
+  "text_es": "Bosque de cipreses con caminos fáciles, zonas para picnic, cancha, juegos y parqueo en las montañas de San Rafael. Se permiten mascotas con correa.",
+  "text_en": "A cypress forest with easy paths, picnic areas, a pitch, playground and parking in the San Rafael hills. Leashed pets are allowed.",
+  "kids": {
+   "value": "yes",
+   "source": {
+    "name": "La República - paseos de un día en familia",
+    "url": "https://www.larepublica.net/noticia/conozca-estos-6-magicos-paseos-de-un-dia-en-familia-estas-vacaciones",
+    "published": "2023-06-30",
+    "checked_on": "2026-12-23"
+   }
+  },
+  "free": {
+   "value": "no",
+   "source": {
+    "name": "La República - paseos de un día en familia",
+    "url": "https://www.larepublica.net/noticia/conozca-estos-6-magicos-paseos-de-un-dia-en-familia-estas-vacaciones",
+    "published": "2023-06-30",
+    "checked_on": "2026-12-23"
+   }
+  },
+  "dogs": {
+   "value": "welcome",
+   "source": {
+    "name": "La República - paseos de un día en familia",
+    "url": "https://www.larepublica.net/noticia/conozca-estos-6-magicos-paseos-de-un-dia-en-familia-estas-vacaciones",
+    "published": "2023-06-30",
+    "checked_on": "2026-12-23"
+   }
+  },
+  "warnings": {
+   "4x4": {
+    "value": "no",
+    "source": {
+     "name": "Qué Buen Lugar - Bosque de la Hoja",
+     "url": "https://quebuenlugar.com/en/lugares/bosque-de-la-hoja",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   "rainy-season": {
+    "value": "unknown",
+    "source": null
+   },
+   "strong-currents": {
+    "value": "unknown",
+    "source": null
+   },
+   "booking-required": {
+    "value": "unknown",
+    "source": null
+   },
+   "guide-required": {
+    "value": "unknown",
+    "source": null
+   }
+  },
+  "price": {
+   "es": "¢2.500 por carro con cuatro personas (2023).",
+   "en": "¢2,500 per car with four people (2023).",
+   "source": {
+    "name": "La República - paseos de un día en familia",
+    "url": "https://www.larepublica.net/noticia/conozca-estos-6-magicos-paseos-de-un-dia-en-familia-estas-vacaciones",
+    "published": "2023-06-30",
+    "checked_on": "2026-12-23"
+   }
+  },
+  "hours": {
+   "es": "Viernes, sábados y domingos, 8 a.m. a 4 p.m.",
+   "en": "Fridays, Saturdays and Sundays, 8 a.m. to 4 p.m.",
+   "source": {
+    "name": "La República - paseos de un día en familia",
+    "url": "https://www.larepublica.net/noticia/conozca-estos-6-magicos-paseos-de-un-dia-en-familia-estas-vacaciones",
+    "published": "2023-06-30",
+    "checked_on": "2026-12-23"
+   }
+  },
+  "official_url": null,
+  "videos": [],
+  "links": [
+   {
+    "name": "La República - paseos de un día en familia",
+    "url": "https://www.larepublica.net/noticia/conozca-estos-6-magicos-paseos-de-un-dia-en-familia-estas-vacaciones",
+    "published": "2023-06-30",
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "Qué Buen Lugar - Bosque de la Hoja",
+    "url": "https://quebuenlugar.com/en/lugares/bosque-de-la-hoja",
+    "published": null,
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "Movete en el Mundo - lugares pet friendly",
+    "url": "https://moveteenelmundo.com/lugares-pet-friendly-en-costa-rica/",
+    "published": "2021-01-12",
+    "checked_on": "2026-12-23"
+   }
+  ]
+ },
+ {
+  "id": "pico-blanco",
+  "country": "cr",
+  "name": "Pico Blanco",
+  "name_en": null,
+  "province": "San José",
+  "area": "San Antonio de Escazú",
+  "lat": 9.87679,
+  "lon": -84.13898,
+  "coord_quality": "source",
+  "coord_ref": "https://mountainproject.com/area/123634090/pico-blanco",
+  "categories": [
+   "mountains",
+   "viewpoints",
+   "pets"
+  ],
+  "subcategories": [
+   {
+    "id": "hiking-hard",
+    "source": {
+     "name": "Movete en el Mundo - lugares pet friendly",
+     "url": "https://moveteenelmundo.com/lugares-pet-friendly-en-costa-rica/",
+     "published": "2021-01-12",
+     "checked_on": "2026-12-23"
+    }
+   },
+   {
+    "id": "dog-mountain",
+    "source": {
+     "name": "Movete en el Mundo - lugares pet friendly",
+     "url": "https://moveteenelmundo.com/lugares-pet-friendly-en-costa-rica/",
+     "published": "2021-01-12",
+     "checked_on": "2026-12-23"
+    }
+   }
+  ],
+  "text_es": "Subida exigente en los cerros de Escazú con vista al Valle Central. Hay muchos senderos, es fácil perderse y con humedad el terreno es resbaloso y empinado.",
+  "text_en": "A demanding climb in the Escazú hills with views of the Central Valley. There are many paths, it is easy to get lost, and when wet the ground is slippery and steep.",
+  "kids": {
+   "value": "unknown",
+   "source": null
+  },
+  "free": {
+   "value": "unknown",
+   "source": null
+  },
+  "dogs": {
+   "value": "welcome",
+   "source": {
+    "name": "Movete en el Mundo - lugares pet friendly",
+    "url": "https://moveteenelmundo.com/lugares-pet-friendly-en-costa-rica/",
+    "published": "2021-01-12",
+    "checked_on": "2026-12-23"
+   }
+  },
+  "warnings": {
+   "4x4": {
+    "value": "no",
+    "source": {
+     "name": "Mountain Project - Pico Blanco",
+     "url": "https://mountainproject.com/area/123634090/pico-blanco",
+     "published": null,
+     "checked_on": "2026-12-23"
+    }
+   },
+   "rainy-season": {
+    "value": "yes",
+    "source": {
+     "name": "Teletica - Perderse es muy fácil (Pico Blanco)",
+     "url": "https://www.teletica.com/sucesos/perderse-es-muy-facil-alerta-warner-rojas-por-tours-para-ver-avioneta-accidentada_373268",
+     "published": "2024-12-02",
+     "checked_on": "2026-12-23"
+    }
+   },
+   "strong-currents": {
+    "value": "unknown",
+    "source": null
+   },
+   "booking-required": {
+    "value": "unknown",
+    "source": null
+   },
+   "guide-required": {
+    "value": "unknown",
+    "source": null
+   }
+  },
+  "price": null,
+  "hours": null,
+  "official_url": null,
+  "videos": [],
+  "links": [
+   {
+    "name": "Mountain Project - Pico Blanco",
+    "url": "https://mountainproject.com/area/123634090/pico-blanco",
+    "published": null,
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "Teletica - Perderse es muy fácil (Pico Blanco)",
+    "url": "https://www.teletica.com/sucesos/perderse-es-muy-facil-alerta-warner-rojas-por-tours-para-ver-avioneta-accidentada_373268",
+    "published": "2024-12-02",
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "Movete en el Mundo - lugares pet friendly",
+    "url": "https://moveteenelmundo.com/lugares-pet-friendly-en-costa-rica/",
+    "published": "2021-01-12",
+    "checked_on": "2026-12-23"
+   }
+  ]
+ },
+ {
+  "id": "cerro-pelado",
+  "country": "cr",
+  "name": "Cerro Pelado",
+  "name_en": null,
+  "province": "Guanacaste",
+  "area": "Cañas",
+  "lat": 10.36621,
+  "lon": -85.01713,
+  "coord_quality": "osm",
+  "coord_ref": "node/4136766293",
+  "categories": [
+   "mountains",
+   "viewpoints",
+   "pets"
+  ],
+  "subcategories": [
+   {
+    "id": "sunrise",
+    "source": {
+     "name": "La Voz de Guanacaste - Cerro Pelado",
+     "url": "https://vozdeguanacaste.com/en/cerro-pelado-an-ode-to-its-immensity/",
+     "published": "2017-10-25",
+     "checked_on": "2026-12-23"
+    }
+   },
+   {
+    "id": "camping",
+    "source": {
+     "name": "La Voz de Guanacaste - Cerro Pelado",
+     "url": "https://vozdeguanacaste.com/en/cerro-pelado-an-ode-to-its-immensity/",
+     "published": "2017-10-25",
+     "checked_on": "2026-12-23"
+    }
+   },
+   {
+    "id": "dog-mountain",
+    "source": {
+     "name": "Movete en el Mundo - lugares pet friendly",
+     "url": "https://moveteenelmundo.com/lugares-pet-friendly-en-costa-rica/",
+     "published": "2021-01-12",
+     "checked_on": "2026-12-23"
+    }
+   }
+  ],
+  "text_es": "Cerro de propiedad privada, famoso por sus amaneceres. La subida es empinada, con piedra suelta, y arriba puede haber mucho viento; use zapatos con buen agarre.",
+  "text_en": "A privately owned hill known for its sunrises. The climb is steep with loose rock and the top can be very windy; wear shoes with good grip.",
+  "kids": {
+   "value": "unknown",
+   "source": null
+  },
+  "free": {
+   "value": "unknown",
+   "source": null
+  },
+  "dogs": {
+   "value": "welcome",
+   "source": {
+    "name": "Movete en el Mundo - lugares pet friendly",
+    "url": "https://moveteenelmundo.com/lugares-pet-friendly-en-costa-rica/",
+    "published": "2021-01-12",
+    "checked_on": "2026-12-23"
+   }
+  },
+  "warnings": {
+   "4x4": {
+    "value": "unknown",
+    "source": null
+   },
+   "rainy-season": {
+    "value": "unknown",
+    "source": null
+   },
+   "strong-currents": {
+    "value": "unknown",
+    "source": null
+   },
+   "booking-required": {
+    "value": "unknown",
+    "source": null
+   },
+   "guide-required": {
+    "value": "unknown",
+    "source": null
+   }
+  },
+  "price": {
+   "es": "Parqueo ¢3.000 por vehículo y sin cobro de entrada en 2017; puede haber cambiado (tel. 8838-3645).",
+   "en": "Parking ¢3,000 per vehicle and no entry fee in 2017; may have changed (tel. 8838-3645).",
+   "source": {
+    "name": "La Voz de Guanacaste - Cerro Pelado",
+    "url": "https://vozdeguanacaste.com/en/cerro-pelado-an-ode-to-its-immensity/",
+    "published": "2017-10-25",
+    "checked_on": "2026-12-23"
+   }
+  },
+  "hours": null,
+  "official_url": null,
+  "videos": [],
+  "links": [
+   {
+    "name": "La Voz de Guanacaste - Cerro Pelado",
+    "url": "https://vozdeguanacaste.com/en/cerro-pelado-an-ode-to-its-immensity/",
+    "published": "2017-10-25",
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "Teletica (contenido patrocinado) - Cerro Pelado",
+    "url": "https://www.teletica.com/contenido-patrocinado/descubre-cerro-pelado-un-lugar-privilegiado-en-guanacaste_371032",
+    "published": "2024-11-14",
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "Movete en el Mundo - lugares pet friendly",
+    "url": "https://moveteenelmundo.com/lugares-pet-friendly-en-costa-rica/",
+    "published": "2021-01-12",
+    "checked_on": "2026-12-23"
+   }
+  ]
+ },
+ {
+  "id": "monte-de-la-cruz",
+  "country": "cr",
+  "name": "Parque Monte de la Cruz",
+  "name_en": null,
+  "province": "Heredia",
+  "area": "San Rafael de Heredia",
+  "lat": 10.06567,
+  "lon": -84.07686,
+  "coord_quality": "osm",
+  "coord_ref": "node/1963793894",
+  "categories": [
+   "viewpoints",
+   "mountains",
+   "parks",
+   "pets"
+  ],
+  "subcategories": [
+   {
+    "id": "wheelchair-access",
+    "source": {
+     "name": "Two Weeks in Costa Rica - Monte de la Cruz",
+     "url": "https://www.twoweeksincostarica.com/monte-de-la-cruz/",
+     "published": "2025-08-04",
+     "checked_on": "2026-12-23"
+    }
+   },
+   {
+    "id": "dog-park",
+    "source": {
+     "name": "Two Weeks in Costa Rica - Monte de la Cruz",
+     "url": "https://www.twoweeksincostarica.com/monte-de-la-cruz/",
+     "published": "2025-08-04",
+     "checked_on": "2026-12-23"
+    }
+   },
+   {
+    "id": "dog-mountain",
+    "source": {
+     "name": "Two Weeks in Costa Rica - Monte de la Cruz",
+     "url": "https://www.twoweeksincostarica.com/monte-de-la-cruz/",
+     "published": "2025-08-04",
+     "checked_on": "2026-12-23"
+    }
+   }
+  ],
+  "text_es": "Parque municipal de montaña con senderos, mirador, juegos infantiles, ranchos con parrilla y área para perros. Hay caminos anchos aptos para silla de ruedas cerca de los ranchos; el del mirador es empinado.",
+  "text_en": "A municipal mountain park with trails, a viewpoint, playgrounds, barbecue shelters and a dog area. Wide paths near the shelters suit wheelchairs; the viewpoint path is steep.",
+  "kids": {
+   "value": "yes",
+   "source": {
+    "name": "Two Weeks in Costa Rica - Monte de la Cruz",
+    "url": "https://www.twoweeksincostarica.com/monte-de-la-cruz/",
+    "published": "2025-08-04",
+    "checked_on": "2026-12-23"
+   }
+  },
+  "free": {
+   "value": "no",
+   "source": {
+    "name": "Two Weeks in Costa Rica - Monte de la Cruz",
+    "url": "https://www.twoweeksincostarica.com/monte-de-la-cruz/",
+    "published": "2025-08-04",
+    "checked_on": "2026-12-23"
+   }
+  },
+  "dogs": {
+   "value": "welcome",
+   "source": {
+    "name": "Two Weeks in Costa Rica - Monte de la Cruz",
+    "url": "https://www.twoweeksincostarica.com/monte-de-la-cruz/",
+    "published": "2025-08-04",
+    "checked_on": "2026-12-23"
+   }
+  },
+  "warnings": {
+   "4x4": {
+    "value": "unknown",
+    "source": null
+   },
+   "rainy-season": {
+    "value": "unknown",
+    "source": null
+   },
+   "strong-currents": {
+    "value": "unknown",
+    "source": null
+   },
+   "booking-required": {
+    "value": "unknown",
+    "source": null
+   },
+   "guide-required": {
+    "value": "unknown",
+    "source": null
+   }
+  },
+  "price": {
+   "es": "Extranjeros ¢2.500, residentes ¢1.200, niños de 5 a 12 ¢750; parqueo y ranchos aparte.",
+   "en": "Foreigners ¢2,500, residents ¢1,200, children 5-12 ¢750; parking and shelters extra.",
+   "source": {
+    "name": "Two Weeks in Costa Rica - Monte de la Cruz",
+    "url": "https://www.twoweeksincostarica.com/monte-de-la-cruz/",
+    "published": "2025-08-04",
+    "checked_on": "2026-12-23"
+   }
+  },
+  "hours": {
+   "es": "Todos los días, 8 a.m. a 4 p.m., incluidos feriados.",
+   "en": "Daily 8 a.m. to 4 p.m., holidays included.",
+   "source": {
+    "name": "Two Weeks in Costa Rica - Monte de la Cruz",
+    "url": "https://www.twoweeksincostarica.com/monte-de-la-cruz/",
+    "published": "2025-08-04",
+    "checked_on": "2026-12-23"
+   }
+  },
+  "official_url": null,
+  "videos": [],
+  "links": [
+   {
+    "name": "Two Weeks in Costa Rica - Monte de la Cruz",
+    "url": "https://www.twoweeksincostarica.com/monte-de-la-cruz/",
+    "published": "2025-08-04",
+    "checked_on": "2026-12-23"
+   }
+  ]
+ },
+ {
+  "id": "mirador-de-orosi",
+  "country": "cr",
+  "name": "Mirador de Orosi",
+  "name_en": null,
+  "province": "Cartago",
+  "area": "Orosi, Paraíso",
+  "lat": 9.81829,
+  "lon": -83.85837,
+  "coord_quality": "osm",
+  "coord_ref": "way/69549770",
+  "categories": [
+   "viewpoints",
+   "parks"
+  ],
+  "subcategories": [
+   {
+    "id": "wheelchair-access",
+    "source": {
+     "name": "PDCC - ICT remoza los miradores de Orosi y Ujarrás",
+     "url": "https://newsinamerica.com/pdcc/turismo/2026/ict-remoza-los-miradores-de-orosi-ujarras-y-las-ruinas-de-cara-a-semana-santa/",
+     "published": "2026",
+     "checked_on": "2026-12-23"
+    }
+   }
+  ],
+  "text_es": "Mirador del ICT sobre el valle de Orosi, con zonas verdes, ranchos con parrilla, juegos infantiles, servicios sanitarios, parqueo y rampas en los ranchos.",
+  "text_en": "A tourism board lookout over the Orosi valley with lawns, barbecue shelters, a playground, restrooms, parking and ramps to the shelters.",
+  "kids": {
+   "value": "yes",
+   "source": {
+    "name": "ICT visitcostarica - Mirador de Orosi",
+    "url": "https://www.visitcostarica.com/blog/lets-explore-mirador-de-orosi",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "free": {
+   "value": "yes",
+   "source": {
+    "name": "ICT visitcostarica - Mirador de Orosi",
+    "url": "https://www.visitcostarica.com/blog/lets-explore-mirador-de-orosi",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "dogs": {
+   "value": "unknown",
+   "source": null
+  },
+  "warnings": {
+   "4x4": {
+    "value": "unknown",
+    "source": null
+   },
+   "rainy-season": {
+    "value": "unknown",
+    "source": null
+   },
+   "strong-currents": {
+    "value": "unknown",
+    "source": null
+   },
+   "booking-required": {
+    "value": "unknown",
+    "source": null
+   },
+   "guide-required": {
+    "value": "unknown",
+    "source": null
+   }
+  },
+  "price": null,
+  "hours": {
+   "es": "Todos los días, 8 a.m. a 4:30 p.m.",
+   "en": "Daily, 8 a.m. to 4:30 p.m.",
+   "source": {
+    "name": "ICT visitcostarica - Mirador de Orosi",
+    "url": "https://www.visitcostarica.com/blog/lets-explore-mirador-de-orosi",
+    "published": null,
+    "checked_on": "2026-12-23"
+   }
+  },
+  "official_url": "https://www.visitcostarica.com/blog/lets-explore-mirador-de-orosi",
+  "videos": [],
+  "links": [
+   {
+    "name": "ICT visitcostarica - Mirador de Orosi",
+    "url": "https://www.visitcostarica.com/blog/lets-explore-mirador-de-orosi",
+    "published": null,
+    "checked_on": "2026-12-23"
+   },
+   {
+    "name": "PDCC - ICT remoza los miradores de Orosi y Ujarrás",
+    "url": "https://newsinamerica.com/pdcc/turismo/2026/ict-remoza-los-miradores-de-orosi-ujarras-y-las-ruinas-de-cara-a-semana-santa/",
+    "published": "2026",
+    "checked_on": "2026-12-23"
+   }
+  ]
+ }
+]

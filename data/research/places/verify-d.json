@@ -1,0 +1,2375 @@
+[
+  {
+    "id": "monumento-nacional-guayabo",
+    "country": "cr",
+    "name": "Monumento Nacional Guayabo",
+    "name_en": "Guayabo National Monument",
+    "province": "Cartago",
+    "area": "Santa Teresita de Turrialba",
+    "lat": 9.97225,
+    "lon": -83.69005,
+    "coord_quality": "osm",
+    "coord_ref": "way/249848477",
+    "categories": [
+      "culture"
+    ],
+    "subcategories": [
+      {
+        "id": "archaeology",
+        "source": {
+          "name": "Visit Costa Rica (ICT)",
+          "url": "https://visitcostarica.com/blog/learn-history-guayabo-monument",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Sitio arqueológico en las faldas del volcán Turrialba. Usted recorre montículos, calzadas y acueductos construidos antes de la llegada de los españoles.",
+    "text_en": "Archaeological site on the slopes of Turrialba volcano. You walk among mounds, roads and aqueducts built before the Spanish arrived.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "not-allowed",
+      "source": {
+        "name": "Visit Costa Rica (ICT)",
+        "url": "https://visitcostarica.com/blog/learn-history-guayabo-monument",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "yes",
+        "source": {
+          "name": "Delfino.cr",
+          "url": "https://delfino.cr/2026/08/monumento-nacional-guayabo-y-el-parque-nacional-volcan-turrialba-reanudan-atencion-al-publico-tras-cierre-preventivo",
+          "published": "2026-08-27",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": {
+      "es": "Todos los días de 8:00 a.m. a 3:30 p.m.; puede cerrar por mal tiempo.",
+      "en": "Daily 8:00 a.m. to 3:30 p.m.; may close in bad weather.",
+      "source": {
+        "name": "Delfino.cr",
+        "url": "https://delfino.cr/2026/08/monumento-nacional-guayabo-y-el-parque-nacional-volcan-turrialba-reanudan-atencion-al-publico-tras-cierre-preventivo",
+        "published": "2026-08-27",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Visit Costa Rica (ICT)",
+        "url": "https://visitcostarica.com/blog/learn-history-guayabo-monument",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Delfino.cr",
+        "url": "https://delfino.cr/2026/08/monumento-nacional-guayabo-y-el-parque-nacional-volcan-turrialba-reanudan-atencion-al-publico-tras-cierre-preventivo",
+        "published": "2026-08-27",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Guayabo_National_Monument",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "sitio-museo-finca-6",
+    "country": "cr",
+    "name": "Sitio Museo Finca 6",
+    "name_en": "Finca 6 Site Museum",
+    "province": "Puntarenas",
+    "area": "Palmar Sur",
+    "lat": 8.91233,
+    "lon": -83.47844,
+    "coord_quality": "osm",
+    "coord_ref": "way/1571115150",
+    "categories": [
+      "culture"
+    ],
+    "subcategories": [
+      {
+        "id": "archaeology",
+        "source": {
+          "name": "Museo Nacional de Costa Rica",
+          "url": "https://www.museocostarica.go.cr/visitar/",
+          "published": "2026-12-16",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "museums",
+        "source": {
+          "name": "Museo Nacional de Costa Rica",
+          "url": "https://www.museocostarica.go.cr/visitar/",
+          "published": "2026-12-16",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Museo de sitio en Palmar Sur, camino a Sierpe, donde usted ve esferas de piedra precolombinas en su lugar original. Es Patrimonio Mundial desde 2014.",
+    "text_en": "Site museum in Palmar Sur, on the road to Sierpe, where you see pre-Columbian stone spheres in their original place. World Heritage since 2014.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Museo Nacional de Costa Rica",
+        "url": "https://www.museocostarica.go.cr/visitar/",
+        "published": "2026-12-16",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "not-allowed",
+      "source": {
+        "name": "Museo Nacional de Costa Rica",
+        "url": "https://www.museocostarica.go.cr/visitar/",
+        "published": "2026-12-16",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "Nacionales ¢1500 (martes a viernes; fines de semana gratis hasta nuevo aviso); extranjeros $7.",
+      "en": "Nationals ¢1500 (Tuesday to Friday; weekends free until further notice); foreigners $7.",
+      "source": {
+        "name": "Museo Nacional de Costa Rica",
+        "url": "https://www.museocostarica.go.cr/visitar/",
+        "published": "2026-12-16",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Martes a domingo de 8 a.m. a 4 p.m.",
+      "en": "Tuesday to Sunday, 8 a.m. to 4 p.m.",
+      "source": {
+        "name": "Museo Nacional de Costa Rica",
+        "url": "https://www.museocostarica.go.cr/visitar/",
+        "published": "2026-12-16",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": "https://www.museocostarica.go.cr/visitar/",
+    "videos": [],
+    "links": [
+      {
+        "name": "Museo Nacional de Costa Rica",
+        "url": "https://www.museocostarica.go.cr/visitar/",
+        "published": "2026-12-16",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Museo Nacional de Costa Rica (folleto Finca 6)",
+        "url": "https://www.museocostarica.go.cr/wp-content/uploads/material-educativo/finca-6/brochure-mncr-finca6-es.pdf",
+        "published": "2019-10",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "ruinas-de-ujarras",
+    "country": "cr",
+    "name": "Ruinas de Ujarrás",
+    "name_en": "Ujarrás Ruins",
+    "province": "Cartago",
+    "area": "Ujarrás, Paraíso",
+    "lat": 9.82724,
+    "lon": -83.83616,
+    "coord_quality": "osm",
+    "coord_ref": "way/402047509",
+    "categories": [
+      "culture"
+    ],
+    "subcategories": [
+      {
+        "id": "churches",
+        "source": {
+          "name": "La Nación",
+          "url": "https://www.nacion.com/tiempo-libre/turismo/ruinas-de-ujarras-que-saber-antes-de-ir-como/VZWB7HZ4KRAM3CB7UVD5LAX3OQ/story/",
+          "published": "2023-09-23",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "archaeology",
+        "source": {
+          "name": "La Nación",
+          "url": "https://www.nacion.com/tiempo-libre/turismo/ruinas-de-ujarras-que-saber-antes-de-ir-como/VZWB7HZ4KRAM3CB7UVD5LAX3OQ/story/",
+          "published": "2023-09-23",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Fachada en ruinas de un templo colonial de calicanto del siglo XVII, rodeada de zonas verdes, cerca del lago de Cachí.",
+    "text_en": "Ruined facade of a 17th-century colonial church built of lime and stone, surrounded by lawns near Lake Cachí.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "La Nación",
+        "url": "https://www.nacion.com/tiempo-libre/turismo/ruinas-de-ujarras-que-saber-antes-de-ir-como/VZWB7HZ4KRAM3CB7UVD5LAX3OQ/story/",
+        "published": "2023-09-23",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "yes",
+      "source": {
+        "name": "El Observador",
+        "url": "https://observador.cr/miradores-de-cartago-y-ruinas-de-ujarras-abriran-todos-los-dias-de-vacaciones-con-entrada-gratuita/",
+        "published": "2023-12-21",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": {
+      "es": "Lunes a domingo de 8:00 a.m. a 4:00 p.m.",
+      "en": "Monday to Sunday, 8:00 a.m. to 4:00 p.m.",
+      "source": {
+        "name": "El Observador",
+        "url": "https://observador.cr/miradores-de-cartago-y-ruinas-de-ujarras-abriran-todos-los-dias-de-vacaciones-con-entrada-gratuita/",
+        "published": "2023-12-21",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "La Nación",
+        "url": "https://www.nacion.com/tiempo-libre/turismo/ruinas-de-ujarras-que-saber-antes-de-ir-como/VZWB7HZ4KRAM3CB7UVD5LAX3OQ/story/",
+        "published": "2023-09-23",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "El Observador",
+        "url": "https://observador.cr/miradores-de-cartago-y-ruinas-de-ujarras-abriran-todos-los-dias-de-vacaciones-con-entrada-gratuita/",
+        "published": "2023-12-21",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "basilica-de-nuestra-senora-de-los-angeles",
+    "country": "cr",
+    "name": "Basílica de Nuestra Señora de los Ángeles",
+    "name_en": "Basilica of Our Lady of the Angels",
+    "province": "Cartago",
+    "area": "Cartago centro",
+    "lat": 9.86409,
+    "lon": -83.91288,
+    "coord_quality": "osm",
+    "coord_ref": "way/102243517",
+    "categories": [
+      "culture"
+    ],
+    "subcategories": [
+      {
+        "id": "churches",
+        "source": {
+          "name": "The Tico Times",
+          "url": "https://ticotimes.net/2023/04/14/a-visit-to-cartagos-basilica-de-nuestra-senora-de-los-angeles",
+          "published": "2023-04-14",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Santuario de la Virgen de los Ángeles, la Negrita, en Cartago. Recibe fieles todo el año y es la meta de la romería de agosto.",
+    "text_en": "Shrine of Our Lady of the Angels, known as La Negrita, in Cartago. It receives worshippers all year and is the goal of the August pilgrimage.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "The Tico Times",
+        "url": "https://ticotimes.net/2023/04/14/a-visit-to-cartagos-basilica-de-nuestra-senora-de-los-angeles",
+        "published": "2023-04-14",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "La Nación",
+        "url": "https://www.nacion.com/ciencia/patrimonio/basilica-de-los-angeles-se-acicala-en-manos-de/EEHFHKXV3FBBDGAVJVP5LE4TLM/story/",
+        "published": "2023-09-09",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "teatro-nacional-de-costa-rica",
+    "country": "cr",
+    "name": "Teatro Nacional de Costa Rica",
+    "name_en": "National Theatre of Costa Rica",
+    "province": "San José",
+    "area": "San José centro",
+    "lat": 9.93316,
+    "lon": -84.07697,
+    "coord_quality": "osm",
+    "coord_ref": "way/24857113",
+    "categories": [
+      "culture"
+    ],
+    "subcategories": [],
+    "text_es": "Teatro inaugurado en 1897 en el centro de San José. Además de las funciones, usted puede recorrerlo en visitas guiadas en español o inglés.",
+    "text_en": "Theatre opened in 1897 in central San José. Besides performances, you can see it on guided tours in Spanish or English.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Delfino.cr",
+        "url": "https://delfino.cr/2025/12/mcj-mantiene-espacios-culturales-abiertos-con-horarios-especiales-durante-fin-de-ano",
+        "published": "2025-12-19",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "Visita guiada: nacionales ¢2.000, adultos mayores ¢1.500, extranjeros ¢3.500 (tarifa publicada en diciembre de 2025).",
+      "en": "Guided tour: nationals ¢2,000, seniors ¢1,500, foreigners ¢3,500 (rate published December 2025).",
+      "source": {
+        "name": "Delfino.cr",
+        "url": "https://delfino.cr/2025/12/mcj-mantiene-espacios-culturales-abiertos-con-horarios-especiales-durante-fin-de-ano",
+        "published": "2025-12-19",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Abierto todos los días de 9:00 a.m. a 5:00 p.m. (horario de vacaciones de julio 2026).",
+      "en": "Open daily 9:00 a.m. to 5:00 p.m. (July 2026 holiday schedule).",
+      "source": {
+        "name": "Delfino.cr",
+        "url": "https://delfino.cr/2026/07/museos-teatros-y-bibliotecas-del-mcj-permaneceran-abiertos-durante-las-vacaciones-de-medio-periodo",
+        "published": "2026-07-06",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": "https://www.teatronacional.go.cr",
+    "videos": [],
+    "links": [
+      {
+        "name": "Teatro Nacional",
+        "url": "https://www.teatronacional.go.cr",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Delfino.cr",
+        "url": "https://delfino.cr/2025/12/mcj-mantiene-espacios-culturales-abiertos-con-horarios-especiales-durante-fin-de-ano",
+        "published": "2025-12-19",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Delfino.cr",
+        "url": "https://delfino.cr/2026/07/museos-teatros-y-bibliotecas-del-mcj-permaneceran-abiertos-durante-las-vacaciones-de-medio-periodo",
+        "published": "2026-07-06",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/National_Theatre_of_Costa_Rica",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "sarchi",
+    "country": "cr",
+    "name": "Sarchí",
+    "name_en": null,
+    "province": "Alajuela",
+    "area": "Sarchí",
+    "lat": 10.08975,
+    "lon": -84.34563,
+    "coord_quality": "osm",
+    "coord_ref": "way/327097292",
+    "categories": [
+      "culture"
+    ],
+    "subcategories": [
+      {
+        "id": "craft-towns",
+        "source": {
+          "name": "Delfino.cr",
+          "url": "https://delfino.cr/2025/11/sarchi-celebrara-este-fin-de-semana-20-anos-del-boyeo-y-la-carreta-como-patrimonio-de-la-humanidad",
+          "published": "2025-11-19",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Pueblo conocido por la carreta pintada, patrimonio reconocido por la UNESCO. Usted puede ver talleres donde todavía se decoran carretas y muebles.",
+    "text_en": "Town known for the painted oxcart, recognised by UNESCO as heritage. You can visit workshops where carts and furniture are still decorated by hand.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Delfino.cr",
+        "url": "https://delfino.cr/2025/11/sarchi-celebrara-este-fin-de-semana-20-anos-del-boyeo-y-la-carreta-como-patrimonio-de-la-humanidad",
+        "published": "2025-11-19",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "The Tico Times",
+        "url": "https://ticotimes.net/travel/costa-rican-oxcarts",
+        "published": "2016-08-04",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "parque-francisco-alvarado",
+    "country": "cr",
+    "name": "Parque Francisco Alvarado",
+    "name_en": "Zarcero Topiary Park",
+    "province": "Alajuela",
+    "area": "Zarcero",
+    "lat": 10.1845,
+    "lon": -84.39168,
+    "coord_quality": "osm",
+    "coord_ref": "way/1185592409",
+    "categories": [
+      "culture"
+    ],
+    "subcategories": [],
+    "text_es": "Parque frente a la iglesia de Zarcero, con arcos y figuras de ciprés como un elefante y un dinosaurio, obra que inició el jardinero Evangelista Blanco.",
+    "text_en": "Park in front of Zarcero's church with cypress arches and figures such as an elephant and a dinosaur, a work begun by gardener Evangelista Blanco.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Teletica",
+        "url": "https://www.teletica.com/masqn/legado-de-evangelista-blanco-sigue-vivo-gracias-a-labor-de-voluntarios-de-zarcero_370939",
+        "published": "2024-11-13",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "El Observador",
+        "url": "https://observador.cr/30-000-luces-iluminaran-el-parque-de-zarcero-en-esta-epoca-navidena/",
+        "published": "2023-11-22",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "iglesia-de-nuestra-senora-de-las-mercedes-grecia",
+    "country": "cr",
+    "name": "Iglesia de Nuestra Señora de las Mercedes",
+    "name_en": "Grecia Metal Church",
+    "province": "Alajuela",
+    "area": "Grecia",
+    "lat": 10.07297,
+    "lon": -84.31095,
+    "coord_quality": "osm",
+    "coord_ref": "way/470097443",
+    "categories": [
+      "culture"
+    ],
+    "subcategories": [
+      {
+        "id": "churches",
+        "source": {
+          "name": "Q Costa Rica",
+          "url": "https://qcostarica.com/iglesia-de-la-nuestra-senora-de-las-mercedes-grecia",
+          "published": "2016-07-11",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "La iglesia metálica de Grecia: un templo neogótico pintado de rojo, armado con láminas de acero belga que llegaron por Puerto Limón.",
+    "text_en": "Grecia's metal church: a neo-Gothic building painted red, assembled from Belgian steel plates that arrived through Puerto Limón.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Q Costa Rica",
+        "url": "https://qcostarica.com/iglesia-de-la-nuestra-senora-de-las-mercedes-grecia",
+        "published": "2016-07-11",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "iglesia-colonial-de-san-blas",
+    "country": "cr",
+    "name": "Iglesia Colonial de San Blas",
+    "name_en": "San Blas Colonial Church",
+    "province": "Guanacaste",
+    "area": "Nicoya centro",
+    "lat": 10.14296,
+    "lon": -85.45329,
+    "coord_quality": "osm",
+    "coord_ref": "way/212736196",
+    "categories": [
+      "culture"
+    ],
+    "subcategories": [
+      {
+        "id": "churches",
+        "source": {
+          "name": "El Observador",
+          "url": "https://observador.cr/viva-blas-el-templo-colonial-de-nicoya-vuelve-a-ser-majestuoso/",
+          "published": "2019-07-25",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Templo colonial en el centro de Nicoya, reabierto en 2019 tras una restauración. Conserva cimientos del siglo XVII; la construcción actual es del XIX.",
+    "text_en": "Colonial church in central Nicoya, reopened in 2019 after restoration. It keeps 17th-century foundations; the present building dates from the 19th century.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "El Observador",
+        "url": "https://observador.cr/viva-blas-el-templo-colonial-de-nicoya-vuelve-a-ser-majestuoso/",
+        "published": "2019-07-25",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "El Observador",
+        "url": "https://observador.cr/hoy-nicoya-recibe-entre-musica-y-retahilas-su-templo-de-san-blas-ya-restaurado/",
+        "published": "2019-07-24",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "guaitil",
+    "country": "cr",
+    "name": "Guaitil",
+    "name_en": null,
+    "province": "Guanacaste",
+    "area": "Santa Cruz",
+    "lat": 10.26802,
+    "lon": -85.51037,
+    "coord_quality": "osm",
+    "coord_ref": "node/1351017605",
+    "categories": [
+      "culture"
+    ],
+    "subcategories": [
+      {
+        "id": "craft-towns",
+        "source": {
+          "name": "Caravan Tours",
+          "url": "https://blog.caravan.com/costa-rica/costa-rica-guaitil-pottery-village-chorotega-ceramics/",
+          "published": "2025-11-21",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Pueblo alfarero de Santa Cruz donde familias artesanas hacen cerámica chorotega con técnicas tradicionales y reciben visitantes en sus talleres.",
+    "text_en": "Pottery village in Santa Cruz where artisan families make Chorotega ceramics with traditional techniques and welcome visitors into their workshops.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Caravan Tours",
+        "url": "https://blog.caravan.com/costa-rica/costa-rica-guaitil-pottery-village-chorotega-ceramics/",
+        "published": "2025-11-21",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Guaitil",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "parque-canino-de-la-nacionalidad-costarricense",
+    "country": "cr",
+    "name": "Parque canino de la Nacionalidad Costarricense",
+    "name_en": null,
+    "province": "San José",
+    "area": "Sabana Sur",
+    "lat": 9.92742,
+    "lon": -84.10212,
+    "coord_quality": "osm",
+    "coord_ref": "node/5959800258",
+    "categories": [
+      "pets"
+    ],
+    "subcategories": [
+      {
+        "id": "dog-park",
+        "source": {
+          "name": "The Costa Rica News",
+          "url": "https://thecostaricanews.com/dog-parks-costa-rica-happiness-pet",
+          "published": "2018-02-04",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Área canina en el parque de la Nacionalidad Costarricense, en Sabana Sur, a pocas cuadras de la Contraloría, donde los perros corren sin correa.",
+    "text_en": "Off-leash dog area in Parque de la Nacionalidad Costarricense, Sabana Sur, a few blocks from the Comptroller General's Office.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "welcome",
+      "source": {
+        "name": "The Costa Rica News",
+        "url": "https://thecostaricanews.com/dog-parks-costa-rica-happiness-pet",
+        "published": "2018-02-04",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "The Costa Rica News",
+        "url": "https://thecostaricanews.com/dog-parks-costa-rica-happiness-pet",
+        "published": "2018-02-04",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/5959800258",
+        "published": "2018-10-05",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "parque-para-perros-de-biarquira",
+    "country": "cr",
+    "name": "Parque para perros de Biarquira",
+    "name_en": null,
+    "province": "San José",
+    "area": "Freses, Curridabat",
+    "lat": 9.93,
+    "lon": -84.03649,
+    "coord_quality": "osm",
+    "coord_ref": "way/419181781",
+    "categories": [
+      "pets"
+    ],
+    "subcategories": [
+      {
+        "id": "dog-park",
+        "source": {
+          "name": "Delfino.cr",
+          "url": "https://delfino.cr/2026/07/curridabat-celebrara-festival-dedicado-al-bienestar-animal-y-la-convivencia-responsable",
+          "published": "2026-07-03",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Parque para perros en el barrio Freses de Curridabat, donde se han hecho festivales de bienestar animal con charlas y talleres.",
+    "text_en": "Dog park in the Freses neighbourhood of Curridabat, which has hosted animal welfare festivals with talks and workshops.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "welcome",
+      "source": {
+        "name": "Delfino.cr",
+        "url": "https://delfino.cr/2026/07/curridabat-celebrara-festival-dedicado-al-bienestar-animal-y-la-convivencia-responsable",
+        "published": "2026-07-03",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Delfino.cr",
+        "url": "https://delfino.cr/2026/07/curridabat-celebrara-festival-dedicado-al-bienestar-animal-y-la-convivencia-responsable",
+        "published": "2026-07-03",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "La Nación",
+        "url": "https://www.nacion.com/ciencia/medio-ambiente/vecinos-de-curridabat-redoblan-esfuerzos-para/KZYPCIA5HNGEJIG2HXBLDSK5CA/story/",
+        "published": "2018-04-03",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "ayarco-pets",
+    "country": "cr",
+    "name": "Ayarco PETS",
+    "name_en": null,
+    "province": "San José",
+    "area": "Lomas de Ayarco Norte, Curridabat",
+    "lat": 9.91371,
+    "lon": -84.01492,
+    "coord_quality": "osm",
+    "coord_ref": "way/1432103553",
+    "categories": [
+      "pets"
+    ],
+    "subcategories": [
+      {
+        "id": "dog-park",
+        "source": {
+          "name": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/way/1432103553",
+          "published": "2025-09-22",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Parque municipal para perros, con zacate, en Lomas de Ayarco Norte, sobre la avenida 44 en Curridabat.",
+    "text_en": "Municipal dog park with grass in Lomas de Ayarco Norte, on Avenida 44 in Curridabat.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "welcome",
+      "source": {
+        "name": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/1432103553",
+        "published": "2025-09-22",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/1432103553",
+        "published": "2025-09-22",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "La Nación",
+        "url": "https://www.nacion.com/ciencia/medio-ambiente/vecinos-de-curridabat-redoblan-esfuerzos-para/KZYPCIA5HNGEJIG2HXBLDSK5CA/story/",
+        "published": "2018-04-03",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "parque-de-perros-jose-maria-zeledon",
+    "country": "cr",
+    "name": "Parque de perros José María Zeledón",
+    "name_en": null,
+    "province": "San José",
+    "area": "José María Zeledón, Curridabat",
+    "lat": 9.91702,
+    "lon": -84.03918,
+    "coord_quality": "osm",
+    "coord_ref": "way/449329208",
+    "categories": [
+      "pets"
+    ],
+    "subcategories": [
+      {
+        "id": "dog-park",
+        "source": {
+          "name": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/way/449329208",
+          "published": "2024-08-26",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Parque para perros en la urbanización José María Zeledón, en Curridabat, sobre la calle 85A.",
+    "text_en": "Dog park in the José María Zeledón neighbourhood of Curridabat, on Calle 85A.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "welcome",
+      "source": {
+        "name": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/449329208",
+        "published": "2024-08-26",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/449329208",
+        "published": "2024-08-26",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "parque-boa",
+    "country": "cr",
+    "name": "Parque Boa",
+    "name_en": null,
+    "province": "San José",
+    "area": "San Rafael de Escazú",
+    "lat": 9.93457,
+    "lon": -84.14054,
+    "coord_quality": "osm",
+    "coord_ref": "way/889328846",
+    "categories": [
+      "pets"
+    ],
+    "subcategories": [
+      {
+        "id": "dog-park",
+        "source": {
+          "name": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/way/889328846",
+          "published": "2025-05-28",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Parque para perros de acceso abierto en el sector de Primavera, en San Rafael de Escazú.",
+    "text_en": "Open-access dog park in the Primavera area of San Rafael de Escazú.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "welcome",
+      "source": {
+        "name": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/889328846",
+        "published": "2025-05-28",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/889328846",
+        "published": "2025-05-28",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "parque-canino-de-fatima",
+    "country": "cr",
+    "name": "Parque canino de Fátima",
+    "name_en": null,
+    "province": "Heredia",
+    "area": "Barrio Fátima, Heredia centro",
+    "lat": 10.0032,
+    "lon": -84.123,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "pets"
+    ],
+    "subcategories": [
+      {
+        "id": "dog-park",
+        "source": {
+          "name": "AmeliaRueda.com",
+          "url": "https://ameliarueda.com/nota/rampas-tuneles-obstaculos-esperan-canes-primer-parque-perros-heredia",
+          "published": "2016-06-26",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Parque para perros en Fátima de Heredia, unos 400 metros al norte del estadio Rosabal Cordero, con rampas, túneles y plataformas.",
+    "text_en": "Dog park in Fátima, Heredia, about 400 metres north of Rosabal Cordero stadium, with ramps, tunnels and platforms.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "yes",
+      "source": {
+        "name": "AmeliaRueda.com",
+        "url": "https://ameliarueda.com/nota/rampas-tuneles-obstaculos-esperan-canes-primer-parque-perros-heredia",
+        "published": "2016-06-26",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "welcome",
+      "source": {
+        "name": "AmeliaRueda.com",
+        "url": "https://ameliarueda.com/nota/rampas-tuneles-obstaculos-esperan-canes-primer-parque-perros-heredia",
+        "published": "2016-06-26",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "AmeliaRueda.com",
+        "url": "https://ameliarueda.com/nota/rampas-tuneles-obstaculos-esperan-canes-primer-parque-perros-heredia",
+        "published": "2016-06-26",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "parque-canino-san-pablo",
+    "country": "cr",
+    "name": "Parque Canino San Pablo",
+    "name_en": null,
+    "province": "Heredia",
+    "area": "San Pablo de Heredia",
+    "lat": 9.99992,
+    "lon": -84.09169,
+    "coord_quality": "osm",
+    "coord_ref": "way/603142896",
+    "categories": [
+      "pets"
+    ],
+    "subcategories": [
+      {
+        "id": "dog-park",
+        "source": {
+          "name": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/way/603142896",
+          "published": "2018-07-20",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Parque para perros con zacate y acceso abierto en San Pablo de Heredia, sobre la calle primera.",
+    "text_en": "Open-access, grassy dog park in San Pablo de Heredia, on Calle Primera.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "welcome",
+      "source": {
+        "name": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/603142896",
+        "published": "2018-07-20",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/603142896",
+        "published": "2018-07-20",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "parque-para-perros-monte-de-la-cruz",
+    "country": "cr",
+    "name": "Parque para perros del Monte de la Cruz",
+    "name_en": null,
+    "province": "Heredia",
+    "area": "Monte de la Cruz, San Rafael",
+    "lat": 10.06567,
+    "lon": -84.07686,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "pets"
+    ],
+    "subcategories": [
+      {
+        "id": "dog-park",
+        "source": {
+          "name": "AmeliaRueda.com",
+          "url": "https://ameliarueda.com/nota/san-rafael-heredia-cuenta-primer-parque-para-perros-senderos",
+          "published": "2019-10-21",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "El parque para perros de San Rafael de Heredia está en el Paradero Turístico Monte de la Cruz y tiene senderos para caminar con su mascota.",
+    "text_en": "San Rafael de Heredia's dog park is at the Monte de la Cruz tourist stop and has trails where you can walk with your dog.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "welcome",
+      "source": {
+        "name": "AmeliaRueda.com",
+        "url": "https://ameliarueda.com/nota/san-rafael-heredia-cuenta-primer-parque-para-perros-senderos",
+        "published": "2019-10-21",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "AmeliaRueda.com",
+        "url": "https://ameliarueda.com/nota/san-rafael-heredia-cuenta-primer-parque-para-perros-senderos",
+        "published": "2019-10-21",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "canela-dogs-park",
+    "country": "cr",
+    "name": "Canela's Dog Park",
+    "name_en": null,
+    "province": "Alajuela",
+    "area": "Plaza Real, Alajuela",
+    "lat": 10.01086,
+    "lon": -84.2043,
+    "coord_quality": "osm",
+    "coord_ref": "way/1025612357",
+    "categories": [
+      "pets"
+    ],
+    "subcategories": [
+      {
+        "id": "dog-park",
+        "source": {
+          "name": "La República",
+          "url": "https://www.larepublica.net/noticia/parque-para-perros-mas-grande-del-pais-abrira-en-alajuela",
+          "published": "2019-07-18",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Parque para perros en el centro comercial Plaza Real Alajuela, con obstáculos para jugar y espacio para caminar.",
+    "text_en": "Dog park at the Plaza Real Alajuela mall, with play obstacles and room to walk.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "welcome",
+      "source": {
+        "name": "La República",
+        "url": "https://www.larepublica.net/noticia/parque-para-perros-mas-grande-del-pais-abrira-en-alajuela",
+        "published": "2019-07-18",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "La República",
+        "url": "https://www.larepublica.net/noticia/parque-para-perros-mas-grande-del-pais-abrira-en-alajuela",
+        "published": "2019-07-18",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "The Costa Rica News",
+        "url": "https://thecostaricanews.com/alajuela-inaugurated-new-dog-park-last-sunday",
+        "published": "2019-07-25",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/1025612357",
+        "published": "2023-04-01",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "parque-de-perros-rosalinda",
+    "country": "cr",
+    "name": "Parque de perros Rosalinda",
+    "name_en": null,
+    "province": "San José",
+    "area": "Rosa Linda, Escazú",
+    "lat": 9.92099,
+    "lon": -84.14794,
+    "coord_quality": "osm",
+    "coord_ref": "way/931894560",
+    "categories": [
+      "pets"
+    ],
+    "subcategories": [
+      {
+        "id": "dog-park",
+        "source": {
+          "name": "OpenStreetMap",
+          "url": "https://www.openstreetmap.org/way/931894560",
+          "published": "2024-07-26",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Parque para perros en el barrio Rosa Linda de Escazú, sobre la calle 152.",
+    "text_en": "Dog park in the Rosa Linda neighbourhood of Escazú, on Calle 152.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "welcome",
+      "source": {
+        "name": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/931894560",
+        "published": "2024-07-26",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/931894560",
+        "published": "2024-07-26",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "parque-canino-paseo-metropoli",
+    "country": "cr",
+    "name": "Parque Canino Paseo Metrópoli",
+    "name_en": null,
+    "province": "Cartago",
+    "area": "Guadalupe, Cartago",
+    "lat": 9.86722,
+    "lon": -83.94037,
+    "coord_quality": "osm",
+    "coord_ref": "way/966007125",
+    "categories": [
+      "pets"
+    ],
+    "subcategories": [
+      {
+        "id": "dog-park",
+        "source": {
+          "name": "La Nación",
+          "url": "https://www.nacion.com/ciencia/salud/cartago-inaugura-parque-para-que-los-perros-se/RWYWRK5HPNE5VKL6TTNSGP6T4I/story/",
+          "published": "2018-01-28",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Parque para perros en una explanada del centro comercial Paseo Metrópoli, en Cartago, con rampas y toboganes.",
+    "text_en": "Dog park on an esplanade of the Paseo Metrópoli mall in Cartago, with ramps and slides.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "yes",
+      "source": {
+        "name": "La Nación",
+        "url": "https://www.nacion.com/ciencia/salud/cartago-inaugura-parque-para-que-los-perros-se/RWYWRK5HPNE5VKL6TTNSGP6T4I/story/",
+        "published": "2018-01-28",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "welcome",
+      "source": {
+        "name": "La Nación",
+        "url": "https://www.nacion.com/ciencia/salud/cartago-inaugura-parque-para-que-los-perros-se/RWYWRK5HPNE5VKL6TTNSGP6T4I/story/",
+        "published": "2018-01-28",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "La Nación",
+        "url": "https://www.nacion.com/ciencia/salud/cartago-inaugura-parque-para-que-los-perros-se/RWYWRK5HPNE5VKL6TTNSGP6T4I/story/",
+        "published": "2018-01-28",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/way/966007125",
+        "published": "2025-09-22",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "parque-para-perros-estancia-antigua",
+    "country": "cr",
+    "name": "Parque para perros Estancia Antigua",
+    "name_en": null,
+    "province": "Cartago",
+    "area": "San Rafael de La Unión",
+    "lat": 9.9069,
+    "lon": -83.97959,
+    "coord_quality": "osm",
+    "coord_ref": "node/5959800254",
+    "categories": [
+      "pets"
+    ],
+    "subcategories": [
+      {
+        "id": "dog-park",
+        "source": {
+          "name": "El Observador",
+          "url": "https://observador.cr/parques-para-mascotas-estas-son-las-reglas-que-se-deben-seguir-y-las-atracciones-disponibles-en-dichas-areas/",
+          "published": "2023-07-09",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Parque para perros de la Municipalidad de La Unión en el residencial Estancia Antigua.",
+    "text_en": "Municipality of La Unión dog park in the Estancia Antigua residential area.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "welcome",
+      "source": {
+        "name": "El Observador",
+        "url": "https://observador.cr/parques-para-mascotas-estas-son-las-reglas-que-se-deben-seguir-y-las-atracciones-disponibles-en-dichas-areas/",
+        "published": "2023-07-09",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "El Observador",
+        "url": "https://observador.cr/parques-para-mascotas-estas-son-las-reglas-que-se-deben-seguir-y-las-atracciones-disponibles-en-dichas-areas/",
+        "published": "2023-07-09",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/5959800254",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "parque-el-diamante-gravilias",
+    "country": "cr",
+    "name": "Parque El Diamante, área para perros",
+    "name_en": null,
+    "province": "San José",
+    "area": "Gravilias, Desamparados",
+    "lat": 9.8894,
+    "lon": -84.06154,
+    "coord_quality": "osm",
+    "coord_ref": "way/989681020",
+    "categories": [
+      "pets"
+    ],
+    "subcategories": [
+      {
+        "id": "dog-park",
+        "source": {
+          "name": "La República",
+          "url": "https://www.larepublica.net/noticia/desamparados-inauguro-segundo-parque-con-area-de-perros",
+          "published": "2017-07-29",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Parque municipal en Gravilias de Desamparados con un área para perros, además de senderos, cancha de fútbol y zonas verdes.",
+    "text_en": "Municipal park in Gravilias, Desamparados, with a dog area as well as paths, a football pitch and green space.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "welcome",
+      "source": {
+        "name": "La República",
+        "url": "https://www.larepublica.net/noticia/desamparados-inauguro-segundo-parque-con-area-de-perros",
+        "published": "2017-07-29",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "La República",
+        "url": "https://www.larepublica.net/noticia/desamparados-inauguro-segundo-parque-con-area-de-perros",
+        "published": "2017-07-29",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "parque-canino-bella-vista-pavas",
+    "country": "cr",
+    "name": "Parque canino Bella Vista",
+    "name_en": null,
+    "province": "San José",
+    "area": "Pavas",
+    "lat": 9.94944,
+    "lon": -84.12633,
+    "coord_quality": "osm",
+    "coord_ref": "way/98266273",
+    "categories": [
+      "pets"
+    ],
+    "subcategories": [
+      {
+        "id": "dog-park",
+        "source": {
+          "name": "The Costa Rica News",
+          "url": "https://thecostaricanews.com/dog-parks-costa-rica-happiness-pet",
+          "published": "2018-02-04",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Área canina en el parque Bella Vista de Pavas, cerca de la embajada de Estados Unidos, donde los perros pueden andar sin correa.",
+    "text_en": "Off-leash dog area in Bella Vista park, Pavas, near the United States embassy.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "welcome",
+      "source": {
+        "name": "The Costa Rica News",
+        "url": "https://thecostaricanews.com/dog-parks-costa-rica-happiness-pet",
+        "published": "2018-02-04",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "The Costa Rica News",
+        "url": "https://thecostaricanews.com/dog-parks-costa-rica-happiness-pet",
+        "published": "2018-02-04",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "el-perrazo",
+    "country": "cr",
+    "name": "El Perrazo",
+    "name_en": null,
+    "province": "Cartago",
+    "area": "San Juan Sur, Corralillo",
+    "lat": 9.79067,
+    "lon": -84.06642,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "pets"
+    ],
+    "subcategories": [
+      {
+        "id": "dog-cafe",
+        "source": {
+          "name": "The Tico Times",
+          "url": "https://ticotimes.net/2023/02/16/costa-ricas-dog-restaurant-is-human-friendly",
+          "published": "2023-02-16",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Restaurante pensado para perros cerca de San Juan Sur de Corralillo, con zonas de juego para las mascotas y mesas para quienes las acompañan.",
+    "text_en": "A restaurant designed for dogs near San Juan Sur de Corralillo, with play areas for pets and tables for the people who bring them.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "welcome",
+      "source": {
+        "name": "The Tico Times",
+        "url": "https://ticotimes.net/2023/02/16/costa-ricas-dog-restaurant-is-human-friendly",
+        "published": "2023-02-16",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "The Tico Times",
+        "url": "https://ticotimes.net/2023/02/16/costa-ricas-dog-restaurant-is-human-friendly",
+        "published": "2023-02-16",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "cafe-miel-garage",
+    "country": "cr",
+    "name": "Café Miel Garage",
+    "name_en": null,
+    "province": "San José",
+    "area": "Barrio Otoya, San José",
+    "lat": 9.93738,
+    "lon": -84.0726,
+    "coord_quality": "osm",
+    "coord_ref": "node/2976788759",
+    "categories": [
+      "pets"
+    ],
+    "subcategories": [
+      {
+        "id": "dog-cafe",
+        "source": {
+          "name": "Teletica",
+          "url": "https://www.teletica.com/amp/mascoticas/la-guia-mas-completa-de-lugares-pet-friendly_310767",
+          "published": "2022-05-07",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Café en el centro de San José que aparece en una guía de 2022 de lugares que reciben mascotas. Confirme antes de ir.",
+    "text_en": "Café in central San José listed in a 2022 guide to places that welcome pets. Check before you go.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "welcome",
+      "source": {
+        "name": "Teletica",
+        "url": "https://www.teletica.com/amp/mascoticas/la-guia-mas-completa-de-lugares-pet-friendly_310767",
+        "published": "2022-05-07",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Teletica",
+        "url": "https://www.teletica.com/amp/mascoticas/la-guia-mas-completa-de-lugares-pet-friendly_310767",
+        "published": "2022-05-07",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "santo-cafe-curridabat",
+    "country": "cr",
+    "name": "Santo Café",
+    "name_en": null,
+    "province": "San José",
+    "area": "Lomas de Ayarco Sur, Curridabat",
+    "lat": 9.91348,
+    "lon": -84.02778,
+    "coord_quality": "osm",
+    "coord_ref": "node/8583268719",
+    "categories": [
+      "pets"
+    ],
+    "subcategories": [
+      {
+        "id": "dog-cafe",
+        "source": {
+          "name": "Teletica",
+          "url": "https://www.teletica.com/amp/mascoticas/la-guia-mas-completa-de-lugares-pet-friendly_310767",
+          "published": "2022-05-07",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Café en Curridabat que aparece en una guía de 2022 de lugares que reciben mascotas. Confirme antes de ir.",
+    "text_en": "Café in Curridabat listed in a 2022 guide to places that welcome pets. Check before you go.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "welcome",
+      "source": {
+        "name": "Teletica",
+        "url": "https://www.teletica.com/amp/mascoticas/la-guia-mas-completa-de-lugares-pet-friendly_310767",
+        "published": "2022-05-07",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Teletica",
+        "url": "https://www.teletica.com/amp/mascoticas/la-guia-mas-completa-de-lugares-pet-friendly_310767",
+        "published": "2022-05-07",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "baruk-cafe-bistro",
+    "country": "cr",
+    "name": "Baruk Café y Bistro",
+    "name_en": null,
+    "province": "Heredia",
+    "area": "San Isidro de Heredia",
+    "lat": 10.02903,
+    "lon": -84.0217,
+    "coord_quality": "osm",
+    "coord_ref": "node/10971335315",
+    "categories": [
+      "pets"
+    ],
+    "subcategories": [
+      {
+        "id": "dog-cafe",
+        "source": {
+          "name": "Teletica",
+          "url": "https://www.teletica.com/amp/mascoticas/la-guia-mas-completa-de-lugares-pet-friendly_310767",
+          "published": "2022-05-07",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Café y bistró en San Isidro de Heredia que aparece en una guía de 2022 de lugares que reciben mascotas. Confirme antes de ir.",
+    "text_en": "Café and bistro in San Isidro de Heredia listed in a 2022 guide to places that welcome pets. Check before you go.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "welcome",
+      "source": {
+        "name": "Teletica",
+        "url": "https://www.teletica.com/amp/mascoticas/la-guia-mas-completa-de-lugares-pet-friendly_310767",
+        "published": "2022-05-07",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Teletica",
+        "url": "https://www.teletica.com/amp/mascoticas/la-guia-mas-completa-de-lugares-pet-friendly_310767",
+        "published": "2022-05-07",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  }
+]

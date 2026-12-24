@@ -1,0 +1,3234 @@
+[
+  {
+    "id": "museo-nacional-de-costa-rica",
+    "country": "cr",
+    "name": "Museo Nacional de Costa Rica",
+    "name_en": null,
+    "province": "San José",
+    "area": "San José centro",
+    "lat": 9.93278,
+    "lon": -84.07146,
+    "coord_quality": "osm",
+    "coord_ref": "relation/4144800",
+    "categories": [
+      "culture"
+    ],
+    "subcategories": [
+      {
+        "id": "museums",
+        "source": {
+          "name": "Museo Nacional de Costa Rica",
+          "url": "https://www.museocostarica.go.cr/visitar/",
+          "published": "2026-12-16",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "archaeology",
+        "source": {
+          "name": "Museo Nacional de Costa Rica",
+          "url": "https://www.museocostarica.go.cr/visitar/",
+          "published": "2026-12-16",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Museo con salas de historia, arqueología e historia natural, desde la época precolombina hasta hoy. Tiene rampas, ascensor y puede pedir una silla de ruedas en la boletería.",
+    "text_en": "Museum with history, archaeology and natural history rooms, from pre-Columbian times to today. It has ramps and a lift, and you can borrow a wheelchair at the ticket office.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Museo Nacional de Costa Rica",
+        "url": "https://www.museocostarica.go.cr/visitar/",
+        "published": "2026-12-16",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "no",
+        "source": {
+          "name": "Museo Nacional de Costa Rica",
+          "url": "https://www.museocostarica.go.cr/visitar/",
+          "published": "2026-12-16",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "Nacionales ¢2.500 (sábado y domingo gratis para nacionales y residentes); extranjeros $11.",
+      "en": "Nationals ¢2,500 (free Saturday and Sunday for nationals and residents); foreigners $11.",
+      "source": {
+        "name": "Museo Nacional de Costa Rica",
+        "url": "https://www.museocostarica.go.cr/visitar/",
+        "published": "2026-12-16",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Martes a sábado 8:30 a.m. a 4:30 p.m.; domingo 9:00 a.m. a 4:30 p.m.; lunes cerrado.",
+      "en": "Tuesday to Saturday 8:30 am to 4:30 pm; Sunday 9 am to 4:30 pm; closed Monday.",
+      "source": {
+        "name": "Museo Nacional de Costa Rica",
+        "url": "https://www.museocostarica.go.cr/visitar/",
+        "published": "2026-12-16",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": "https://www.museocostarica.go.cr/",
+    "videos": [],
+    "links": [
+      {
+        "name": "Museo Nacional de Costa Rica",
+        "url": "https://www.museocostarica.go.cr/visitar/",
+        "published": "2026-12-16",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "museo-del-oro-precolombino",
+    "country": "cr",
+    "name": "Museo del Oro Precolombino",
+    "name_en": null,
+    "province": "San José",
+    "area": "San José centro, bajo la Plaza de la Cultura",
+    "lat": 9.9335,
+    "lon": -84.07668,
+    "coord_quality": "osm",
+    "coord_ref": "node/459837504",
+    "categories": [
+      "culture"
+    ],
+    "subcategories": [
+      {
+        "id": "museums",
+        "source": {
+          "name": "Museos del Banco Central",
+          "url": "https://museosdelbancocentral.org/",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "archaeology",
+        "source": {
+          "name": "Museos del Banco Central",
+          "url": "https://museosdelbancocentral.org/",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Museo de los Museos del Banco Central en el centro de San José, con piezas de oro precolombinas. Queda a mano para combinar con un paseo por la capital.",
+    "text_en": "One of the Central Bank Museums in downtown San José, with pre-Columbian gold pieces. Easy to combine with a walk around the capital.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Museos del Banco Central",
+        "url": "https://museosdelbancocentral.org/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "Nacionales y residentes ¢3.000, estudiantes ¢1.000; menores de 12 gratis. Extranjeros ¢8.800, estudiantes ¢6.950.",
+      "en": "Nationals and residents ¢3,000, students ¢1,000; under 12 free. Foreigners ¢8,800, students ¢6,950.",
+      "source": {
+        "name": "Museos del Banco Central",
+        "url": "https://museosdelbancocentral.org/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Lunes a domingo, 9:00 a.m. a 4:30 p.m.",
+      "en": "Monday to Sunday, 9 am to 4:30 pm.",
+      "source": {
+        "name": "Museos del Banco Central",
+        "url": "https://museosdelbancocentral.org/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": "https://museosdelbancocentral.org/",
+    "videos": [],
+    "links": [
+      {
+        "name": "Museos del Banco Central",
+        "url": "https://museosdelbancocentral.org/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "museo-del-jade-y-la-cultura-precolombina",
+    "country": "cr",
+    "name": "Museo del Jade y la Cultura Precolombina",
+    "name_en": null,
+    "province": "San José",
+    "area": "San José centro, Plaza de la Democracia",
+    "lat": 9.93314,
+    "lon": -84.07281,
+    "coord_quality": "osm",
+    "coord_ref": "way/284350686",
+    "categories": [
+      "culture"
+    ],
+    "subcategories": [
+      {
+        "id": "museums",
+        "source": {
+          "name": "Delfino.cr",
+          "url": "https://delfino.cr/2026/06/museo-del-jade-ofrece-talleres-gratuitos-para-ninos-y-jovenes-en-vacaciones",
+          "published": "2026-06-24",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "archaeology",
+        "source": {
+          "name": "Delfino.cr",
+          "url": "https://delfino.cr/2026/06/museo-del-jade-ofrece-talleres-gratuitos-para-ninos-y-jovenes-en-vacaciones",
+          "published": "2026-06-24",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Museo del INS al costado oeste de la Plaza de la Democracia, dedicado al jade y la cultura precolombina. En vacaciones ha ofrecido talleres para niños y jóvenes.",
+    "text_en": "Museum run by the national insurer on the west side of Plaza de la Democracia, about jade and pre-Columbian culture. It has offered school-holiday workshops for children.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "Delfino.cr",
+        "url": "https://delfino.cr/2026/06/museo-del-jade-ofrece-talleres-gratuitos-para-ninos-y-jovenes-en-vacaciones",
+        "published": "2026-06-24",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Delfino.cr",
+        "url": "https://delfino.cr/2026/06/museo-del-jade-ofrece-talleres-gratuitos-para-ninos-y-jovenes-en-vacaciones",
+        "published": "2026-06-24",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "Adultos nacionales ¢3.000, estudiantes ¢1.200; adultos mayores y menores de 5 años gratis.",
+      "en": "National adults ¢3,000, students ¢1,200; seniors and under 5 free.",
+      "source": {
+        "name": "Delfino.cr",
+        "url": "https://delfino.cr/2026/06/museo-del-jade-ofrece-talleres-gratuitos-para-ninos-y-jovenes-en-vacaciones",
+        "published": "2026-06-24",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Delfino.cr",
+        "url": "https://delfino.cr/2026/06/museo-del-jade-ofrece-talleres-gratuitos-para-ninos-y-jovenes-en-vacaciones",
+        "published": "2026-06-24",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "museo-de-los-ninos",
+    "country": "cr",
+    "name": "Museo de los Niños",
+    "name_en": null,
+    "province": "San José",
+    "area": "Barrio Hospital, San José",
+    "lat": 9.94136,
+    "lon": -84.07967,
+    "coord_quality": "osm",
+    "coord_ref": "node/9216194890",
+    "categories": [
+      "culture"
+    ],
+    "subcategories": [
+      {
+        "id": "museums",
+        "source": {
+          "name": "Delfino.cr",
+          "url": "https://delfino.cr/2026/12/museo-de-los-ninos-ofrece-entradas-a-1000-y-actividades-navidenas-hasta-el-3-de-enero",
+          "published": "2026-12-10",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Museo pensado para familias, del Centro Costarricense de Ciencia y Cultura. En diciembre prepara actividades navideñas y de noche ilumina la fachada.",
+    "text_en": "A family museum run by the Costa Rican Center of Science and Culture. In December it holds Christmas activities and lights up its facade at night.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "Delfino.cr",
+        "url": "https://delfino.cr/2026/12/museo-de-los-ninos-ofrece-entradas-a-1000-y-actividades-navidenas-hasta-el-3-de-enero",
+        "published": "2026-12-10",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Delfino.cr",
+        "url": "https://delfino.cr/2026/12/museo-de-los-ninos-ofrece-entradas-a-1000-y-actividades-navidenas-hasta-el-3-de-enero",
+        "published": "2026-12-10",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "Del 2 de diciembre de 2026 al 3 de enero de 2027: ¢1.000 por persona mayor de seis meses.",
+      "en": "From 2 December 2026 to 3 January 2027: ¢1,000 per person over six months old.",
+      "source": {
+        "name": "Delfino.cr",
+        "url": "https://delfino.cr/2026/12/museo-de-los-ninos-ofrece-entradas-a-1000-y-actividades-navidenas-hasta-el-3-de-enero",
+        "published": "2026-12-10",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Hasta el 3 de enero de 2027: martes a domingo desde las 9:00 a.m., con horario ampliado. Confirme antes de ir en feriados.",
+      "en": "Until 3 January 2027: Tuesday to Sunday from 9 am, with extended hours. Check before going on holidays.",
+      "source": {
+        "name": "Delfino.cr",
+        "url": "https://delfino.cr/2026/12/museo-de-los-ninos-ofrece-entradas-a-1000-y-actividades-navidenas-hasta-el-3-de-enero",
+        "published": "2026-12-10",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": "https://www.museocr.org/",
+    "videos": [],
+    "links": [
+      {
+        "name": "Centro Costarricense de Ciencia y Cultura",
+        "url": "https://www.museocr.org/",
+        "published": "2026-12-01",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Delfino.cr",
+        "url": "https://delfino.cr/2026/12/museo-de-los-ninos-ofrece-entradas-a-1000-y-actividades-navidenas-hasta-el-3-de-enero",
+        "published": "2026-12-10",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "museo-historico-cultural-juan-santamaria",
+    "country": "cr",
+    "name": "Museo Histórico Cultural Juan Santamaría",
+    "name_en": null,
+    "province": "Alajuela",
+    "area": "Alajuela centro",
+    "lat": 10.01727,
+    "lon": -84.21432,
+    "coord_quality": "osm",
+    "coord_ref": "relation/6742249",
+    "categories": [
+      "culture"
+    ],
+    "subcategories": [
+      {
+        "id": "museums",
+        "source": {
+          "name": "Delfino.cr",
+          "url": "https://delfino.cr/2025/03/museo-historico-cultural-juan-santamaria-ofrece-visitas-guiadas-gratuitas",
+          "published": "2025-03-10",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Museo en el centro de Alajuela sobre la Campaña Nacional de 1856 y 1857. Sus servicios son gratuitos y tiene librería.",
+    "text_en": "Museum in central Alajuela about the 1856-1857 National Campaign. Its services are free and it has a bookshop.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "yes",
+      "source": {
+        "name": "Delfino.cr",
+        "url": "https://delfino.cr/2025/03/museo-historico-cultural-juan-santamaria-ofrece-visitas-guiadas-gratuitas",
+        "published": "2025-03-10",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "Gratis.",
+      "en": "Free.",
+      "source": {
+        "name": "Delfino.cr",
+        "url": "https://delfino.cr/2025/03/museo-historico-cultural-juan-santamaria-ofrece-visitas-guiadas-gratuitas",
+        "published": "2025-03-10",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Martes a domingo, desde las 9:00 a.m.",
+      "en": "Tuesday to Sunday, from 9 am.",
+      "source": {
+        "name": "Delfino.cr",
+        "url": "https://delfino.cr/2025/03/museo-historico-cultural-juan-santamaria-ofrece-visitas-guiadas-gratuitas",
+        "published": "2025-03-10",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": "https://museojuansantamaria.go.cr/",
+    "videos": [],
+    "links": [
+      {
+        "name": "Delfino.cr",
+        "url": "https://delfino.cr/2025/03/museo-historico-cultural-juan-santamaria-ofrece-visitas-guiadas-gratuitas",
+        "published": "2025-03-10",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "refugio-de-vida-silvestre-curu",
+    "country": "cr",
+    "name": "Refugio de Vida Silvestre Curú",
+    "name_en": null,
+    "province": "Puntarenas",
+    "area": "Paquera, península de Nicoya",
+    "lat": 9.79117,
+    "lon": -84.9136,
+    "coord_quality": "osm",
+    "coord_ref": "relation/10329714",
+    "categories": [
+      "parks",
+      "beaches"
+    ],
+    "subcategories": [
+      {
+        "id": "wildlife",
+        "source": {
+          "name": "Two Weeks in Costa Rica",
+          "url": "https://www.twoweeksincostarica.com/curu-national-wildlife-refuge/",
+          "published": "2025-07-16",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "calm-water",
+        "source": {
+          "name": "Two Weeks in Costa Rica",
+          "url": "https://www.twoweeksincostarica.com/curu-national-wildlife-refuge/",
+          "published": "2025-07-16",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Refugio privado entre Paquera y Tambor con senderos, manglar y una playa de olas suaves donde los niños pueden nadar. Se ven monos y aves; algunos senderos pueden estar cerrados.",
+    "text_en": "Private refuge between Paquera and Tambor with trails, mangroves and a gentle beach where children can swim. Monkeys and birds are common; some trails may be closed.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "Two Weeks in Costa Rica",
+        "url": "https://www.twoweeksincostarica.com/curu-national-wildlife-refuge/",
+        "published": "2025-07-16",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Two Weeks in Costa Rica",
+        "url": "https://www.twoweeksincostarica.com/curu-national-wildlife-refuge/",
+        "published": "2025-07-16",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "Extranjeros $17 adultos y $9 niños de 3 a 11; nacionales y residentes $7 y $4.",
+      "en": "Foreigners $17 adults and $9 children 3-11; nationals and residents $7 and $4.",
+      "source": {
+        "name": "Two Weeks in Costa Rica",
+        "url": "https://www.twoweeksincostarica.com/curu-national-wildlife-refuge/",
+        "published": "2025-07-16",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Two Weeks in Costa Rica",
+        "url": "https://www.twoweeksincostarica.com/curu-national-wildlife-refuge/",
+        "published": "2025-07-16",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "reserva-natural-absoluta-cabo-blanco",
+    "country": "cr",
+    "name": "Reserva Natural Absoluta Cabo Blanco",
+    "name_en": null,
+    "province": "Puntarenas",
+    "area": "Cabuya, al sur de Montezuma",
+    "lat": 9.56256,
+    "lon": -85.11273,
+    "coord_quality": "osm",
+    "coord_ref": "relation/10323871",
+    "categories": [
+      "parks"
+    ],
+    "subcategories": [
+      {
+        "id": "wildlife",
+        "source": {
+          "name": "Visit Costa Rica (ICT)",
+          "url": "https://visitcostarica.com/blog/inside-cabo-blanco-absolute-natural-reserve",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Reserva al sur de Montezuma con monos, perezosos, venados y aves marinas. Tiene un sendero corto pensado para niños y adultos mayores y otro largo hasta el cabo. Debe reservar antes.",
+    "text_en": "Reserve south of Montezuma with monkeys, sloths, deer and seabirds. There is a short trail designed for children and seniors and a long one to the cape. Book ahead.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "Visit Costa Rica (ICT)",
+        "url": "https://visitcostarica.com/blog/inside-cabo-blanco-absolute-natural-reserve",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Visit Costa Rica (ICT)",
+        "url": "https://visitcostarica.com/blog/inside-cabo-blanco-absolute-natural-reserve",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "yes",
+        "source": {
+          "name": "Visit Costa Rica (ICT)",
+          "url": "https://visitcostarica.com/blog/inside-cabo-blanco-absolute-natural-reserve",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "Nacionales ¢1.600; extranjeros $12 (confirme la tarifa vigente).",
+      "en": "Nationals ¢1,600; foreigners $12 (check the current fee).",
+      "source": {
+        "name": "Visit Costa Rica (ICT)",
+        "url": "https://visitcostarica.com/blog/inside-cabo-blanco-absolute-natural-reserve",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Visit Costa Rica (ICT)",
+        "url": "https://visitcostarica.com/blog/inside-cabo-blanco-absolute-natural-reserve",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "bosque-eterno-de-los-ninos-bajo-del-tigre",
+    "country": "cr",
+    "name": "Bajo del Tigre, Bosque Eterno de los Niños",
+    "name_en": null,
+    "province": "Puntarenas",
+    "area": "Monteverde",
+    "lat": 10.30564,
+    "lon": -84.81445,
+    "coord_quality": "osm",
+    "coord_ref": "node/5536182374",
+    "categories": [
+      "parks"
+    ],
+    "subcategories": [
+      {
+        "id": "guided-walks",
+        "source": {
+          "name": "Children's Eternal Rainforest (ACM)",
+          "url": "https://acmcr.org/en/?p=1392",
+          "published": "2026-02-06",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "wildlife",
+        "source": {
+          "name": "ACMCR",
+          "url": "https://acmcr.org/en/?p=1392",
+          "published": "2026-02-06",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Sector del Bosque Eterno de los Niños en Monteverde, con caminata por su cuenta o guiada, de día y de noche. Las caminatas guiadas necesitan al menos dos personas.",
+    "text_en": "Monteverde section of the Children's Eternal Rainforest, with self-guided or guided walks by day and night. Guided walks need at least two people.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Children's Eternal Rainforest (ACM)",
+        "url": "https://acmcr.org/en/?p=1392",
+        "published": "2026-02-06",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "no",
+        "source": {
+          "name": "Children's Eternal Rainforest (ACM)",
+          "url": "https://acmcr.org/en/?p=1392",
+          "published": "2026-02-06",
+          "checked_on": "2026-12-23"
+        }
+      }
+    },
+    "price": {
+      "es": "Caminata por su cuenta: $18 la tarifa más alta publicada; guiada de noche $30, de día $43. Hay tarifas menores según la categoría.",
+      "en": "Self-guided walk: $18 top published rate; guided night $30, day $43. Lower rates apply to some categories.",
+      "source": {
+        "name": "Children's Eternal Rainforest (ACM)",
+        "url": "https://acmcr.org/en/?p=1392",
+        "published": "2026-02-06",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": null,
+    "official_url": "https://acmcr.org/",
+    "videos": [],
+    "links": [
+      {
+        "name": "Children's Eternal Rainforest (ACM)",
+        "url": "https://acmcr.org/en/?p=1392",
+        "published": "2026-02-06",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "reserva-bosque-nuboso-santa-elena",
+    "country": "cr",
+    "name": "Reserva Bosque Nuboso Santa Elena",
+    "name_en": null,
+    "province": "Puntarenas",
+    "area": "Santa Elena de Monteverde",
+    "lat": 10.3442,
+    "lon": -84.79013,
+    "coord_quality": "osm",
+    "coord_ref": "way/310530200",
+    "categories": [
+      "parks"
+    ],
+    "subcategories": [
+      {
+        "id": "wildlife",
+        "source": {
+          "name": "Visit Costa Rica (ICT)",
+          "url": "https://visitcostarica.com/blog/santa-elena-cloud-forest-reserve",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "guided-walks",
+        "source": {
+          "name": "Visit Costa Rica (ICT)",
+          "url": "https://visitcostarica.com/blog/santa-elena-cloud-forest-reserve",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Bosque nuboso a unos 7 km de Santa Elena, con senderos señalizados, torre de observación y muchas aves. Para una caminata guiada conviene reservar un día antes.",
+    "text_en": "Cloud forest about 7 km from Santa Elena, with marked trails, an observation tower and plenty of birds. Book a guided walk a day ahead.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Costa Rica Vibes",
+        "url": "https://www.costaricavibes.com/santa-elena-reserve/",
+        "published": "2026-12-01",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "Extranjeros $18 adultos, $7 niños de 7 a 12; menores de 7 gratis.",
+      "en": "Foreigners $18 adults, $7 ages 7-12; under 7 free.",
+      "source": {
+        "name": "Costa Rica Vibes",
+        "url": "https://www.costaricavibes.com/santa-elena-reserve/",
+        "published": "2026-12-01",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Todos los días de 7:00 a.m. a 4:00 p.m., último ingreso a las 3:00 p.m.",
+      "en": "Daily 7 am to 4 pm, last entry 3 pm.",
+      "source": {
+        "name": "Costa Rica Vibes",
+        "url": "https://www.costaricavibes.com/santa-elena-reserve/",
+        "published": "2026-12-01",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Visit Costa Rica (ICT)",
+        "url": "https://visitcostarica.com/blog/santa-elena-cloud-forest-reserve",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Costa Rica Vibes",
+        "url": "https://www.costaricavibes.com/santa-elena-reserve/",
+        "published": "2026-12-01",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "refugio-de-vida-silvestre-la-marta",
+    "country": "cr",
+    "name": "Refugio de Vida Silvestre La Marta",
+    "name_en": null,
+    "province": "Cartago",
+    "area": "Pejibaye de Jiménez",
+    "lat": 9.78614,
+    "lon": -83.69138,
+    "coord_quality": "osm",
+    "coord_ref": "node/5496926671",
+    "categories": [
+      "parks",
+      "rivers"
+    ],
+    "subcategories": [
+      {
+        "id": "wildlife",
+        "source": {
+          "name": "Vamos Rent-A-Car",
+          "url": "https://vamosrentacar.com/blog/la-marta-wildlife-refuge/",
+          "published": "2026-11-13",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "swimming-holes",
+        "source": {
+          "name": "Vamos Rent-A-Car",
+          "url": "https://vamosrentacar.com/blog/la-marta-wildlife-refuge/",
+          "published": "2026-11-13",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Refugio de bosque nuboso en Pejibaye con senderos, pozas naturales de río y ruinas de una hacienda del siglo XIX. El camino es casi todo pavimentado, con un tramo final de lastre.",
+    "text_en": "Cloud forest refuge in Pejibaye with trails, natural river pools and the ruins of a 19th-century estate. The road is almost all paved, with a short gravel stretch at the end.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Vamos Rent-A-Car",
+        "url": "https://vamosrentacar.com/blog/la-marta-wildlife-refuge/",
+        "published": "2026-11-13",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "$16 adultos, $12 niños, solo efectivo. Acampar cuesta aparte.",
+      "en": "$16 adults, $12 children, cash only. Camping costs extra.",
+      "source": {
+        "name": "Vamos Rent-A-Car",
+        "url": "https://vamosrentacar.com/blog/la-marta-wildlife-refuge/",
+        "published": "2026-11-13",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Todos los días de 7:00 a.m. a 5:00 p.m.",
+      "en": "Daily 7 am to 5 pm.",
+      "source": {
+        "name": "Vamos Rent-A-Car",
+        "url": "https://vamosrentacar.com/blog/la-marta-wildlife-refuge/",
+        "published": "2026-11-13",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Vamos Rent-A-Car",
+        "url": "https://vamosrentacar.com/blog/la-marta-wildlife-refuge/",
+        "published": "2026-11-13",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "iglesia-de-san-jose-de-orosi",
+    "country": "cr",
+    "name": "Iglesia de San José de Orosi",
+    "name_en": null,
+    "province": "Cartago",
+    "area": "Orosi, Paraíso",
+    "lat": 9.79747,
+    "lon": -83.85551,
+    "coord_quality": "osm",
+    "coord_ref": "way/517354437",
+    "categories": [
+      "culture"
+    ],
+    "subcategories": [
+      {
+        "id": "churches",
+        "source": {
+          "name": "La Nación",
+          "url": "https://www.nacion.com/viva/la-iglesia-colonial-de-orosi-se-enfrenta-al-paso/2W7KIC7ZWBBOXECVFK5BLNGUYE/story/",
+          "published": "2026-11-14",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Iglesia de adobe y madera construida en 1767 por frailes franciscanos, una de las más antiguas de la época colonial que siguen en pie. A finales de 2026 estaba en restauración.",
+    "text_en": "Adobe and timber church built in 1767 by Franciscan friars, one of the oldest colonial buildings still standing. It was under restoration in late 2026.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "La Nación",
+        "url": "https://www.nacion.com/viva/la-iglesia-colonial-de-orosi-se-enfrenta-al-paso/2W7KIC7ZWBBOXECVFK5BLNGUYE/story/",
+        "published": "2026-11-14",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "iglesia-de-san-isidro-labrador-de-coronado",
+    "country": "cr",
+    "name": "Iglesia de San Isidro Labrador de Coronado",
+    "name_en": "Coronado Church",
+    "province": "San José",
+    "area": "San Isidro de Coronado",
+    "lat": 9.976,
+    "lon": -84.008,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "culture"
+    ],
+    "subcategories": [
+      {
+        "id": "churches",
+        "source": {
+          "name": "El Observador",
+          "url": "https://observador.cr/templo-de-coronado-recibe-a-sus-feligreses-con-una-renovada-apariencia-interior/",
+          "published": "2024-02-01",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Templo de estilo neogótico levantado entre 1930 y 1934 con concreto y una estructura metálica traída de Alemania. Es de los pocos con esa influencia en el país.",
+    "text_en": "Neo-Gothic church built between 1930 and 1934 in concrete with a metal frame brought from Germany. It is one of the few in the country in that style.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "El Observador",
+        "url": "https://observador.cr/templo-de-coronado-recibe-a-sus-feligreses-con-una-renovada-apariencia-interior/",
+        "published": "2024-02-01",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "ecomuseo-de-la-ceramica-chorotega-de-san-vicente",
+    "country": "cr",
+    "name": "Ecomuseo de la Cerámica Chorotega de San Vicente",
+    "name_en": null,
+    "province": "Guanacaste",
+    "area": "San Vicente de Nicoya",
+    "lat": 10.25815,
+    "lon": -85.49155,
+    "coord_quality": "osm",
+    "coord_ref": "way/482560057",
+    "categories": [
+      "culture"
+    ],
+    "subcategories": [
+      {
+        "id": "craft-towns",
+        "source": {
+          "name": "The Tico Times",
+          "url": "https://ticotimes.net/?p=174935",
+          "published": "2024-07-23",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "museums",
+        "source": {
+          "name": "The Tico Times",
+          "url": "https://ticotimes.net/?p=174935",
+          "published": "2024-07-23",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Proyecto comunal de ceramistas en San Vicente de Nicoya, abierto en 2007, donde se exhibe y vende cerámica chorotega. Ofrece charlas y demostraciones de cómo se hace.",
+    "text_en": "Community pottery project in San Vicente de Nicoya, open since 2007, where Chorotega ceramics are shown and sold. It offers talks and demonstrations of the technique.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "The Tico Times",
+        "url": "https://ticotimes.net/?p=174935",
+        "published": "2024-07-23",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "CostaRicaInfoLink",
+        "url": "https://costaricainfolink.com/en/?p=254",
+        "published": "2013-08-30",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "playa-ventanas-osa",
+    "country": "cr",
+    "name": "Playa Ventanas",
+    "name_en": "Ventanas Beach",
+    "province": "Puntarenas",
+    "area": "Ojochal, Osa",
+    "lat": 9.08946,
+    "lon": -83.67769,
+    "coord_quality": "osm",
+    "coord_ref": "relation/13607759",
+    "categories": [
+      "beaches"
+    ],
+    "subcategories": [
+      {
+        "id": "snorkeling",
+        "source": {
+          "name": "Ballena Tales",
+          "url": "https://ballenatales.com/ventanas-beach/",
+          "published": "2026-08-21",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Playa de Osa conocida por las cuevas del extremo norte. Hay corrientes de resaca y ahogamientos registrados: tenga mucho cuidado al nadar y salga de las cuevas antes de que suba la marea.",
+    "text_en": "Osa beach known for the sea caves at its north end. It has rip currents and people have drowned here: take great care swimming and leave the caves before the tide rises.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Two Weeks in Costa Rica",
+        "url": "https://www.twoweeksincostarica.com/playa-ventanas-puntarenas/",
+        "published": "2025-07-25",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "yes",
+        "source": {
+          "name": "Two Weeks in Costa Rica",
+          "url": "https://www.twoweeksincostarica.com/playa-ventanas-puntarenas/",
+          "published": "2025-07-25",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "Se paga un pequeño monto en la entrada para la asociación local.",
+      "en": "A small fee at the entrance goes to the local association.",
+      "source": {
+        "name": "Two Weeks in Costa Rica",
+        "url": "https://www.twoweeksincostarica.com/playa-ventanas-puntarenas/",
+        "published": "2025-07-25",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Two Weeks in Costa Rica",
+        "url": "https://www.twoweeksincostarica.com/playa-ventanas-puntarenas/",
+        "published": "2025-07-25",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Ballena Tales",
+        "url": "https://ballenatales.com/ventanas-beach/",
+        "published": "2026-08-21",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "playa-junquillal-santa-cruz",
+    "country": "cr",
+    "name": "Playa Junquillal",
+    "name_en": null,
+    "province": "Guanacaste",
+    "area": "Junquillal, Santa Cruz",
+    "lat": 10.16592,
+    "lon": -85.8128,
+    "coord_quality": "osm",
+    "coord_ref": "relation/6997825",
+    "categories": [
+      "beaches"
+    ],
+    "subcategories": [
+      {
+        "id": "surfing",
+        "source": {
+          "name": "ICT, South Guanacaste Tourist Guide",
+          "url": "https://ict.go.cr/flipbook/guias/flip-en/GUIA_GUANACASTE_SUR/files/basic-html/page33.html",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "turtle-nesting",
+        "source": {
+          "name": "Drink Tea & Travel",
+          "url": "https://drinkteatravel.com/playa-junquillal-guanacaste-costa-rica/",
+          "published": "2026-10-07",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Playa larga y tranquila de Santa Cruz, con oleaje constante y un vivero de tortugas. No hay guardavidas y las corrientes de resaca son comunes; en marea baja se forman pozas entre las rocas al norte.",
+    "text_en": "Long quiet beach in Santa Cruz with steady surf and a turtle hatchery. There are no lifeguards and rip currents are common; at low tide, rock pools form at the north end.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "Drink Tea & Travel",
+        "url": "https://drinkteatravel.com/playa-junquillal-guanacaste-costa-rica/",
+        "published": "2026-10-07",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "yes",
+        "source": {
+          "name": "Drink Tea & Travel",
+          "url": "https://drinkteatravel.com/playa-junquillal-guanacaste-costa-rica/",
+          "published": "2026-10-07",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "ICT, South Guanacaste Tourist Guide",
+        "url": "https://ict.go.cr/flipbook/guias/flip-en/GUIA_GUANACASTE_SUR/files/basic-html/page33.html",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Drink Tea & Travel",
+        "url": "https://drinkteatravel.com/playa-junquillal-guanacaste-costa-rica/",
+        "published": "2026-10-07",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "refugio-de-vida-silvestre-camaronal",
+    "country": "cr",
+    "name": "Refugio de Vida Silvestre Camaronal",
+    "name_en": null,
+    "province": "Guanacaste",
+    "area": "Entre Sámara y Carrillo, Nandayure",
+    "lat": 9.86006,
+    "lon": -85.43957,
+    "coord_quality": "osm",
+    "coord_ref": "way/469277427",
+    "categories": [
+      "beaches",
+      "parks"
+    ],
+    "subcategories": [
+      {
+        "id": "turtle-nesting",
+        "source": {
+          "name": "Visit Costa Rica (ICT)",
+          "url": "https://visitcostarica.com/blog/have-you-been-camaronal-wildlife-refuge",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "surfing",
+        "source": {
+          "name": "Visit Costa Rica (ICT)",
+          "url": "https://visitcostarica.com/blog/have-you-been-camaronal-wildlife-refuge",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "wildlife",
+        "source": {
+          "name": "Visit Costa Rica (ICT)",
+          "url": "https://visitcostarica.com/blog/have-you-been-camaronal-wildlife-refuge",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Playa protegida donde anidan cuatro especies de tortugas marinas, sobre todo entre mayo y noviembre. Los desoves son de noche y para verlos debe ir con guía.",
+    "text_en": "Protected beach where four sea turtle species nest, mostly between May and November. Nesting happens at night and you need a guide to watch it.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Visit Costa Rica (ICT)",
+        "url": "https://visitcostarica.com/blog/have-you-been-camaronal-wildlife-refuge",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "yes",
+        "source": {
+          "name": "Visit Costa Rica (ICT)",
+          "url": "https://visitcostarica.com/blog/have-you-been-camaronal-wildlife-refuge",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    },
+    "price": {
+      "es": "₡1.600 nacionales, $10 extranjeros; el guía nocturno se paga aparte.",
+      "en": "₡1,600 nationals, $10 foreigners; night guides charge separately.",
+      "source": {
+        "name": "Visit Costa Rica (ICT)",
+        "url": "https://visitcostarica.com/blog/have-you-been-camaronal-wildlife-refuge",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Visit Costa Rica (ICT)",
+        "url": "https://visitcostarica.com/blog/have-you-been-camaronal-wildlife-refuge",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "ICT, South Guanacaste Tourist Guide",
+        "url": "https://ict.go.cr/flipbook/guias/flip-en/GUIA_GUANACASTE_SUR/files/basic-html/page73.html",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "The Tico Times",
+        "url": "https://ticotimes.net/2016/11/17/camaronal-turtles",
+        "published": "2016-11-17",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "refugio-de-vida-silvestre-bahia-junquillal",
+    "country": "cr",
+    "name": "Refugio de Vida Silvestre Bahía Junquillal",
+    "name_en": "Junquillal Bay",
+    "province": "Guanacaste",
+    "area": "Cuajiniquil, La Cruz",
+    "lat": 10.97036,
+    "lon": -85.69031,
+    "coord_quality": "osm",
+    "coord_ref": "way/469234973",
+    "categories": [
+      "beaches",
+      "parks",
+      "mountains"
+    ],
+    "subcategories": [
+      {
+        "id": "calm-water",
+        "source": {
+          "name": "Visit Costa Rica (ICT)",
+          "url": "https://visitcostarica.com/blog/take-plunge-and-discover-bahia-junquillal-national-refuge",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "diving",
+        "source": {
+          "name": "Visit Costa Rica (ICT)",
+          "url": "https://visitcostarica.com/blog/take-plunge-and-discover-bahia-junquillal-national-refuge",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "camping",
+        "source": {
+          "name": "Visit Costa Rica",
+          "url": "https://visitcostarica.com/blog/take-plunge-and-discover-bahia-junquillal-national-refuge",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Bahía tranquila para nadar dentro de un refugio, con senderos cortos aptos para todo público y área de acampar. Respete los límites marcados para bañistas.",
+    "text_en": "Calm swimming bay inside a refuge, with short trails suitable for everyone and a camping area. Stay within the marked swimming limits.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "Visit Costa Rica (ICT)",
+        "url": "https://visitcostarica.com/blog/take-plunge-and-discover-bahia-junquillal-national-refuge",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Visit Costa Rica (ICT)",
+        "url": "https://visitcostarica.com/blog/take-plunge-and-discover-bahia-junquillal-national-refuge",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "Adultos ₡2.000 nacionales y $15 extranjeros; niños ₡1.000 y $5.",
+      "en": "Adults ₡2,000 nationals, $15 foreigners; children ₡1,000 and $5.",
+      "source": {
+        "name": "Visit Costa Rica (ICT)",
+        "url": "https://visitcostarica.com/blog/take-plunge-and-discover-bahia-junquillal-national-refuge",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Miércoles a domingo, 9:00 a.m. a 6:00 p.m.",
+      "en": "Wednesday to Sunday, 9 am to 6 pm.",
+      "source": {
+        "name": "Visit Costa Rica (ICT)",
+        "url": "https://visitcostarica.com/blog/take-plunge-and-discover-bahia-junquillal-national-refuge",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Visit Costa Rica (ICT)",
+        "url": "https://visitcostarica.com/blog/take-plunge-and-discover-bahia-junquillal-national-refuge",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Área de Conservación Guanacaste",
+        "url": "https://reservaciones.acguanacaste.ac.cr/en/junquillal",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "El Observador",
+        "url": "https://observador.cr/acampe-en-un-parque-nacional-estas-son-las-5-opciones-disponibles-en-costa-rica/",
+        "published": "2024-03-10",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "playa-negra-guanacaste",
+    "country": "cr",
+    "name": "Playa Negra",
+    "name_en": null,
+    "province": "Guanacaste",
+    "area": "Los Pargos, Santa Cruz",
+    "lat": 10.19458,
+    "lon": -85.83082,
+    "coord_quality": "osm",
+    "coord_ref": "relation/6997819",
+    "categories": [
+      "beaches"
+    ],
+    "subcategories": [
+      {
+        "id": "surfing",
+        "source": {
+          "name": "ICT, South Guanacaste Tourist Guide",
+          "url": "https://ict.go.cr/flipbook/guias/flip-en/GUIA_GUANACASTE_SUR/files/basic-html/page33.html",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Playa de Santa Cruz famosa por una ola derecha sobre fondo de arrecife rocoso, buscada por surfistas intermedios y avanzados. Para llegar a la arena se camina un sendero corto.",
+    "text_en": "Santa Cruz beach famous for a right-hand wave over a rocky reef, popular with intermediate and advanced surfers. A short trail leads to the sand.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "ICT, South Guanacaste Tourist Guide",
+        "url": "https://ict.go.cr/flipbook/guias/flip-en/GUIA_GUANACASTE_SUR/files/basic-html/page33.html",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Playa_Negra,_Costa_Rica",
+        "published": "2026-11-09",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "playa-danta",
+    "country": "cr",
+    "name": "Playa Danta",
+    "name_en": null,
+    "province": "Guanacaste",
+    "area": "Las Catalinas, Santa Cruz",
+    "lat": 10.4807,
+    "lon": -85.78822,
+    "coord_quality": "osm",
+    "coord_ref": "way/1576469281",
+    "categories": [
+      "beaches"
+    ],
+    "subcategories": [
+      {
+        "id": "snorkeling",
+        "source": {
+          "name": "Snorkeling Report",
+          "url": "https://www.snorkeling-report.com/spot/snorkeling-playa-danta/",
+          "published": "2022-05-26",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "calm-water",
+        "source": {
+          "name": "ICT, South Guanacaste Tourist Guide",
+          "url": "https://ict.go.cr/flipbook/guias/flip-en/GUIA_GUANACASTE_SUR/files/basic-html/page28.html",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Playa de arena gris clara y olas suaves en Las Catalinas, con zonas rocosas para hacer snorkel a los lados. Puede haber corrientes moderadas aunque el mar se vea bien.",
+    "text_en": "Light grey sand and gentle waves at Las Catalinas, with rocky snorkeling areas at the sides. Moderate currents can occur even when the sea looks good.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "yes",
+      "source": {
+        "name": "Snorkeling Report",
+        "url": "https://www.snorkeling-report.com/spot/snorkeling-playa-danta/",
+        "published": "2022-05-26",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "ICT, South Guanacaste Tourist Guide",
+        "url": "https://ict.go.cr/flipbook/guias/flip-en/GUIA_GUANACASTE_SUR/files/basic-html/page28.html",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Snorkeling Report",
+        "url": "https://www.snorkeling-report.com/spot/snorkeling-playa-danta/",
+        "published": "2022-05-26",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Las Catalinas",
+        "url": "https://theblog.lascatalinascr.com/kayak-snorkeling-tour",
+        "published": "2023-06-17",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "playa-penca-potrero",
+    "country": "cr",
+    "name": "Playa Penca",
+    "name_en": null,
+    "province": "Guanacaste",
+    "area": "Potrero, Santa Cruz",
+    "lat": 10.46163,
+    "lon": -85.77664,
+    "coord_quality": "osm",
+    "coord_ref": "way/1395350639",
+    "categories": [
+      "beaches"
+    ],
+    "subcategories": [
+      {
+        "id": "snorkeling",
+        "source": {
+          "name": "Two Weeks in Costa Rica",
+          "url": "https://www.twoweeksincostarica.com/playa-penca/",
+          "published": "2026-09-22",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Playa pequeña cerca de Potrero con estero, manglar y rocas para hacer snorkel. Las fuentes no coinciden sobre el oleaje, así que revise el mar antes de entrar.",
+    "text_en": "Small beach near Potrero with an estuary, mangroves and rocks for snorkeling. Sources disagree about the waves, so check the sea before going in.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Two Weeks in Costa Rica",
+        "url": "https://www.twoweeksincostarica.com/playa-penca/",
+        "published": "2026-09-22",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "ICT, South Guanacaste Tourist Guide",
+        "url": "https://ict.go.cr/flipbook/guias/flip-en/GUIA_GUANACASTE_SUR/files/basic-html/page28.html",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "playa-carrillo",
+    "country": "cr",
+    "name": "Playa Carrillo",
+    "name_en": null,
+    "province": "Guanacaste",
+    "area": "Puerto Carrillo, Hojancha",
+    "lat": 9.8682,
+    "lon": -85.4916,
+    "coord_quality": "osm",
+    "coord_ref": "way/84955925",
+    "categories": [
+      "beaches"
+    ],
+    "subcategories": [
+      {
+        "id": "calm-water",
+        "source": {
+          "name": "Two Weeks in Costa Rica",
+          "url": "https://www.twoweeksincostarica.com/playa-carrillo/",
+          "published": "2025-07-25",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Bahía de Hojancha con palmeras, preferida por familias locales. El oleaje suele ser suave, pero revise el mar antes de entrar: muchas playas de Costa Rica tienen corrientes de resaca.",
+    "text_en": "Palm-lined bay in Hojancha, a favourite with local families. Waves are usually gentle, but still check the sea first: many Costa Rican beaches have rip currents.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "Two Weeks in Costa Rica",
+        "url": "https://www.twoweeksincostarica.com/playa-carrillo/",
+        "published": "2025-07-25",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Two Weeks in Costa Rica",
+        "url": "https://www.twoweeksincostarica.com/playa-carrillo/",
+        "published": "2025-07-25",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "playa-avellanas",
+    "country": "cr",
+    "name": "Playa Avellanas",
+    "name_en": null,
+    "province": "Guanacaste",
+    "area": "Avellanas, Santa Cruz",
+    "lat": 10.22895,
+    "lon": -85.83856,
+    "coord_quality": "osm",
+    "coord_ref": "way/518442272",
+    "categories": [
+      "beaches"
+    ],
+    "subcategories": [
+      {
+        "id": "surfing",
+        "source": {
+          "name": "Two Weeks in Costa Rica",
+          "url": "https://www.twoweeksincostarica.com/playa-avellanas/",
+          "published": "2025-09-30",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Playa apartada al sur de Tamarindo, muy usada para surf y clases. Tiene sombra, pozas entre rocas y se puede nadar cuando las olas no están grandes.",
+    "text_en": "Out-of-the-way beach south of Tamarindo, popular for surfing and lessons. There is shade, rock pools, and you can swim when the waves are not too big.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Two Weeks in Costa Rica",
+        "url": "https://www.twoweeksincostarica.com/playa-avellanas/",
+        "published": "2025-09-30",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "playa-hermosa-guanacaste",
+    "country": "cr",
+    "name": "Playa Hermosa (Guanacaste)",
+    "name_en": null,
+    "province": "Guanacaste",
+    "area": "Playa Hermosa, Carrillo",
+    "lat": 10.57587,
+    "lon": -85.68056,
+    "coord_quality": "osm",
+    "coord_ref": "way/113048698",
+    "categories": [
+      "beaches"
+    ],
+    "subcategories": [
+      {
+        "id": "calm-water",
+        "source": {
+          "name": "Two Weeks in Costa Rica",
+          "url": "https://www.twoweeksincostarica.com/playa-hermosa-guanacaste/",
+          "published": "2026-09-22",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "snorkeling",
+        "source": {
+          "name": "Two Weeks in Costa Rica",
+          "url": "https://www.twoweeksincostarica.com/playa-hermosa-guanacaste/",
+          "published": "2026-09-22",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "diving",
+        "source": {
+          "name": "Two Weeks in Costa Rica",
+          "url": "https://www.twoweeksincostarica.com/playa-hermosa-guanacaste/",
+          "published": "2026-09-22",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Playa de aguas tranquilas que suele atraer familias, con snorkel y salidas de buceo. En 2021 la municipalidad estrenó aquí una rampa móvil y equipo para personas en silla de ruedas; confirme que siga disponible.",
+    "text_en": "Calm-water beach popular with families, with snorkeling and dive trips. In 2021 the municipality launched a portable walkway and wheelchair equipment here; check it is still available.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "Two Weeks in Costa Rica",
+        "url": "https://www.twoweeksincostarica.com/playa-hermosa-guanacaste/",
+        "published": "2026-09-22",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Two Weeks in Costa Rica",
+        "url": "https://www.twoweeksincostarica.com/playa-hermosa-guanacaste/",
+        "published": "2026-09-22",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "El Observador",
+        "url": "https://observador.cr/playa-hermosa-de-guanacaste-inaugura-instalaciones-100-accesibles-para-toda-la-poblacion/",
+        "published": "2021-01-24",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "playa-biesanz",
+    "country": "cr",
+    "name": "Playa Biesanz",
+    "name_en": "Biesanz Beach",
+    "province": "Puntarenas",
+    "area": "Manuel Antonio, Quepos",
+    "lat": 9.40087,
+    "lon": -84.16772,
+    "coord_quality": "osm",
+    "coord_ref": "way/37567881",
+    "categories": [
+      "beaches"
+    ],
+    "subcategories": [
+      {
+        "id": "calm-water",
+        "source": {
+          "name": "Costa Rica Vibes",
+          "url": "https://www.costaricavibes.com/playa-biesanz/",
+          "published": "2026-12-18",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "snorkeling",
+        "source": {
+          "name": "Costa Rica Vibes",
+          "url": "https://www.costaricavibes.com/playa-biesanz/",
+          "published": "2026-12-18",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Caleta protegida entre Quepos y el parque Manuel Antonio, de agua normalmente muy tranquila aunque a veces se pica. Vendedores locales alquilan kayaks y equipo de snorkel.",
+    "text_en": "Sheltered cove between Quepos and Manuel Antonio park, usually very calm but sometimes rougher. Local vendors rent kayaks and snorkel gear.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Costa Rica Vibes",
+        "url": "https://www.costaricavibes.com/playa-biesanz/",
+        "published": "2026-12-18",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "playa-herradura",
+    "country": "cr",
+    "name": "Playa Herradura",
+    "name_en": null,
+    "province": "Puntarenas",
+    "area": "Herradura, Garabito",
+    "lat": 9.64577,
+    "lon": -84.65855,
+    "coord_quality": "osm",
+    "coord_ref": "relation/9697993",
+    "categories": [
+      "beaches"
+    ],
+    "subcategories": [],
+    "text_es": "Playa de Garabito que en 2022 se declaró accesible, con pasarela retráctil, sillas anfibias y equipo de surf adaptado. Confirme que el equipo esté disponible antes de ir.",
+    "text_en": "Garabito beach that became an accessible beach in 2022, with a retractable walkway, amphibious chairs and adaptive surf gear. Check the equipment is available before you go.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "El Financiero",
+        "url": "https://www.elfinancierocr.com/negocios/herradura-se-convirtio-en-la-treceava-playa/R6SYCBLXURBE5N4Y6QXOWQVNN4/story/",
+        "published": "2022-06-25",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "playa-esterillos-oeste",
+    "country": "cr",
+    "name": "Playa Esterillos Oeste",
+    "name_en": null,
+    "province": "Puntarenas",
+    "area": "Esterillos, Parrita",
+    "lat": 9.52677,
+    "lon": -84.4964,
+    "coord_quality": "osm",
+    "coord_ref": "way/1086829186",
+    "categories": [
+      "beaches"
+    ],
+    "subcategories": [
+      {
+        "id": "surfing",
+        "source": {
+          "name": "Two Weeks in Costa Rica",
+          "url": "https://www.twoweeksincostarica.com/esterillos-oeste/",
+          "published": "2026-05-12",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Playa de arena gris para surf, con la escultura de la sirena y pozas en marea baja. No es buena para nadar: hay corrientes de resaca y en diciembre de 2025 tres personas se ahogaron en Esterillos.",
+    "text_en": "Grey-sand surf beach with a mermaid sculpture and tide pools at low tide. It is not good for swimming: there are rip currents, and three people drowned at Esterillos in December 2025.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "yes",
+        "source": {
+          "name": "Two Weeks in Costa Rica",
+          "url": "https://www.twoweeksincostarica.com/esterillos-oeste/",
+          "published": "2026-05-12",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Two Weeks in Costa Rica",
+        "url": "https://www.twoweeksincostarica.com/esterillos-oeste/",
+        "published": "2026-05-12",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Teletica",
+        "url": "https://www.teletica.com/sucesos/hombres-se-ahogaron-tras-intentar-rescate-de-mujer-en-playa-esterillos-segun-testigos_399598",
+        "published": "2025-12-29",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "playa-hermosa-garabito",
+    "country": "cr",
+    "name": "Playa Hermosa (Garabito)",
+    "name_en": null,
+    "province": "Puntarenas",
+    "area": "Playa Hermosa, al sur de Jacó",
+    "lat": 9.57422,
+    "lon": -84.60409,
+    "coord_quality": "osm",
+    "coord_ref": "way/25925238",
+    "categories": [
+      "beaches"
+    ],
+    "subcategories": [
+      {
+        "id": "surfing",
+        "source": {
+          "name": "Rough Guides",
+          "url": "https://www.roughguides.com/costa-rica/central-pacific-southern-nicoya/playa-hermosa/",
+          "published": "2026-07-27",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Playa de arena gris al sur de Jacó con olas potentes, reconocida como Reserva Mundial de Surf. No es para bañarse: las corrientes de resaca son muy fuertes.",
+    "text_en": "Grey-sand beach south of Jacó with powerful waves, named a World Surfing Reserve. It is not for a casual swim: the rip currents are very strong.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "yes",
+        "source": {
+          "name": "Rough Guides",
+          "url": "https://www.roughguides.com/costa-rica/central-pacific-southern-nicoya/playa-hermosa/",
+          "published": "2026-07-27",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Rough Guides",
+        "url": "https://www.roughguides.com/costa-rica/central-pacific-southern-nicoya/playa-hermosa/",
+        "published": "2026-07-27",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Surf Atlas",
+        "url": "https://thesurfatlas.com/costa-rica-surf/playa-hermosa-surf/",
+        "published": "2024-12-09",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "playa-zancudo",
+    "country": "cr",
+    "name": "Playa Zancudo",
+    "name_en": null,
+    "province": "Puntarenas",
+    "area": "Zancudo, Golfito",
+    "lat": 8.51477,
+    "lon": -83.12986,
+    "coord_quality": "osm",
+    "coord_ref": "way/75000887",
+    "categories": [
+      "beaches"
+    ],
+    "subcategories": [
+      {
+        "id": "calm-water",
+        "source": {
+          "name": "Anywhere.com",
+          "url": "https://www.anywhere.com/costa-rica/destinations/playa-zancudo",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "surfing",
+        "source": {
+          "name": "Anywhere.com",
+          "url": "https://www.anywhere.com/costa-rica/destinations/playa-zancudo",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Playa larga en el Golfo Dulce. El extremo norte casi no tiene olas y sirve para nadar y hacer snorkel; el sur tiene más oleaje para surf y bodyboard.",
+    "text_en": "Long beach on the Golfo Dulce. The north end has hardly any waves and suits swimming and snorkeling; the south end has more surf for boards and bodyboards.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Anywhere.com",
+        "url": "https://www.anywhere.com/costa-rica/destinations/playa-zancudo",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "SwimPass",
+        "url": "https://swimpass.app/spots/9160358b-64be-4bae-b533-d5dab80bd73d",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "playa-naranjo",
+    "country": "cr",
+    "name": "Playa Naranjo",
+    "name_en": "Witch's Rock",
+    "province": "Guanacaste",
+    "area": "Parque Nacional Santa Rosa",
+    "lat": 10.7793,
+    "lon": -85.66649,
+    "coord_quality": "osm",
+    "coord_ref": "node/2684889831",
+    "categories": [
+      "beaches",
+      "parks"
+    ],
+    "subcategories": [
+      {
+        "id": "surfing",
+        "source": {
+          "name": "Visit Costa Rica (ICT)",
+          "url": "https://www.visitcostarica.com/blog/charm-witchs-rock",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Playa del Parque Nacional Santa Rosa frente a la Roca Bruja, con oleaje fuerte y sin agua potable. En época lluviosa no entran vehículos y solo se llega a pie o en bote.",
+    "text_en": "Beach in Santa Rosa National Park facing Witch's Rock, with strong waves and no drinking water. No vehicles in the rainy season: only on foot or by boat.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "not-allowed",
+      "source": {
+        "name": "Parque Nacional Santa Rosa, folleto (Visit Costa Rica)",
+        "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/15_PN%20Santa%20Rosa.pdf",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "yes",
+        "source": {
+          "name": "Visit Costa Rica (ICT)",
+          "url": "https://www.visitcostarica.com/blog/charm-witchs-rock",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      "rainy-season": {
+        "value": "yes",
+        "source": {
+          "name": "Parque Nacional Santa Rosa, folleto (Visit Costa Rica)",
+          "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/15_PN%20Santa%20Rosa.pdf",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "yes",
+        "source": {
+          "name": "Parque Nacional Santa Rosa, folleto (Visit Costa Rica)",
+          "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/15_PN%20Santa%20Rosa.pdf",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Parque Nacional Santa Rosa, folleto (Visit Costa Rica)",
+        "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/15_PN%20Santa%20Rosa.pdf",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Visit Costa Rica (ICT)",
+        "url": "https://www.visitcostarica.com/blog/charm-witchs-rock",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "islas-catalinas",
+    "country": "cr",
+    "name": "Islas Catalinas",
+    "name_en": "Catalina Islands",
+    "province": "Guanacaste",
+    "area": "Frente a Playa Flamingo y Potrero",
+    "lat": 10.474,
+    "lon": -85.877,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "beaches"
+    ],
+    "subcategories": [
+      {
+        "id": "diving",
+        "source": {
+          "name": "Capture the Atlas",
+          "url": "https://capturetheatlas.com/es/islas-catalinas-costa-rica/",
+          "published": "2025-09-22",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "snorkeling",
+        "source": {
+          "name": "Capture the Atlas",
+          "url": "https://capturetheatlas.com/es/islas-catalinas-costa-rica/",
+          "published": "2025-09-22",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Islotes frente a Flamingo para bucear y hacer snorkel, conocidos por las mantarrayas gigantes, sobre todo de enero a marzo. En esos meses el agua está más fría y las corrientes son más fuertes.",
+    "text_en": "Islets off Flamingo for diving and snorkeling, known for giant manta rays, especially January to March. In those months the water is colder and currents are stronger.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "yes",
+        "source": {
+          "name": "Capture the Atlas",
+          "url": "https://capturetheatlas.com/es/islas-catalinas-costa-rica/",
+          "published": "2025-09-22",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Capture the Atlas",
+        "url": "https://capturetheatlas.com/es/islas-catalinas-costa-rica/",
+        "published": "2025-09-22",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "reserva-biologica-isla-del-cano",
+    "country": "cr",
+    "name": "Reserva Biológica Isla del Caño",
+    "name_en": "Caño Island",
+    "province": "Puntarenas",
+    "area": "Frente a Bahía Drake, Osa",
+    "lat": 8.70736,
+    "lon": -83.88147,
+    "coord_quality": "osm",
+    "coord_ref": "relation/11805953",
+    "categories": [
+      "beaches",
+      "parks"
+    ],
+    "subcategories": [
+      {
+        "id": "snorkeling",
+        "source": {
+          "name": "Two Weeks in Costa Rica",
+          "url": "https://www.twoweeksincostarica.com/cano-island/",
+          "published": "2026-09-17",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "wildlife",
+        "source": {
+          "name": "Two Weeks in Costa Rica",
+          "url": "https://www.twoweeksincostarica.com/cano-island/",
+          "published": "2026-09-17",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Isla protegida a unos 16 km de la costa, de los mejores sitios del país para snorkel, con tortugas y tiburones de arrecife. Se llega en tour en bote desde Uvita, cerca de hora y media.",
+    "text_en": "Protected island about 16 km offshore, one of the country's best snorkeling spots, with turtles and reef sharks. Boat tours from Uvita take about an hour and a half.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Two Weeks in Costa Rica",
+        "url": "https://www.twoweeksincostarica.com/cano-island/",
+        "published": "2026-09-17",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Two Weeks in Costa Rica",
+        "url": "https://www.twoweeksincostarica.com/cano-island/",
+        "published": "2026-09-17",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "playa-flamingo",
+    "country": "cr",
+    "name": "Playa Flamingo",
+    "name_en": null,
+    "province": "Guanacaste",
+    "area": "Playa Flamingo, Santa Cruz",
+    "lat": 10.4355,
+    "lon": -85.7935,
+    "coord_quality": "osm",
+    "coord_ref": "way/90493942",
+    "categories": [
+      "beaches"
+    ],
+    "subcategories": [
+      {
+        "id": "snorkeling",
+        "source": {
+          "name": "Rough Guides",
+          "url": "https://www.roughguides.com/articles/best-guanacaste-beaches-costa-rica/",
+          "published": "2025-08-18",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Playa de arena blanca y agua clara con marina al extremo sur. Desde aquí salen paseos en bote y de snorkel; las fuentes no detallan las condiciones para nadar.",
+    "text_en": "White-sand beach with clear water and a marina at the southern end. Boat and snorkeling trips run from here; sources give no detail on swimming conditions.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "ICT, South Guanacaste Tourist Guide",
+        "url": "https://ict.go.cr/flipbook/guias/flip-en/GUIA_GUANACASTE_SUR/files/basic-html/page30.html",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Rough Guides",
+        "url": "https://www.roughguides.com/articles/best-guanacaste-beaches-costa-rica/",
+        "published": "2025-08-18",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "playa-piuta",
+    "country": "cr",
+    "name": "Playa Piuta",
+    "name_en": null,
+    "province": "Limón",
+    "area": "Puerto Limón",
+    "lat": 10.009,
+    "lon": -83.022,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "beaches"
+    ],
+    "subcategories": [],
+    "text_es": "Playa del centro de Limón donde en 2023 se instaló una rampa para que personas con discapacidad lleguen al mar. Confirme que el equipo siga disponible.",
+    "text_en": "Beach in the city of Limón where a ramp was installed in 2023 so people with disabilities can reach the sea. Check the equipment is still available.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "A.M. Costa Rica",
+        "url": "https://www.amcostarica.com/Limon%20Beach%20now%20accessible%20to%20people%20with%20disabilities%20040823.html",
+        "published": "2023-04-08",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Teletica",
+        "url": "https://www.teletica.com/masqn/recorra-con-nosotros-las-playas-del-centro-de-limon_321628",
+        "published": "2022-10-13",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "playa-gandoca",
+    "country": "cr",
+    "name": "Playa Gandoca",
+    "name_en": null,
+    "province": "Limón",
+    "area": "Gandoca, Talamanca",
+    "lat": 9.5999,
+    "lon": -82.60634,
+    "coord_quality": "osm",
+    "coord_ref": "way/531137120",
+    "categories": [
+      "beaches"
+    ],
+    "subcategories": [
+      {
+        "id": "turtle-nesting",
+        "source": {
+          "name": "La Nación",
+          "url": "https://www.nacion.com/el-pais/marzo-da-inicio-al-desove-de-tortugas-baula-en/2O2GKF2APRE4NAXKPL4XB4B6VM/story/",
+          "published": "2025-03-01",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Playa del refugio Gandoca-Manzanillo donde desova la tortuga baula, con temporada de marzo a julio. Para verla, vaya con guías especializados.",
+    "text_en": "Beach in the Gandoca-Manzanillo refuge where leatherback turtles nest, with a season from March to July. Go with specialised guides to watch them.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "La Nación",
+        "url": "https://www.nacion.com/el-pais/marzo-da-inicio-al-desove-de-tortugas-baula-en/2O2GKF2APRE4NAXKPL4XB4B6VM/story/",
+        "published": "2025-03-01",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "parque-metropolitano-la-libertad",
+    "country": "cr",
+    "name": "Parque Metropolitano La Libertad",
+    "name_en": null,
+    "province": "San José",
+    "area": "Desamparados",
+    "lat": 9.88871,
+    "lon": -84.03555,
+    "coord_quality": "osm",
+    "coord_ref": "way/79946191",
+    "categories": [
+      "parks"
+    ],
+    "subcategories": [],
+    "text_es": "Parque urbano en Desamparados con sendero y actividades para familias, muchas gratuitas en sus temporadas de vacaciones. Revise la programación antes de ir.",
+    "text_en": "Urban park in Desamparados with a trail and family activities, many of them free during school-holiday programs. Check the schedule before you go.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "El Observador",
+        "url": "https://observador.cr/parque-la-libertad-abre-talleres-y-actividades-para-toda-la-familia-durante-vacaciones-de-verano/",
+        "published": "2024-01-21",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "El Observador",
+        "url": "https://observador.cr/parque-la-libertad-abre-talleres-y-actividades-para-toda-la-familia-durante-vacaciones-de-verano/",
+        "published": "2024-01-21",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  }
+]

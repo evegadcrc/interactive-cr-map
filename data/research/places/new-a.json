@@ -1,0 +1,3956 @@
+[
+  {
+    "id": "catarata-rio-agrio",
+    "country": "cr",
+    "name": "Catarata Río Agrio",
+    "name_en": null,
+    "province": "Alajuela",
+    "area": "Bajos del Toro, Sarchí",
+    "lat": 10.22907,
+    "lon": -84.27385,
+    "coord_quality": "osm",
+    "coord_ref": "node/8042805105",
+    "categories": [
+      "waterfalls"
+    ],
+    "subcategories": [
+      {
+        "id": "easy-access",
+        "source": {
+          "name": "Two Weeks in Costa Rica",
+          "url": "https://www.twoweeksincostarica.com/rio-agrio-waterfall-blue-pools/",
+          "published": "2025-07-07",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Catarata en un cañón con un sendero corto, en su mayor parte de cemento, con gradas y tramos empinados. El agua es muy ácida y no se permite nadar en la catarata; hay pozas celestes aparte.",
+    "text_en": "Waterfall in a canyon reached by a short, mostly concrete trail with steps and steep bits. The water is very acidic and swimming at the falls is not allowed; there are separate blue pools.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Two Weeks in Costa Rica",
+        "url": "https://www.twoweeksincostarica.com/rio-agrio-waterfall-blue-pools/",
+        "published": "2025-07-07",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "yes",
+        "source": {
+          "name": "Two Weeks in Costa Rica",
+          "url": "https://www.twoweeksincostarica.com/rio-agrio-waterfall-blue-pools/",
+          "published": "2025-07-07",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "Adultos ₡6.000, niños de 4 a 10 años ₡3.000; menores de 4 no pagan.",
+      "en": "Adults ₡6,000, children 4 to 10 ₡3,000; under 4 free.",
+      "source": {
+        "name": "Two Weeks in Costa Rica",
+        "url": "https://www.twoweeksincostarica.com/rio-agrio-waterfall-blue-pools/",
+        "published": "2025-07-07",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Todos los días de 7:00 a. m. a 5:00 p. m.; último ingreso 3:00 p. m.",
+      "en": "Daily 7:00 a.m. to 5:00 p.m.; last entry 3:00 p.m.",
+      "source": {
+        "name": "Two Weeks in Costa Rica",
+        "url": "https://www.twoweeksincostarica.com/rio-agrio-waterfall-blue-pools/",
+        "published": "2025-07-07",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Two Weeks in Costa Rica",
+        "url": "https://www.twoweeksincostarica.com/rio-agrio-waterfall-blue-pools/",
+        "published": "2025-07-07",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Visit Costa Rica",
+        "url": "https://www.visitcostarica.com/blog/four-spots-you-have-see-bajos-del-toro",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "catarata-tesoro-escondido",
+    "country": "cr",
+    "name": "Catarata Tesoro Escondido",
+    "name_en": null,
+    "province": "Alajuela",
+    "area": "Bajos del Toro, Sarchí",
+    "lat": 10.21251,
+    "lon": -84.27862,
+    "coord_quality": "osm",
+    "coord_ref": "node/4487038395",
+    "categories": [
+      "waterfalls",
+      "rivers"
+    ],
+    "subcategories": [
+      {
+        "id": "swimming-allowed",
+        "source": {
+          "name": "Visit Costa Rica",
+          "url": "https://www.visitcostarica.com/blog/four-spots-you-have-see-bajos-del-toro",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "swimming-holes",
+        "source": {
+          "name": "La República",
+          "url": "https://www.larepublica.net/noticia/mirador-la-gota-un-balcon-a-las-cataratas-y-senderos-de-tesoro-escondido",
+          "published": "2021-02-16",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Centro recreativo en Toro Amarillo con sendero de dificultad baja a media hasta la catarata, mirador y varios puntos del río acondicionados para bañarse. El agua es fría.",
+    "text_en": "Recreation site in Toro Amarillo with an easy to moderate trail to the waterfall, a lookout and several river spots set up for bathing. The water is cold.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "La República",
+        "url": "https://www.larepublica.net/noticia/mirador-la-gota-un-balcon-a-las-cataratas-y-senderos-de-tesoro-escondido",
+        "published": "2021-02-16",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "welcome",
+      "source": {
+        "name": "La República",
+        "url": "https://www.larepublica.net/noticia/mirador-la-gota-un-balcon-a-las-cataratas-y-senderos-de-tesoro-escondido",
+        "published": "2021-02-16",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "no",
+        "source": {
+          "name": "La República",
+          "url": "https://www.larepublica.net/noticia/mirador-la-gota-un-balcon-a-las-cataratas-y-senderos-de-tesoro-escondido",
+          "published": "2021-02-16",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "₡7.000 por persona (dato de 2021); menores de 5 años no pagan.",
+      "en": "₡7,000 per person (2021 figure); under 5 free.",
+      "source": {
+        "name": "La República",
+        "url": "https://www.larepublica.net/noticia/mirador-la-gota-un-balcon-a-las-cataratas-y-senderos-de-tesoro-escondido",
+        "published": "2021-02-16",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Entre semana desde las 8:00 a. m.; fines de semana desde las 7:00 a. m.",
+      "en": "Weekdays from 8:00 a.m.; weekends from 7:00 a.m.",
+      "source": {
+        "name": "La República",
+        "url": "https://www.larepublica.net/noticia/mirador-la-gota-un-balcon-a-las-cataratas-y-senderos-de-tesoro-escondido",
+        "published": "2021-02-16",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "La República",
+        "url": "https://www.larepublica.net/noticia/mirador-la-gota-un-balcon-a-las-cataratas-y-senderos-de-tesoro-escondido",
+        "published": "2021-02-16",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Visit Costa Rica",
+        "url": "https://www.visitcostarica.com/blog/four-spots-you-have-see-bajos-del-toro",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "reserva-cloudbridge",
+    "country": "cr",
+    "name": "Reserva Cloudbridge",
+    "name_en": "Cloudbridge Nature Reserve",
+    "province": "San José",
+    "area": "San Gerardo de Rivas, Pérez Zeledón",
+    "lat": 9.47427,
+    "lon": -83.56925,
+    "coord_quality": "osm",
+    "coord_ref": "node/4598709583",
+    "categories": [
+      "mountains",
+      "waterfalls"
+    ],
+    "subcategories": [
+      {
+        "id": "hiking-moderate",
+        "source": {
+          "name": "Cloudbridge Nature Reserve",
+          "url": "https://www.cloudbridge.org/visit/",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "hiking-hard",
+        "source": {
+          "name": "Cloudbridge Nature Reserve",
+          "url": "https://www.cloudbridge.org/visit/",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "birdwatching",
+        "source": {
+          "name": "Cloudbridge Nature Reserve",
+          "url": "https://www.cloudbridge.org/visit/",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "easy-access",
+        "source": {
+          "name": "Cloudbridge Nature Reserve",
+          "url": "https://www.cloudbridge.org/visit/",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Reserva privada junto al Chirripó con senderos marcados de moderados a exigentes, desde paseos de 10 minutos hasta caminatas de todo el día. Hay una catarata a 10 minutos del centro de visitantes.",
+    "text_en": "Private reserve next to Chirripó with marked trails from moderate to strenuous, from 10-minute walks to all-day hikes. A waterfall is 10 minutes from the welcome center.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "Cloudbridge Nature Reserve",
+        "url": "https://www.cloudbridge.org/visit/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Cloudbridge Nature Reserve",
+        "url": "https://www.cloudbridge.org/visit/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "not-allowed",
+      "source": {
+        "name": "Cloudbridge Nature Reserve",
+        "url": "https://www.cloudbridge.org/visit/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "yes",
+        "source": {
+          "name": "Cloudbridge Nature Reserve",
+          "url": "https://www.cloudbridge.org/visit/",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "Extranjeros $12 o ₡6.000; nacionales ₡3.000; menores de 10 años acompañados no pagan.",
+      "en": "Foreigners $12 or ₡6,000; Costa Ricans ₡3,000; under 10 with parents free.",
+      "source": {
+        "name": "Cloudbridge Nature Reserve",
+        "url": "https://www.cloudbridge.org/visit/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "De 7:00 a. m. a 4:00 p. m.",
+      "en": "7:00 a.m. to 4:00 p.m.",
+      "source": {
+        "name": "Cloudbridge Nature Reserve",
+        "url": "https://www.cloudbridge.org/visit/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": "https://www.cloudbridge.org/",
+    "videos": [],
+    "links": [
+      {
+        "name": "Cloudbridge Nature Reserve",
+        "url": "https://www.cloudbridge.org/visit/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "jardin-botanico-lankester",
+    "country": "cr",
+    "name": "Jardín Botánico Lankester",
+    "name_en": "Lankester Botanical Garden",
+    "province": "Cartago",
+    "area": "Paraíso",
+    "lat": 9.83938,
+    "lon": -83.8901,
+    "coord_quality": "osm",
+    "coord_ref": "way/172564898",
+    "categories": [
+      "parks"
+    ],
+    "subcategories": [
+      {
+        "id": "wheelchair-access",
+        "source": {
+          "name": "Teletica",
+          "url": "https://www.teletica.com/entretenimiento/jardin-botanico-lankester-un-lugar-de-desconexion-entre-orquideas_400556",
+          "published": "2026-01-26",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Jardín botánico de la Universidad de Costa Rica con orquídeas, jardín japonés y cactus. Sus senderos tienen diseño universal, aptos para sillas de ruedas.",
+    "text_en": "University of Costa Rica botanical garden with orchids, a Japanese garden and cacti. Its trails follow universal design and suit wheelchairs.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "Teletica",
+        "url": "https://www.teletica.com/entretenimiento/jardin-botanico-lankester-un-lugar-de-desconexion-entre-orquideas_400556",
+        "published": "2026-01-26",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Teletica",
+        "url": "https://www.teletica.com/entretenimiento/jardin-botanico-lankester-un-lugar-de-desconexion-entre-orquideas_400556",
+        "published": "2026-01-26",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "Adultos residentes ₡3.000; estudiantes y adultos mayores ₡2.000; menores de 5 años no pagan.",
+      "en": "Resident adults ₡3,000; students and seniors ₡2,000; under 5 free.",
+      "source": {
+        "name": "Teletica",
+        "url": "https://www.teletica.com/entretenimiento/jardin-botanico-lankester-un-lugar-de-desconexion-entre-orquideas_400556",
+        "published": "2026-01-26",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Todos los días, incluidos feriados, de 8:30 a. m. a 4:30 p. m.",
+      "en": "Daily including holidays, 8:30 a.m. to 4:30 p.m.",
+      "source": {
+        "name": "Teletica",
+        "url": "https://www.teletica.com/entretenimiento/jardin-botanico-lankester-un-lugar-de-desconexion-entre-orquideas_400556",
+        "published": "2026-01-26",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Teletica",
+        "url": "https://www.teletica.com/entretenimiento/jardin-botanico-lankester-un-lugar-de-desconexion-entre-orquideas_400556",
+        "published": "2026-01-26",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "parque-nacional-los-quetzales",
+    "country": "cr",
+    "name": "Parque Nacional Los Quetzales",
+    "name_en": null,
+    "province": "San José",
+    "area": "Ojo de Agua de Dota, Cerro de la Muerte",
+    "lat": 9.58518,
+    "lon": -83.83086,
+    "coord_quality": "osm",
+    "coord_ref": "relation/10323076",
+    "categories": [
+      "parks",
+      "mountains"
+    ],
+    "subcategories": [
+      {
+        "id": "birdwatching",
+        "source": {
+          "name": "Visit Costa Rica",
+          "url": "https://visitcostarica.com/where-to-go/protected-areas/los-quetzales-national-park",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "wildlife",
+        "source": {
+          "name": "Visit Costa Rica",
+          "url": "https://visitcostarica.com/where-to-go/protected-areas/los-quetzales-national-park",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "wheelchair-access",
+        "source": {
+          "name": "La República",
+          "url": "https://www.larepublica.net/noticia/parque-nacional-los-quetzales-abrio-nuevo-sendero-en-el-cerro-de-la-muerte",
+          "published": "2019-11-13",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Parque de altura en la ruta a Pérez Zeledón, conocido por el quetzal y por su clima frío. La primera etapa del sendero Zeledonia es accesible para personas con discapacidad.",
+    "text_en": "High-altitude park on the road to Pérez Zeledón, known for the quetzal and its cold weather. The first stage of the Zeledonia trail is accessible to people with disabilities.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "La República",
+        "url": "https://www.larepublica.net/noticia/parque-nacional-los-quetzales-abrio-nuevo-sendero-en-el-cerro-de-la-muerte",
+        "published": "2019-11-13",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "₡1.000 nacionales y $10 extranjeros (dato de 2019).",
+      "en": "₡1,000 nationals and $10 foreigners (2019 figure).",
+      "source": {
+        "name": "La República",
+        "url": "https://www.larepublica.net/noticia/parque-nacional-los-quetzales-abrio-nuevo-sendero-en-el-cerro-de-la-muerte",
+        "published": "2019-11-13",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Todos los días de 7:30 a. m. a 3:30 p. m.",
+      "en": "Daily 7:30 a.m. to 3:30 p.m.",
+      "source": {
+        "name": "Visit Costa Rica",
+        "url": "https://visitcostarica.com/where-to-go/protected-areas/los-quetzales-national-park",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Visit Costa Rica",
+        "url": "https://visitcostarica.com/where-to-go/protected-areas/los-quetzales-national-park",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "La República",
+        "url": "https://www.larepublica.net/noticia/parque-nacional-los-quetzales-abrio-nuevo-sendero-en-el-cerro-de-la-muerte",
+        "published": "2019-11-13",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "recreo-verde",
+    "country": "cr",
+    "name": "Recreo Verde",
+    "name_en": null,
+    "province": "Alajuela",
+    "area": "Marsella de Venecia, San Carlos",
+    "lat": 10.37,
+    "lon": -84.29,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "hot-springs",
+      "mountains"
+    ],
+    "subcategories": [
+      {
+        "id": "hot-springs-paid",
+        "source": {
+          "name": "La Nación",
+          "url": "https://www.nacion.com/tiempo-libre/va-para-la-fortuna-le-damos-varias-opciones-de/HDT6AG66LVHT7ONSCE6SW57LIU/story/",
+          "published": "2023-05-19",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "hot-springs-family",
+        "source": {
+          "name": "Teletica",
+          "url": "https://www.teletica.com/masqn/recreo-verde-una-opcion-natural-para-vacacionar-en-semana-santa_406103",
+          "published": "2026-03-31",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "camping",
+        "source": {
+          "name": "Teletica",
+          "url": "https://www.teletica.com/masqn/recreo-verde-una-opcion-natural-para-vacacionar-en-semana-santa_406103",
+          "published": "2026-03-31",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Centro de aguas termales en Marsella de Venecia con cabañas, áreas recreativas y zona de camping. Según La Nación, admite una mascota pequeña por reserva.",
+    "text_en": "Hot springs centre in Marsella de Venecia with cabins, play areas and a camping area. According to La Nación it accepts one small pet per booking.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "Teletica",
+        "url": "https://www.teletica.com/masqn/recreo-verde-una-opcion-natural-para-vacacionar-en-semana-santa_406103",
+        "published": "2026-03-31",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "La Nación",
+        "url": "https://www.nacion.com/tiempo-libre/va-para-la-fortuna-le-damos-varias-opciones-de/HDT6AG66LVHT7ONSCE6SW57LIU/story/",
+        "published": "2023-05-19",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "welcome",
+      "source": {
+        "name": "La Nación",
+        "url": "https://www.nacion.com/tiempo-libre/va-para-la-fortuna-le-damos-varias-opciones-de/HDT6AG66LVHT7ONSCE6SW57LIU/story/",
+        "published": "2023-05-19",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "Adultos ₡6.000, niños ₡3.000 (dato de 2023).",
+      "en": "Adults ₡6,000, children ₡3,000 (2023 figure).",
+      "source": {
+        "name": "La Nación",
+        "url": "https://www.nacion.com/tiempo-libre/va-para-la-fortuna-le-damos-varias-opciones-de/HDT6AG66LVHT7ONSCE6SW57LIU/story/",
+        "published": "2023-05-19",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Todos los días de 7:00 a. m. a 9:00 p. m. (dato de 2023).",
+      "en": "Daily 7:00 a.m. to 9:00 p.m. (2023 figure).",
+      "source": {
+        "name": "La Nación",
+        "url": "https://www.nacion.com/tiempo-libre/va-para-la-fortuna-le-damos-varias-opciones-de/HDT6AG66LVHT7ONSCE6SW57LIU/story/",
+        "published": "2023-05-19",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Teletica",
+        "url": "https://www.teletica.com/masqn/recreo-verde-una-opcion-natural-para-vacacionar-en-semana-santa_406103",
+        "published": "2026-03-31",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "La Nación",
+        "url": "https://www.nacion.com/tiempo-libre/va-para-la-fortuna-le-damos-varias-opciones-de/HDT6AG66LVHT7ONSCE6SW57LIU/story/",
+        "published": "2023-05-19",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "baldi-hot-springs",
+    "country": "cr",
+    "name": "Baldí Hot Springs",
+    "name_en": null,
+    "province": "Alajuela",
+    "area": "La Fortuna, San Carlos",
+    "lat": 10.4835,
+    "lon": -84.6755,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "hot-springs"
+    ],
+    "subcategories": [
+      {
+        "id": "hot-springs-paid",
+        "source": {
+          "name": "La Nación",
+          "url": "https://www.nacion.com/tiempo-libre/va-para-la-fortuna-le-damos-varias-opciones-de/HDT6AG66LVHT7ONSCE6SW57LIU/story/",
+          "published": "2023-05-19",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Complejo de aguas termales en La Fortuna, con tarifa aparte para niños y un paquete que incluye cena.",
+    "text_en": "Hot springs complex in La Fortuna with a separate child rate and a package that includes dinner.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "La Nación",
+        "url": "https://www.nacion.com/tiempo-libre/va-para-la-fortuna-le-damos-varias-opciones-de/HDT6AG66LVHT7ONSCE6SW57LIU/story/",
+        "published": "2023-05-19",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "Adultos ₡14.400, niños ₡10.100; con cena ₡26.000 y ₡18.650 (dato de 2023).",
+      "en": "Adults ₡14,400, children ₡10,100; with dinner ₡26,000 and ₡18,650 (2023 figure).",
+      "source": {
+        "name": "La Nación",
+        "url": "https://www.nacion.com/tiempo-libre/va-para-la-fortuna-le-damos-varias-opciones-de/HDT6AG66LVHT7ONSCE6SW57LIU/story/",
+        "published": "2023-05-19",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Todos los días de 9:00 a. m. a 10:00 p. m. (dato de 2023).",
+      "en": "Daily 9:00 a.m. to 10:00 p.m. (2023 figure).",
+      "source": {
+        "name": "La Nación",
+        "url": "https://www.nacion.com/tiempo-libre/va-para-la-fortuna-le-damos-varias-opciones-de/HDT6AG66LVHT7ONSCE6SW57LIU/story/",
+        "published": "2023-05-19",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "La Nación",
+        "url": "https://www.nacion.com/tiempo-libre/va-para-la-fortuna-le-damos-varias-opciones-de/HDT6AG66LVHT7ONSCE6SW57LIU/story/",
+        "published": "2023-05-19",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "kalambu-hot-springs",
+    "country": "cr",
+    "name": "Kalambu Hot Springs",
+    "name_en": null,
+    "province": "Alajuela",
+    "area": "La Fortuna, San Carlos",
+    "lat": 10.48352,
+    "lon": -84.68076,
+    "coord_quality": "osm",
+    "coord_ref": "node/4973636524",
+    "categories": [
+      "hot-springs"
+    ],
+    "subcategories": [
+      {
+        "id": "hot-springs-paid",
+        "source": {
+          "name": "La Nación",
+          "url": "https://www.nacion.com/tiempo-libre/va-para-la-fortuna-le-damos-varias-opciones-de/HDT6AG66LVHT7ONSCE6SW57LIU/story/",
+          "published": "2023-05-19",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "hot-springs-family",
+        "source": {
+          "name": "La Nación",
+          "url": "https://www.nacion.com/tiempo-libre/va-para-la-fortuna-le-damos-varias-opciones-de/HDT6AG66LVHT7ONSCE6SW57LIU/story/",
+          "published": "2023-05-19",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Parque acuático de aguas termales en La Fortuna con toboganes, juegos interactivos y piscinas pensadas para niños.",
+    "text_en": "Hot-water park in La Fortuna with slides, interactive play features and pools designed for children.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "La Nación",
+        "url": "https://www.nacion.com/tiempo-libre/va-para-la-fortuna-le-damos-varias-opciones-de/HDT6AG66LVHT7ONSCE6SW57LIU/story/",
+        "published": "2023-05-19",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "La Nación",
+        "url": "https://www.nacion.com/tiempo-libre/va-para-la-fortuna-le-damos-varias-opciones-de/HDT6AG66LVHT7ONSCE6SW57LIU/story/",
+        "published": "2023-05-19",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "Entrada ₡6.000; con almuerzo o cena ₡9.500 (dato de 2023).",
+      "en": "Entry ₡6,000; with lunch or dinner ₡9,500 (2023 figure).",
+      "source": {
+        "name": "La Nación",
+        "url": "https://www.nacion.com/tiempo-libre/va-para-la-fortuna-le-damos-varias-opciones-de/HDT6AG66LVHT7ONSCE6SW57LIU/story/",
+        "published": "2023-05-19",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Lunes a jueves 9:00 a. m. a 8:00 p. m.; viernes a domingo hasta las 10:00 p. m. (dato de 2023).",
+      "en": "Monday to Thursday 9:00 a.m. to 8:00 p.m.; Friday to Sunday until 10:00 p.m. (2023 figure).",
+      "source": {
+        "name": "La Nación",
+        "url": "https://www.nacion.com/tiempo-libre/va-para-la-fortuna-le-damos-varias-opciones-de/HDT6AG66LVHT7ONSCE6SW57LIU/story/",
+        "published": "2023-05-19",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "La Nación",
+        "url": "https://www.nacion.com/tiempo-libre/va-para-la-fortuna-le-damos-varias-opciones-de/HDT6AG66LVHT7ONSCE6SW57LIU/story/",
+        "published": "2023-05-19",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "ecotermales-fortuna",
+    "country": "cr",
+    "name": "Ecotermales Fortuna",
+    "name_en": null,
+    "province": "Alajuela",
+    "area": "La Fortuna, San Carlos",
+    "lat": 10.48401,
+    "lon": -84.67507,
+    "coord_quality": "osm",
+    "coord_ref": "node/13003403401",
+    "categories": [
+      "hot-springs"
+    ],
+    "subcategories": [
+      {
+        "id": "hot-springs-paid",
+        "source": {
+          "name": "La Nación",
+          "url": "https://www.nacion.com/tiempo-libre/va-para-la-fortuna-le-damos-varias-opciones-de/HDT6AG66LVHT7ONSCE6SW57LIU/story/",
+          "published": "2023-05-19",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Pozas de aguas termales en La Fortuna con una sesión de día y otra de noche, y tarifa infantil.",
+    "text_en": "Hot spring pools in La Fortuna with a day session and an evening session, and a child rate.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "La Nación",
+        "url": "https://www.nacion.com/tiempo-libre/va-para-la-fortuna-le-damos-varias-opciones-de/HDT6AG66LVHT7ONSCE6SW57LIU/story/",
+        "published": "2023-05-19",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "Día ₡11.000 adultos y ₡5.500 niños; noche ₡14.000 y ₡7.000 (dato de 2023).",
+      "en": "Day ₡11,000 adults, ₡5,500 children; evening ₡14,000 and ₡7,000 (2023 figure).",
+      "source": {
+        "name": "La Nación",
+        "url": "https://www.nacion.com/tiempo-libre/va-para-la-fortuna-le-damos-varias-opciones-de/HDT6AG66LVHT7ONSCE6SW57LIU/story/",
+        "published": "2023-05-19",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Día 9:00 a. m. a 4:30 p. m.; noche 5:00 p. m. a 10:00 p. m. (dato de 2023).",
+      "en": "Day 9:00 a.m. to 4:30 p.m.; evening 5:00 to 10:00 p.m. (2023 figure).",
+      "source": {
+        "name": "La Nación",
+        "url": "https://www.nacion.com/tiempo-libre/va-para-la-fortuna-le-damos-varias-opciones-de/HDT6AG66LVHT7ONSCE6SW57LIU/story/",
+        "published": "2023-05-19",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": "https://ecotermalesfortuna.cr/",
+    "videos": [],
+    "links": [
+      {
+        "name": "Ecotermales Fortuna",
+        "url": "https://ecotermalesfortuna.cr/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "La Nación",
+        "url": "https://www.nacion.com/tiempo-libre/va-para-la-fortuna-le-damos-varias-opciones-de/HDT6AG66LVHT7ONSCE6SW57LIU/story/",
+        "published": "2023-05-19",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "hacienda-orosi",
+    "country": "cr",
+    "name": "Hacienda Orosi",
+    "name_en": null,
+    "province": "Cartago",
+    "area": "Valle de Orosi, Paraíso",
+    "lat": 9.79,
+    "lon": -83.85,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "hot-springs"
+    ],
+    "subcategories": [
+      {
+        "id": "hot-springs-paid",
+        "source": {
+          "name": "HOLA",
+          "url": "https://www.hola.com/viajes/20260712912172/chayanne-costa-rica-hacienda-orosi-piscinas-termales/",
+          "published": "2026-07-12",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "hot-springs-family",
+        "source": {
+          "name": "HOLA",
+          "url": "https://www.hola.com/viajes/20260712912172/chayanne-costa-rica-hacienda-orosi-piscinas-termales/",
+          "published": "2026-07-12",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Hacienda en el valle de Orosi con piscinas termales, pases de día y de noche, y una granja donde los niños pueden ver animales.",
+    "text_en": "Farm estate in the Orosi Valley with thermal pools, day and evening passes, and a farm where children can see animals.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "HOLA",
+        "url": "https://www.hola.com/viajes/20260712912172/chayanne-costa-rica-hacienda-orosi-piscinas-termales/",
+        "published": "2026-07-12",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "HOLA",
+        "url": "https://www.hola.com/viajes/20260712912172/chayanne-costa-rica-hacienda-orosi-piscinas-termales/",
+        "published": "2026-07-12",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "₡30.000 por pase de día o de noche.",
+      "en": "₡30,000 per day or evening pass.",
+      "source": {
+        "name": "HOLA",
+        "url": "https://www.hola.com/viajes/20260712912172/chayanne-costa-rica-hacienda-orosi-piscinas-termales/",
+        "published": "2026-07-12",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Pase de día 9:00 a. m. a 5:00 p. m.; pase de noche 2:00 p. m. a 9:00 p. m.",
+      "en": "Day pass 9:00 a.m. to 5:00 p.m.; evening pass 2:00 to 9:00 p.m.",
+      "source": {
+        "name": "HOLA",
+        "url": "https://www.hola.com/viajes/20260712912172/chayanne-costa-rica-hacienda-orosi-piscinas-termales/",
+        "published": "2026-07-12",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "HOLA",
+        "url": "https://www.hola.com/viajes/20260712912172/chayanne-costa-rica-hacienda-orosi-piscinas-termales/",
+        "published": "2026-07-12",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "catarata-oropendola",
+    "country": "cr",
+    "name": "Catarata Oropéndola",
+    "name_en": null,
+    "province": "Guanacaste",
+    "area": "Curubandé, Liberia",
+    "lat": 10.77248,
+    "lon": -85.35213,
+    "coord_quality": "osm",
+    "coord_ref": "node/9290554775",
+    "categories": [
+      "waterfalls",
+      "rivers"
+    ],
+    "subcategories": [
+      {
+        "id": "swimming-allowed",
+        "source": {
+          "name": "Hacienda Guachipelín",
+          "url": "https://www.guachipelin.com/private-tours/private-one-day-nature-pass/",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "swimming-holes",
+        "source": {
+          "name": "Hacienda Guachipelín",
+          "url": "https://www.guachipelin.com/private-tours/private-one-day-nature-pass/",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Catarata de 25 metros que cae en una poza turquesa dentro de un cañón, en terrenos de Hacienda Guachipelín, donde se puede nadar.",
+    "text_en": "A 25-metre waterfall dropping into a turquoise pool in a canyon on Hacienda Guachipelín land, where swimming is allowed.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Hacienda Guachipelín",
+        "url": "https://www.guachipelin.com/private-tours/private-one-day-nature-pass/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Hacienda Guachipelín",
+        "url": "https://www.guachipelin.com/private-tours/private-one-day-nature-pass/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "rio-savegre",
+    "country": "cr",
+    "name": "Río Savegre",
+    "name_en": null,
+    "province": "Puntarenas",
+    "area": "Quepos",
+    "lat": 9.45,
+    "lon": -83.99,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "rivers"
+    ],
+    "subcategories": [
+      {
+        "id": "rafting",
+        "source": {
+          "name": "Visit Costa Rica",
+          "url": "https://visitcostarica.com/things-to-do/adventure/rafting",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Río de rápidos clase II y III cerca de Quepos, con temporada de rafting de mayo a enero.",
+    "text_en": "River with class II and III rapids near Quepos, with a rafting season from May to January.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "Costarica.org",
+        "url": "https://costarica.org/rivers/savegre/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Visit Costa Rica",
+        "url": "https://visitcostarica.com/things-to-do/adventure/rafting",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Costarica.org",
+        "url": "https://costarica.org/rivers/savegre/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "rio-naranjo",
+    "country": "cr",
+    "name": "Río Naranjo",
+    "name_en": null,
+    "province": "Puntarenas",
+    "area": "Quepos",
+    "lat": 9.47,
+    "lon": -84.07,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "rivers"
+    ],
+    "subcategories": [
+      {
+        "id": "rafting",
+        "source": {
+          "name": "Visit Costa Rica",
+          "url": "https://visitcostarica.com/things-to-do/adventure/rafting",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Río cerca de Quepos con rápidos clase III y IV, de junio a noviembre. El tramo alto de El Chorro es clase V.",
+    "text_en": "River near Quepos with class III and IV rapids from June to November. The upper El Chorro section is class V.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "yes",
+        "source": {
+          "name": "Visit Costa Rica",
+          "url": "https://visitcostarica.com/things-to-do/adventure/rafting",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Visit Costa Rica",
+        "url": "https://visitcostarica.com/things-to-do/adventure/rafting",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "rio-corobici",
+    "country": "cr",
+    "name": "Río Corobicí",
+    "name_en": null,
+    "province": "Guanacaste",
+    "area": "Cañas",
+    "lat": 10.45,
+    "lon": -85.12,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "rivers"
+    ],
+    "subcategories": [
+      {
+        "id": "rafting",
+        "source": {
+          "name": "Visit Costa Rica",
+          "url": "https://visitcostarica.com/things-to-do/adventure/rafting",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Río tranquilo clase I en el que se hacen recorridos en balsa todo el año, aptos para familias, con monos, iguanas, cocodrilos y aves.",
+    "text_en": "A gentle class I river with year-round raft floats suited to families, with monkeys, iguanas, crocodiles and birds.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "Visit Costa Rica",
+        "url": "https://visitcostarica.com/things-to-do/adventure/rafting",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Visit Costa Rica",
+        "url": "https://visitcostarica.com/things-to-do/adventure/rafting",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Kimkim",
+        "url": "https://kimkim.com/e/float-down-the-corobici-river",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "rio-reventazon-seccion-tucurrique",
+    "country": "cr",
+    "name": "Río Reventazón, sección Tucurrique",
+    "name_en": null,
+    "province": "Cartago",
+    "area": "Tucurrique, Jiménez",
+    "lat": 9.85,
+    "lon": -83.73,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "rivers"
+    ],
+    "subcategories": [
+      {
+        "id": "rafting",
+        "source": {
+          "name": "Visit Costa Rica",
+          "url": "https://visitcostarica.com/things-to-do/adventure/rafting",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Tramo clase III del Reventazón que se puede navegar en balsa durante todo el año.",
+    "text_en": "A class III stretch of the Reventazón that can be rafted all year.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Visit Costa Rica",
+        "url": "https://visitcostarica.com/things-to-do/adventure/rafting",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "rio-reventazon-seccion-pascua",
+    "country": "cr",
+    "name": "Río Reventazón, sección Pascua",
+    "name_en": null,
+    "province": "Limón",
+    "area": "Siquirres",
+    "lat": 10.04,
+    "lon": -83.55,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "rivers"
+    ],
+    "subcategories": [
+      {
+        "id": "rafting",
+        "source": {
+          "name": "Visit Costa Rica",
+          "url": "https://visitcostarica.com/things-to-do/adventure/rafting",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Tramo del Reventazón con rápidos clase IV y V, navegable todo el año. Es un recorrido muy fuerte, para gente con experiencia.",
+    "text_en": "A stretch of the Reventazón with class IV and V rapids, run all year. It is very rough and meant for experienced people.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "yes",
+        "source": {
+          "name": "Visit Costa Rica",
+          "url": "https://visitcostarica.com/things-to-do/adventure/rafting",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Visit Costa Rica",
+        "url": "https://visitcostarica.com/things-to-do/adventure/rafting",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "rio-general",
+    "country": "cr",
+    "name": "Río General",
+    "name_en": null,
+    "province": "San José",
+    "area": "Pérez Zeledón",
+    "lat": 9.3,
+    "lon": -83.66,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "rivers"
+    ],
+    "subcategories": [
+      {
+        "id": "rafting",
+        "source": {
+          "name": "Visit Costa Rica",
+          "url": "https://visitcostarica.com/things-to-do/adventure/rafting",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "kayaking",
+        "source": {
+          "name": "Visit Costa Rica",
+          "url": "https://visitcostarica.com/things-to-do/adventure/rafting",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Río del sur con rápidos clase III y IV donde se hacen viajes de tres días en kayak o balsa. La mejor época es de setiembre a noviembre.",
+    "text_en": "Southern river with class III and IV rapids, run on three-day kayak or raft trips. Best from September to November.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "yes",
+        "source": {
+          "name": "Visit Costa Rica",
+          "url": "https://visitcostarica.com/things-to-do/adventure/rafting",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Visit Costa Rica",
+        "url": "https://visitcostarica.com/things-to-do/adventure/rafting",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "rio-penas-blancas",
+    "country": "cr",
+    "name": "Río Peñas Blancas",
+    "name_en": null,
+    "province": "Alajuela",
+    "area": "La Fortuna, San Carlos",
+    "lat": 10.4,
+    "lon": -84.6,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "rivers"
+    ],
+    "subcategories": [
+      {
+        "id": "rafting",
+        "source": {
+          "name": "Visit Costa Rica",
+          "url": "https://visitcostarica.com/things-to-do/adventure/rafting",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Río clase I cerca de Arenal, de recorrido suave durante todo el año y apto para familias con niños.",
+    "text_en": "A class I river near Arenal, gentle all year and suited to families with children.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "Visit Costa Rica",
+        "url": "https://visitcostarica.com/things-to-do/adventure/rafting",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Visit Costa Rica",
+        "url": "https://visitcostarica.com/things-to-do/adventure/rafting",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "senderos-colon",
+    "country": "cr",
+    "name": "Senderos Colón",
+    "name_en": null,
+    "province": "San José",
+    "area": "Ciudad Colón, Mora",
+    "lat": 9.90427,
+    "lon": -84.24796,
+    "coord_quality": "osm",
+    "coord_ref": "node/3960482208",
+    "categories": [
+      "mountains",
+      "pets"
+    ],
+    "subcategories": [
+      {
+        "id": "biking",
+        "source": {
+          "name": "La República",
+          "url": "https://www.larepublica.net/noticia/senderos-colon-senderismo-y-ciclismo-en-un-entorno-natural-unico-y-cerca-de-la-ciudad",
+          "published": "2023-06-04",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "hiking-moderate",
+        "source": {
+          "name": "La República",
+          "url": "https://www.larepublica.net/noticia/senderos-colon-senderismo-y-ciclismo-en-un-entorno-natural-unico-y-cerca-de-la-ciudad",
+          "published": "2023-06-04",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "dog-mountain",
+        "source": {
+          "name": "La República",
+          "url": "https://www.larepublica.net/noticia/senderos-colon-senderismo-y-ciclismo-en-un-entorno-natural-unico-y-cerca-de-la-ciudad",
+          "published": "2023-06-04",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Sendas para bicicleta de montaña con bajadas técnicas y subidas fuertes, más un sendero a pie exigente. Admite mascotas con correa y no pide reserva.",
+    "text_en": "Mountain bike trails with technical descents and steep climbs, plus a fairly demanding walking trail. Leashed pets are allowed and no booking is needed.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "La República",
+        "url": "https://www.larepublica.net/noticia/senderos-colon-senderismo-y-ciclismo-en-un-entorno-natural-unico-y-cerca-de-la-ciudad",
+        "published": "2023-06-04",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "welcome",
+      "source": {
+        "name": "La República",
+        "url": "https://www.larepublica.net/noticia/senderos-colon-senderismo-y-ciclismo-en-un-entorno-natural-unico-y-cerca-de-la-ciudad",
+        "published": "2023-06-04",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "no",
+        "source": {
+          "name": "La República",
+          "url": "https://www.larepublica.net/noticia/senderos-colon-senderismo-y-ciclismo-en-un-entorno-natural-unico-y-cerca-de-la-ciudad",
+          "published": "2023-06-04",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "no",
+        "source": {
+          "name": "La República",
+          "url": "https://www.larepublica.net/noticia/senderos-colon-senderismo-y-ciclismo-en-un-entorno-natural-unico-y-cerca-de-la-ciudad",
+          "published": "2023-06-04",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "₡4.500 por persona, parqueo gratis (dato de 2023).",
+      "en": "₡4,500 per person, free parking (2023 figure).",
+      "source": {
+        "name": "La República",
+        "url": "https://www.larepublica.net/noticia/senderos-colon-senderismo-y-ciclismo-en-un-entorno-natural-unico-y-cerca-de-la-ciudad",
+        "published": "2023-06-04",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Lunes a viernes 5:30 a. m. a 1:30 p. m.; fines de semana hasta las 4:30 p. m. (dato de 2023).",
+      "en": "Weekdays 5:30 a.m. to 1:30 p.m.; weekends until 4:30 p.m. (2023 figure).",
+      "source": {
+        "name": "La República",
+        "url": "https://www.larepublica.net/noticia/senderos-colon-senderismo-y-ciclismo-en-un-entorno-natural-unico-y-cerca-de-la-ciudad",
+        "published": "2023-06-04",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "La República",
+        "url": "https://www.larepublica.net/noticia/senderos-colon-senderismo-y-ciclismo-en-un-entorno-natural-unico-y-cerca-de-la-ciudad",
+        "published": "2023-06-04",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "la-angelina-bike-park",
+    "country": "cr",
+    "name": "La Angelina Bike Park",
+    "name_en": null,
+    "province": "Cartago",
+    "area": "San Nicolás, Cartago",
+    "lat": 9.911718,
+    "lon": -83.949492,
+    "coord_quality": "source",
+    "coord_ref": "https://hopsa.io/en/attractions/la-angelina-mountain-bike-park-216e84a412",
+    "categories": [
+      "mountains"
+    ],
+    "subcategories": [
+      {
+        "id": "biking",
+        "source": {
+          "name": "Hopsa",
+          "url": "https://hopsa.io/en/attractions/la-angelina-mountain-bike-park-216e84a412",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Parque de ciclismo de montaña en las lomas al noreste de Cartago, abierto los fines de semana, también para caminantes. La edad mínima indicada es de 15 años.",
+    "text_en": "Mountain bike park in the hills northeast of Cartago, open at weekends, to walkers too. The listed minimum age is 15.",
+    "kids": {
+      "value": "no",
+      "source": {
+        "name": "Hopsa",
+        "url": "https://hopsa.io/en/attractions/la-angelina-mountain-bike-park-216e84a412",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Hopsa",
+        "url": "https://hopsa.io/en/attractions/la-angelina-mountain-bike-park-216e84a412",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "Cerca de ₡4.000 en bicicleta y ₡3.000 a pie.",
+      "en": "About ₡4,000 to ride and ₡3,000 to walk.",
+      "source": {
+        "name": "Hopsa",
+        "url": "https://hopsa.io/en/attractions/la-angelina-mountain-bike-park-216e84a412",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Sábados y domingos de 6:00 a. m. a 2:00 p. m.",
+      "en": "Saturdays and Sundays, 6:00 a.m. to 2:00 p.m.",
+      "source": {
+        "name": "Hopsa",
+        "url": "https://hopsa.io/en/attractions/la-angelina-mountain-bike-park-216e84a412",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Hopsa",
+        "url": "https://hopsa.io/en/attractions/la-angelina-mountain-bike-park-216e84a412",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "refugio-cerro-dantas",
+    "country": "cr",
+    "name": "Refugio Cerro Dantas",
+    "name_en": null,
+    "province": "Heredia",
+    "area": "Monte de la Cruz, San Rafael",
+    "lat": 10.09464,
+    "lon": -84.05878,
+    "coord_quality": "osm",
+    "coord_ref": "node/5007798535",
+    "categories": [
+      "mountains"
+    ],
+    "subcategories": [
+      {
+        "id": "hiking-moderate",
+        "source": {
+          "name": "Visit Costa Rica",
+          "url": "https://visitcostarica.com/blog/inside-cerro-dantas-wildlife-reserve",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "birdwatching",
+        "source": {
+          "name": "Visit Costa Rica",
+          "url": "https://visitcostarica.com/blog/inside-cerro-dantas-wildlife-reserve",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "camping",
+        "source": {
+          "name": "Visit Costa Rica",
+          "url": "https://visitcostarica.com/blog/inside-cerro-dantas-wildlife-reserve",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Refugio de bosque nuboso con dos recorridos de dificultad moderada, aves, camping y cuartos. El último tramo del camino es de lastre y el parqueo más cercano pide 4x4.",
+    "text_en": "Cloud forest refuge with two moderate trails, birdlife, camping and rooms. The last stretch is a dirt road and the closest parking needs a 4x4.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Visit Costa Rica",
+        "url": "https://visitcostarica.com/blog/inside-cerro-dantas-wildlife-reserve",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "₡3.000 la entrada, solo en efectivo.",
+      "en": "₡3,000 admission, cash only.",
+      "source": {
+        "name": "Visit Costa Rica",
+        "url": "https://visitcostarica.com/blog/inside-cerro-dantas-wildlife-reserve",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Visit Costa Rica",
+        "url": "https://visitcostarica.com/blog/inside-cerro-dantas-wildlife-reserve",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "estacion-biologica-la-selva",
+    "country": "cr",
+    "name": "Estación Biológica La Selva",
+    "name_en": "La Selva Biological Station",
+    "province": "Heredia",
+    "area": "Puerto Viejo de Sarapiquí",
+    "lat": 10.431,
+    "lon": -84.004,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "parks",
+      "mountains"
+    ],
+    "subcategories": [
+      {
+        "id": "guided-walks",
+        "source": {
+          "name": "Visit Costa Rica",
+          "url": "https://visitcostarica.com/blog/la-selva-biological-station",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "wildlife",
+        "source": {
+          "name": "Visit Costa Rica",
+          "url": "https://visitcostarica.com/blog/la-selva-biological-station",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "birdwatching",
+        "source": {
+          "name": "Visit Costa Rica",
+          "url": "https://visitcostarica.com/blog/la-selva-biological-station",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Estación de investigación junto a Braulio Carrillo con unas 470 especies de aves, recorridos guiados y caminatas de observación de aves desde la madrugada. Hay que reservar antes.",
+    "text_en": "Research station next to Braulio Carrillo with about 470 bird species, guided walks and early morning birding tours. You must book ahead.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "Visit Costa Rica",
+        "url": "https://visitcostarica.com/blog/la-selva-biological-station",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Visit Costa Rica",
+        "url": "https://visitcostarica.com/blog/la-selva-biological-station",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "yes",
+        "source": {
+          "name": "Visit Costa Rica",
+          "url": "https://visitcostarica.com/blog/la-selva-biological-station",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "Nacionales: $28 adultos y $17 niños por recorrido de 3 horas; recorrido de aves o nocturno $60.",
+      "en": "Costa Ricans: $28 adults, $17 children for a 3-hour tour; bird or night tour $60.",
+      "source": {
+        "name": "Visit Costa Rica",
+        "url": "https://visitcostarica.com/blog/la-selva-biological-station",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "De 8:00 a 11:00 a. m. y de 1:30 a 4:30 p. m.",
+      "en": "8:00 to 11:00 a.m. and 1:30 to 4:30 p.m.",
+      "source": {
+        "name": "Visit Costa Rica",
+        "url": "https://visitcostarica.com/blog/la-selva-biological-station",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Visit Costa Rica",
+        "url": "https://visitcostarica.com/blog/la-selva-biological-station",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "cerro-tres-cruces",
+    "country": "cr",
+    "name": "Cerro Tres Cruces",
+    "name_en": null,
+    "province": "San José",
+    "area": "San Antonio de Escazú",
+    "lat": 9.885,
+    "lon": -84.138,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "mountains",
+      "viewpoints"
+    ],
+    "subcategories": [
+      {
+        "id": "hiking-moderate",
+        "source": {
+          "name": "The Tico Times",
+          "url": "https://ticotimes.net/2017/04/04/fun-free-costa-rica-hiking-tres-cruces-2",
+          "published": "2017-04-04",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "hiking-hard",
+        "source": {
+          "name": "The Tico Times",
+          "url": "https://ticotimes.net/2017/04/04/fun-free-costa-rica-hiking-tres-cruces-2",
+          "published": "2017-04-04",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Caminata empinada y a menudo embarrada desde las lomas de San Antonio de Escazú hasta tres cruces con vista a San José. Los cerros son en gran parte de propiedad privada: pregunte por el paso antes de subir.",
+    "text_en": "Steep and often muddy hike from the hills of San Antonio de Escazú to three crosses overlooking San José. Much of these hills is private land, so ask about passage before going up.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "yes",
+      "source": {
+        "name": "The Tico Times",
+        "url": "https://ticotimes.net/2017/04/04/fun-free-costa-rica-hiking-tres-cruces-2",
+        "published": "2017-04-04",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "The Tico Times",
+        "url": "https://ticotimes.net/2017/04/04/fun-free-costa-rica-hiking-tres-cruces-2",
+        "published": "2017-04-04",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "La Nación",
+        "url": "https://www.nacion.com/revista-dominical/fotorreportaje-vecinos-vigilan-cerros-de-escazu-y/IWJZQ7FATNGZ3MIC2544YHFMFA/story/",
+        "published": "2026-07-11",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "alto-de-los-coyotes",
+    "country": "cr",
+    "name": "Alto de los Coyotes",
+    "name_en": null,
+    "province": "Cartago",
+    "area": "Prusia, Oreamuno",
+    "lat": 9.96,
+    "lon": -83.89,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "mountains"
+    ],
+    "subcategories": [
+      {
+        "id": "sunrise",
+        "source": {
+          "name": "La Teja",
+          "url": "https://www.lateja.cr/tiempo-libre/turismo/si-es-fan-de-los-amaneceres-dele-caceria-a-uno-en/72AJTAGDMJGJ7HQYYESI76QMJE/story/",
+          "published": "2024-02-01",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "hiking-moderate",
+        "source": {
+          "name": "La Teja",
+          "url": "https://www.lateja.cr/tiempo-libre/turismo/si-es-fan-de-los-amaneceres-dele-caceria-a-uno-en/72AJTAGDMJGJ7HQYYESI76QMJE/story/",
+          "published": "2024-02-01",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Cima cerca de los 3000 metros a la que se sube desde la Hacienda Retes, en Prusia, para ver el amanecer. La salida descrita es de madrugada, con guías y reserva.",
+    "text_en": "A summit near 3,000 metres reached from Hacienda Retes in Prusia to watch the sunrise. The outing described leaves before dawn, with guides and advance booking.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "La Teja",
+        "url": "https://www.lateja.cr/tiempo-libre/turismo/si-es-fan-de-los-amaneceres-dele-caceria-a-uno-en/72AJTAGDMJGJ7HQYYESI76QMJE/story/",
+        "published": "2024-02-01",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "₡7.000 la caminata guiada (actividad de 2024).",
+      "en": "₡7,000 for the guided hike (2024 event).",
+      "source": {
+        "name": "La Teja",
+        "url": "https://www.lateja.cr/tiempo-libre/turismo/si-es-fan-de-los-amaneceres-dele-caceria-a-uno-en/72AJTAGDMJGJ7HQYYESI76QMJE/story/",
+        "published": "2024-02-01",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "La Teja",
+        "url": "https://www.lateja.cr/tiempo-libre/turismo/si-es-fan-de-los-amaneceres-dele-caceria-a-uno-en/72AJTAGDMJGJ7HQYYESI76QMJE/story/",
+        "published": "2024-02-01",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "sector-prusia-volcan-irazu",
+    "country": "cr",
+    "name": "Sector Prusia, Volcán Irazú",
+    "name_en": null,
+    "province": "Cartago",
+    "area": "Potrero Cerrado, Oreamuno",
+    "lat": 9.95369,
+    "lon": -83.88156,
+    "coord_quality": "osm",
+    "coord_ref": "node/4215688215",
+    "categories": [
+      "parks",
+      "mountains"
+    ],
+    "subcategories": [
+      {
+        "id": "hiking-easy",
+        "source": {
+          "name": "SINAC / Visit Costa Rica",
+          "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/19_PN%20Volc%C3%A1n%20Irazu.pdf",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Sector boscoso del Parque Nacional Volcán Irazú con senderos para caminar en familia, donde nace el río Reventado. No se permiten mascotas.",
+    "text_en": "Forested section of Irazú Volcano National Park with family trails, where the Reventado River rises. Pets are not allowed.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "SINAC / Visit Costa Rica",
+        "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/19_PN%20Volc%C3%A1n%20Irazu.pdf",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "not-allowed",
+      "source": {
+        "name": "SINAC / Visit Costa Rica",
+        "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/19_PN%20Volc%C3%A1n%20Irazu.pdf",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": {
+      "es": "Todos los días de 8:00 a. m. a 4:00 p. m.; último ingreso a Prusia 1:00 p. m.",
+      "en": "Daily 8:00 a.m. to 4:00 p.m.; last entry to Prusia 1:00 p.m.",
+      "source": {
+        "name": "SINAC / Visit Costa Rica",
+        "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/19_PN%20Volc%C3%A1n%20Irazu.pdf",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "SINAC / Visit Costa Rica",
+        "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/19_PN%20Volc%C3%A1n%20Irazu.pdf",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "reserva-iyok-ami",
+    "country": "cr",
+    "name": "Reserva Iyök Amí",
+    "name_en": null,
+    "province": "Cartago",
+    "area": "Km 71, Cerro de la Muerte",
+    "lat": 9.68,
+    "lon": -83.87,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "mountains"
+    ],
+    "subcategories": [
+      {
+        "id": "birdwatching",
+        "source": {
+          "name": "La República",
+          "url": "https://www.larepublica.net/noticia/reserva-biologica-en-cerro-de-la-muerte-invita-a-senderistas-a-ver-quetzales",
+          "published": "2019-01-16",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "hiking-easy",
+        "source": {
+          "name": "La República",
+          "url": "https://www.larepublica.net/noticia/reserva-biologica-en-cerro-de-la-muerte-invita-a-senderistas-a-ver-quetzales",
+          "published": "2019-01-16",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "hiking-moderate",
+        "source": {
+          "name": "La República",
+          "url": "https://www.larepublica.net/noticia/reserva-biologica-en-cerro-de-la-muerte-invita-a-senderistas-a-ver-quetzales",
+          "published": "2019-01-16",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "hiking-hard",
+        "source": {
+          "name": "La República",
+          "url": "https://www.larepublica.net/noticia/reserva-biologica-en-cerro-de-la-muerte-invita-a-senderistas-a-ver-quetzales",
+          "published": "2019-01-16",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Finca y reserva de bosque nuboso a 2800 metros, con senderos de 4, 8 y 13 kilómetros, hospedaje y comedor. Se conoce por la observación de quetzales.",
+    "text_en": "Farm and cloud forest reserve at 2,800 metres with 4, 8 and 13 km trails, lodging and a dining room. Known for quetzal watching.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "La República",
+        "url": "https://www.larepublica.net/noticia/reserva-biologica-en-cerro-de-la-muerte-invita-a-senderistas-a-ver-quetzales",
+        "published": "2019-01-16",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "₡3.000 por persona sin guía; mínimo por grupo ₡20.000 (dato de 2019).",
+      "en": "₡3,000 per person without a guide; group minimum ₡20,000 (2019 figure).",
+      "source": {
+        "name": "La República",
+        "url": "https://www.larepublica.net/noticia/reserva-biologica-en-cerro-de-la-muerte-invita-a-senderistas-a-ver-quetzales",
+        "published": "2019-01-16",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "De 6:00 a. m. a 6:00 p. m. (dato de 2019).",
+      "en": "6:00 a.m. to 6:00 p.m. (2019 figure).",
+      "source": {
+        "name": "La República",
+        "url": "https://www.larepublica.net/noticia/reserva-biologica-en-cerro-de-la-muerte-invita-a-senderistas-a-ver-quetzales",
+        "published": "2019-01-16",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "La República",
+        "url": "https://www.larepublica.net/noticia/reserva-biologica-en-cerro-de-la-muerte-invita-a-senderistas-a-ver-quetzales",
+        "published": "2019-01-16",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "cerro-tortuguero",
+    "country": "cr",
+    "name": "Cerro Tortuguero",
+    "name_en": null,
+    "province": "Limón",
+    "area": "San Francisco, Tortuguero",
+    "lat": 10.58396,
+    "lon": -83.52747,
+    "coord_quality": "osm",
+    "coord_ref": "node/3861915957",
+    "categories": [
+      "mountains",
+      "viewpoints"
+    ],
+    "subcategories": [
+      {
+        "id": "hiking-moderate",
+        "source": {
+          "name": "The Tico Times",
+          "url": "https://ticotimes.net/2026/08/29/cerro-tortuguero-hidden-caribbean-view-costa-rica",
+          "published": "2026-08-29",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Cerro del Refugio Barra del Colorado al que se llega en bote desde Tortuguero. Se sube por varios cientos de gradas de madera entre bosque lluvioso.",
+    "text_en": "Hill in the Barra del Colorado Wildlife Refuge reached by a short boat ride from Tortuguero, climbed by several hundred wooden steps through rainforest.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "The Tico Times",
+        "url": "https://ticotimes.net/2026/08/29/cerro-tortuguero-hidden-caribbean-view-costa-rica",
+        "published": "2026-08-29",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "blue-falls-of-costa-rica",
+    "country": "cr",
+    "name": "Blue Falls of Costa Rica",
+    "name_en": null,
+    "province": "Alajuela",
+    "area": "Bajos del Toro, Sarchí",
+    "lat": 10.25676,
+    "lon": -84.26504,
+    "coord_quality": "osm",
+    "coord_ref": "node/6213194654",
+    "categories": [
+      "waterfalls"
+    ],
+    "subcategories": [
+      {
+        "id": "swimming-allowed",
+        "source": {
+          "name": "Salt in our Hair",
+          "url": "https://www.saltinourhair.com/costa-rica/bajos-del-toro",
+          "published": "2023-11-04",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Recorrido por varias cataratas de agua celeste frente a la entrada de Catarata del Toro, con pozas muy frías donde se puede nadar. La primera queda a unos 30 o 40 minutos a pie.",
+    "text_en": "A walk past several blue waterfalls, starting opposite the Catarata del Toro entrance, with very cold pools for swimming. The first fall is 30 to 40 minutes away on foot.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Salt in our Hair",
+        "url": "https://www.saltinourhair.com/costa-rica/bajos-del-toro",
+        "published": "2023-11-04",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "$15 el recorrido corto; $50 el combo con Catarata del Toro (dato de 2023).",
+      "en": "$15 for the short route; $50 combined with Catarata del Toro (2023 figure).",
+      "source": {
+        "name": "Salt in our Hair",
+        "url": "https://www.saltinourhair.com/costa-rica/bajos-del-toro",
+        "published": "2023-11-04",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Lunes a sábado de 7:00 a. m. a 5:00 p. m.; domingo cerrado (dato de 2023).",
+      "en": "Monday to Saturday 7:00 a.m. to 5:00 p.m.; closed Sunday (2023 figure).",
+      "source": {
+        "name": "Salt in our Hair",
+        "url": "https://www.saltinourhair.com/costa-rica/bajos-del-toro",
+        "published": "2023-11-04",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Salt in our Hair",
+        "url": "https://www.saltinourhair.com/costa-rica/bajos-del-toro",
+        "published": "2023-11-04",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "pozas-celestes",
+    "country": "cr",
+    "name": "Pozas Celestes",
+    "name_en": null,
+    "province": "Alajuela",
+    "area": "Toro Amarillo, Sarchí",
+    "lat": 10.222,
+    "lon": -84.285,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "rivers"
+    ],
+    "subcategories": [
+      {
+        "id": "swimming-holes",
+        "source": {
+          "name": "Visit Costa Rica",
+          "url": "https://www.visitcostarica.com/blog/four-spots-you-have-see-bajos-del-toro",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Pozas de agua celeste en Toro Amarillo aptas para niños, a unos cinco minutos a pie del parqueo. Se permiten mascotas y el color se ve mejor en verano.",
+    "text_en": "Sky blue pools in Toro Amarillo suited to children, about five minutes on foot from the parking area. Pets are allowed and the colour is best in the dry season.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "Visit Costa Rica",
+        "url": "https://www.visitcostarica.com/blog/four-spots-you-have-see-bajos-del-toro",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Visit Costa Rica",
+        "url": "https://www.visitcostarica.com/blog/four-spots-you-have-see-bajos-del-toro",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "welcome",
+      "source": {
+        "name": "Visit Costa Rica",
+        "url": "https://www.visitcostarica.com/blog/four-spots-you-have-see-bajos-del-toro",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "Adultos ₡3.000; niños de 4 a 7 años ₡1.500.",
+      "en": "Adults ₡3,000; children 4 to 7 ₡1,500.",
+      "source": {
+        "name": "Visit Costa Rica",
+        "url": "https://www.visitcostarica.com/blog/four-spots-you-have-see-bajos-del-toro",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Visit Costa Rica",
+        "url": "https://www.visitcostarica.com/blog/four-spots-you-have-see-bajos-del-toro",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "catarata-caida-del-cielo",
+    "country": "cr",
+    "name": "Catarata Caída del Cielo",
+    "name_en": null,
+    "province": "Alajuela",
+    "area": "Toro Amarillo, Sarchí",
+    "lat": 10.215,
+    "lon": -84.29,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "waterfalls"
+    ],
+    "subcategories": [
+      {
+        "id": "swimming-allowed",
+        "source": {
+          "name": "Visit Costa Rica",
+          "url": "https://www.visitcostarica.com/blog/four-spots-you-have-see-bajos-del-toro",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Catarata en Toro Amarillo a la que se llega por un sendero de finca más exigente, de unos 6 kilómetros ida y vuelta, con mirador aparte. Se puede uno bañar.",
+    "text_en": "Waterfall in Toro Amarillo reached by a tougher farm trail of about 6 km round trip, with a separate lookout. You can take a dip.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Visit Costa Rica",
+        "url": "https://www.visitcostarica.com/blog/four-spots-you-have-see-bajos-del-toro",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "₡5.500 con parqueo y mirador.",
+      "en": "₡5,500 including parking and lookout.",
+      "source": {
+        "name": "Visit Costa Rica",
+        "url": "https://www.visitcostarica.com/blog/four-spots-you-have-see-bajos-del-toro",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Visit Costa Rica",
+        "url": "https://www.visitcostarica.com/blog/four-spots-you-have-see-bajos-del-toro",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "rio-negro-de-guachipelin",
+    "country": "cr",
+    "name": "Río Negro de Guachipelín",
+    "name_en": null,
+    "province": "Guanacaste",
+    "area": "Curubandé, Liberia",
+    "lat": 10.73,
+    "lon": -85.355,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "rivers"
+    ],
+    "subcategories": [
+      {
+        "id": "tubing",
+        "source": {
+          "name": "Civitatis",
+          "url": "https://www.civitatis.com/es/rincon-de-la-vieja/tubing-rio-negro/",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Tramo del río Negro que se baja en neumático por rápidos clase II y III, con guía y traslado a caballo desde Hacienda Guachipelín. No se admiten menores de 8 años.",
+    "text_en": "Stretch of the Negro River run on inner tubes through class II and III rapids, with a guide and a horseback transfer from Hacienda Guachipelín. Under 8s are not allowed.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Civitatis",
+        "url": "https://www.civitatis.com/es/rincon-de-la-vieja/tubing-rio-negro/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "yes",
+        "source": {
+          "name": "Civitatis",
+          "url": "https://www.civitatis.com/es/rincon-de-la-vieja/tubing-rio-negro/",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    },
+    "price": {
+      "es": "Desde $79,10 con la actividad reservada en línea.",
+      "en": "From $79.10 booked online.",
+      "source": {
+        "name": "Civitatis",
+        "url": "https://www.civitatis.com/es/rincon-de-la-vieja/tubing-rio-negro/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Civitatis",
+        "url": "https://www.civitatis.com/es/rincon-de-la-vieja/tubing-rio-negro/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "aguas-termales-rio-negro",
+    "country": "cr",
+    "name": "Aguas Termales Río Negro",
+    "name_en": null,
+    "province": "Guanacaste",
+    "area": "Curubandé, Liberia",
+    "lat": 10.73969,
+    "lon": -85.34714,
+    "coord_quality": "osm",
+    "coord_ref": "node/9291191630",
+    "categories": [
+      "hot-springs"
+    ],
+    "subcategories": [
+      {
+        "id": "hot-springs-paid",
+        "source": {
+          "name": "Civitatis",
+          "url": "https://www.civitatis.com/en/rincon-de-la-vieja/rio-negro-hot-springs-ticket/",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Pozas termales volcánicas con barro y puentes colgantes sobre el río Negro, a unos 350 metros del hotel Hacienda Guachipelín. No se admiten menores de 4 años.",
+    "text_en": "Volcanic hot pools with mud treatment and hanging bridges over the Negro River, about 350 metres from Hotel Hacienda Guachipelín. Under 4s are not allowed.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Civitatis",
+        "url": "https://www.civitatis.com/en/rincon-de-la-vieja/rio-negro-hot-springs-ticket/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "Desde $33,90 reservando en línea.",
+      "en": "From $33.90 booked online.",
+      "source": {
+        "name": "Civitatis",
+        "url": "https://www.civitatis.com/en/rincon-de-la-vieja/rio-negro-hot-springs-ticket/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Todos los días de 9:00 a. m. a 6:00 p. m.",
+      "en": "Daily 9:00 a.m. to 6:00 p.m.",
+      "source": {
+        "name": "Civitatis",
+        "url": "https://www.civitatis.com/en/rincon-de-la-vieja/rio-negro-hot-springs-ticket/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Civitatis",
+        "url": "https://www.civitatis.com/en/rincon-de-la-vieja/rio-negro-hot-springs-ticket/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "rio-celeste-tramo-de-tubing",
+    "country": "cr",
+    "name": "Río Celeste, tramo de tubing",
+    "name_en": null,
+    "province": "Alajuela",
+    "area": "Río Celeste, Guatuso",
+    "lat": 10.718,
+    "lon": -84.975,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "rivers"
+    ],
+    "subcategories": [
+      {
+        "id": "tubing",
+        "source": {
+          "name": "The Abroad Guide",
+          "url": "https://theabroadguide.com/tubing-in-rio-celeste-tenorio-park/",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Tramo del río Celeste cerca del Parque Nacional Volcán Tenorio que se baja en neumático con guía y chaleco. No hay edad mínima fija, pero no se recomienda para bebés.",
+    "text_en": "Stretch of the Celeste River near Tenorio Volcano National Park, run on inner tubes with a guide and life jacket. No set minimum age, though not advised for infants.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "The Abroad Guide",
+        "url": "https://theabroadguide.com/tubing-in-rio-celeste-tenorio-park/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "The Abroad Guide",
+        "url": "https://theabroadguide.com/tubing-in-rio-celeste-tenorio-park/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "manglares-de-isla-damas",
+    "country": "cr",
+    "name": "Manglares de Isla Damas",
+    "name_en": "Damas Island Mangroves",
+    "province": "Puntarenas",
+    "area": "Damas, Quepos",
+    "lat": 9.48,
+    "lon": -84.22,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "rivers"
+    ],
+    "subcategories": [
+      {
+        "id": "kayaking",
+        "source": {
+          "name": "Kimkim",
+          "url": "https://www.kimkim.com/e/isla-damas-kayaking-adventure",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Canales de manglar cerca de Quepos que se recorren en kayak, con monos, aves y a veces perezosos o cocodrilos. Apto para principiantes y niños desde los 6 años.",
+    "text_en": "Mangrove channels near Quepos explored by kayak, with monkeys, birds and sometimes sloths or crocodiles. Suits beginners and children from age 6.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "Kimkim",
+        "url": "https://www.kimkim.com/e/isla-damas-kayaking-adventure",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Kimkim",
+        "url": "https://www.kimkim.com/e/isla-damas-kayaking-adventure",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Kimkim",
+        "url": "https://www.kimkim.com/e/isla-damas-kayaking-adventure",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "manglares-del-rio-platanares",
+    "country": "cr",
+    "name": "Manglares del Río Platanares",
+    "name_en": null,
+    "province": "Puntarenas",
+    "area": "Puerto Jiménez",
+    "lat": 8.525,
+    "lon": -83.29,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "rivers"
+    ],
+    "subcategories": [
+      {
+        "id": "kayaking",
+        "source": {
+          "name": "The Costa Rica News",
+          "url": "https://thecostaricanews.com/mangroves-kayaking-golfo-dulce",
+          "published": "2024-05-16",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Recorrido en kayak desde Puerto Jiménez por el Golfo Dulce hasta los manglares del río Platanares, con caimanes, monos y muchas aves. Puede haber rayas en el golfo.",
+    "text_en": "Kayak route from Puerto Jiménez across Golfo Dulce into the Platanares River mangroves, with caimans, monkeys and many birds. Watch for stingrays in the gulf.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "The Costa Rica News",
+        "url": "https://thecostaricanews.com/mangroves-kayaking-golfo-dulce",
+        "published": "2024-05-16",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "The Costa Rica News",
+        "url": "https://thecostaricanews.com/mangroves-kayaking-golfo-dulce",
+        "published": "2024-05-16",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "lost-canyon",
+    "country": "cr",
+    "name": "Lost Canyon",
+    "name_en": null,
+    "province": "Alajuela",
+    "area": "La Fortuna, San Carlos",
+    "lat": 10.47,
+    "lon": -84.72,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "waterfalls"
+    ],
+    "subcategories": [
+      {
+        "id": "canyoning",
+        "source": {
+          "name": "Happy to Visit",
+          "url": "https://happytovisit.com/canyoning-in-the-lost-canyon-costa-rica/",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Cañón cerca de La Fortuna donde se hace cañonismo con guía, con tres descensos en cuerda, el más alto de unos 60 metros junto a una catarata. Edad mínima de 10 años.",
+    "text_en": "Canyon near La Fortuna for guided canyoning, with three rappels, the tallest about 60 metres beside a waterfall. Minimum age 10.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Happy to Visit",
+        "url": "https://happytovisit.com/canyoning-in-the-lost-canyon-costa-rica/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "yes",
+        "source": {
+          "name": "Happy to Visit",
+          "url": "https://happytovisit.com/canyoning-in-the-lost-canyon-costa-rica/",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Happy to Visit",
+        "url": "https://happytovisit.com/canyoning-in-the-lost-canyon-costa-rica/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "sector-altamira-parque-la-amistad",
+    "country": "cr",
+    "name": "Sector Altamira, Parque La Amistad",
+    "name_en": null,
+    "province": "Puntarenas",
+    "area": "Altamira de Biolley, Buenos Aires",
+    "lat": 9.0296,
+    "lon": -83.008,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "parks",
+      "mountains"
+    ],
+    "subcategories": [
+      {
+        "id": "camping",
+        "source": {
+          "name": "El Observador",
+          "url": "https://observador.cr/acampe-en-un-parque-nacional-estas-son-las-5-opciones-disponibles-en-costa-rica/",
+          "published": "2024-03-10",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Puesto del Parque Internacional La Amistad con dos áreas de acampar, agua potable y baños. De ahí salen las rutas al Valle del Silencio.",
+    "text_en": "La Amistad International Park station with two camping areas, drinking water and toilets. Trails to the Valle del Silencio start here.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "El Observador",
+        "url": "https://observador.cr/acampe-en-un-parque-nacional-estas-son-las-5-opciones-disponibles-en-costa-rica/",
+        "published": "2024-03-10",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "mirador-de-rancho-redondo",
+    "country": "cr",
+    "name": "Mirador de Rancho Redondo",
+    "name_en": null,
+    "province": "San José",
+    "area": "Rancho Redondo, Goicoechea",
+    "lat": 9.96,
+    "lon": -83.95,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "viewpoints"
+    ],
+    "subcategories": [
+      {
+        "id": "sunset",
+        "source": {
+          "name": "La Nación",
+          "url": "https://www.nacion.com/blogs/recreatico/san-jose-y-golfo-de-nicoya-vistos-al-mismo-tiempo-en-atardecer/JU5ZT7IRSVCCZHYACMKVK72D2A/story/",
+          "published": "2017-03-24",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Punto a unos 2000 metros desde donde al atardecer se ven a la vez San José y el golfo de Nicoya. El camino puede tener neblina.",
+    "text_en": "A spot at about 2,000 metres where at sunset you can see San José and the Gulf of Nicoya at once. The road can be foggy.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "La Nación",
+        "url": "https://www.nacion.com/blogs/recreatico/san-jose-y-golfo-de-nicoya-vistos-al-mismo-tiempo-en-atardecer/JU5ZT7IRSVCCZHYACMKVK72D2A/story/",
+        "published": "2017-03-24",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "la-casita-del-cafe",
+    "country": "cr",
+    "name": "La Casita del Café",
+    "name_en": null,
+    "province": "Alajuela",
+    "area": "Estanquillo, Atenas",
+    "lat": 9.94,
+    "lon": -84.42,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "viewpoints"
+    ],
+    "subcategories": [
+      {
+        "id": "restaurant-with-view",
+        "source": {
+          "name": "Teletica",
+          "url": "https://www.teletica.com/masqn/la-casita-del-cafe-un-refugio-con-la-mejor-vista-de-atenas_381195",
+          "published": "2025-03-21",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "sunset",
+        "source": {
+          "name": "Teletica",
+          "url": "https://www.teletica.com/masqn/la-casita-del-cafe-un-refugio-con-la-mejor-vista-de-atenas_381195",
+          "published": "2025-03-21",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Restaurante sobre la ruta 3, en los altos del Aguacate, con comida típica, café de la zona y vista amplia para ver caer la tarde.",
+    "text_en": "Restaurant on Route 3 in the Aguacate hills, with typical food, local coffee and a wide view for watching the evening come in.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": {
+      "es": "Todos los días de 7:00 a. m. a 6:00 p. m.",
+      "en": "Daily 7:00 a.m. to 6:00 p.m.",
+      "source": {
+        "name": "Teletica",
+        "url": "https://www.teletica.com/masqn/la-casita-del-cafe-un-refugio-con-la-mejor-vista-de-atenas_381195",
+        "published": "2025-03-21",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Teletica",
+        "url": "https://www.teletica.com/masqn/la-casita-del-cafe-un-refugio-con-la-mejor-vista-de-atenas_381195",
+        "published": "2025-03-21",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "mirador-ram-luna",
+    "country": "cr",
+    "name": "Mirador Ram Luna",
+    "name_en": null,
+    "province": "San José",
+    "area": "Camino a Tarbaca, Aserrí",
+    "lat": 9.84,
+    "lon": -84.09,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "viewpoints"
+    ],
+    "subcategories": [
+      {
+        "id": "restaurant-with-view",
+        "source": {
+          "name": "The Costa Rica News",
+          "url": "https://thecostaricanews.com/5-incredible-viewpoints-costa-rica/",
+          "published": "2024-05-23",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Restaurante mirador unos 5 kilómetros al sur de Aserrí, camino a Tarbaca, con comida típica y vista desde la montaña.",
+    "text_en": "Lookout restaurant about 5 km south of Aserrí on the road to Tarbaca, serving typical food with a mountain view.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "The Costa Rica News",
+        "url": "https://thecostaricanews.com/5-incredible-viewpoints-costa-rica/",
+        "published": "2024-05-23",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "mirador-tiquicia",
+    "country": "cr",
+    "name": "Mirador Tiquicia",
+    "name_en": null,
+    "province": "San José",
+    "area": "San Antonio de Escazú",
+    "lat": 9.89,
+    "lon": -84.14,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "viewpoints"
+    ],
+    "subcategories": [
+      {
+        "id": "restaurant-with-view",
+        "source": {
+          "name": "Casago",
+          "url": "https://casago.com/costa-rica/restaurants/mirador-tiquicia",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Restaurante en la montaña de Escazú con vista a San José, con mesas adentro y al aire libre.",
+    "text_en": "Restaurant on the Escazú mountainside looking over San José, with indoor and open-air tables.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": {
+      "es": "Martes a sábado 12:00 m. d. a 11:00 p. m.; domingo hasta las 9:00 p. m.",
+      "en": "Tuesday to Saturday noon to 11:00 p.m.; Sunday until 9:00 p.m.",
+      "source": {
+        "name": "Casago",
+        "url": "https://casago.com/costa-rica/restaurants/mirador-tiquicia",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Casago",
+        "url": "https://casago.com/costa-rica/restaurants/mirador-tiquicia",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  }
+]

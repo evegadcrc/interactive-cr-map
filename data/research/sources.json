@@ -1,0 +1,1847 @@
+[
+ {
+  "name": "SINAC - Servicios en línea",
+  "url": "https://serviciosenlinea.sinac.go.cr/",
+  "type": "official",
+  "language": "both",
+  "topics": [
+   "parks",
+   "safety",
+   "camping"
+  ],
+  "audience": "both",
+  "what_it_has": "Park ticket sales; FAQ says pets not allowed in protected areas",
+  "good_for": "facts",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "SINAC - sitio web",
+  "url": "https://www.sinac.go.cr/ES/servlin/Paginas/default.aspx",
+  "type": "official",
+  "language": "es",
+  "topics": [
+   "parks",
+   "hiking"
+  ],
+  "audience": "both",
+  "what_it_has": "Per-park pages (Chirripó, Manuel Antonio, Arenal): rules, hours, access",
+  "good_for": "facts",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "OVSICORI-UNA",
+  "url": "https://www.ovsicori.una.ac.cr/index.php",
+  "type": "official",
+  "language": "both",
+  "topics": [
+   "safety",
+   "parks"
+  ],
+  "audience": "both",
+  "what_it_has": "Volcano activity level, weekly bulletins, webcams (Poás, Turrialba, Irazú, Rincón de la Vieja)",
+  "good_for": "facts",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "RSN - Red Sismológica Nacional (UCR)",
+  "url": "https://rsn.ucr.ac.cr/index.php/inicio/red-sismica",
+  "type": "official",
+  "language": "es",
+  "topics": [
+   "safety"
+  ],
+  "audience": "both",
+  "what_it_has": "Seismic network and earthquake information",
+  "good_for": "facts",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "IMN - Instituto Meteorológico Nacional",
+  "url": "https://www.imn.ac.cr/avisos-meteorologicos",
+  "type": "official",
+  "language": "es",
+  "topics": [
+   "safety",
+   "general"
+  ],
+  "audience": "both",
+  "what_it_has": "Weather warnings, weekly and subseasonal forecasts, regional forecast",
+  "good_for": "facts",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "ICT guías turísticas (PDF)",
+  "url": "https://ict.go.cr/flipbook/guias/PDF/GUIA%20GUANACASTE%20NORTE.pdf",
+  "type": "official",
+  "language": "both",
+  "topics": [
+   "general",
+   "culture",
+   "waterfalls",
+   "beaches"
+  ],
+  "audience": "both",
+  "what_it_has": "Regional and cantonal tourist guides with attractions and contacts",
+  "good_for": "facts",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "ICT - directorio de cámaras de turismo",
+  "url": "https://www.ict.go.cr/en/links/chambers-and-associations-of-tourism/1-camara-nacional-de-turismo-canatur.html",
+  "type": "official",
+  "language": "both",
+  "topics": [
+   "general"
+  ],
+  "audience": "both",
+  "what_it_has": "Contacts for CANATUR and regional tourism chambers",
+  "good_for": "partnership",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "visitcostarica.com (ICT)",
+  "url": "https://visitcostarica.com/blog/10-waterfalls-you-have-see",
+  "type": "official",
+  "language": "both",
+  "topics": [
+   "general",
+   "waterfalls",
+   "beaches",
+   "parks",
+   "culture"
+  ],
+  "audience": "tourists",
+  "what_it_has": "Official destination portal, blog posts on waterfalls etc.",
+  "good_for": "ideas",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Programa Bandera Azul Ecológica",
+  "url": "https://banderaazulecologica.org/libro-pbae-25-aniversario",
+  "type": "official",
+  "language": "es",
+  "topics": [
+   "beaches",
+   "parks"
+  ],
+  "audience": "locals",
+  "what_it_has": "Environmental award programme for beaches, municipalities and others",
+  "good_for": "facts",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Municipalidad de Bagaces",
+  "url": "https://www.bagaces.go.cr/",
+  "type": "official",
+  "language": "es",
+  "topics": [
+   "waterfalls",
+   "general"
+  ],
+  "audience": "locals",
+  "what_it_has": "Municipal site; Llanos de Cortés waterfall project (URL taken from an ICT guide, not opened)",
+  "good_for": "partnership",
+  "followers": null,
+  "verified": false
+ },
+ {
+  "name": "Municipalidad de Cañas",
+  "url": "https://www.municanas.go.cr/",
+  "type": "official",
+  "language": "es",
+  "topics": [
+   "general"
+  ],
+  "audience": "locals",
+  "what_it_has": "Municipal site (URL taken from an ICT guide, not opened)",
+  "good_for": "partnership",
+  "followers": null,
+  "verified": false
+ },
+ {
+  "name": "El Camino de Costa Rica (Asociación Mar a Mar)",
+  "url": "https://caminodecostarica.org/es/sobre-nosotros/",
+  "type": "directory",
+  "language": "both",
+  "topics": [
+   "hiking",
+   "culture",
+   "camping"
+  ],
+  "audience": "both",
+  "what_it_has": "Coast-to-coast trail: stages, communities, operators",
+  "good_for": "partnership",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "CANAECO",
+  "url": "https://canaeco.org/index.php/en/about-us/what-is-canaeco",
+  "type": "directory",
+  "language": "both",
+  "topics": [
+   "general"
+  ],
+  "audience": "both",
+  "what_it_has": "National ecotourism chamber",
+  "good_for": "partnership",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "La Nación - Viva",
+  "url": "https://www.nacion.com/viva/que-hacer-este-fin-de-semana-teatro-pan-musica-y/JISETUSJ5ZHUHL53MARNNG7KYE/story/",
+  "type": "press",
+  "language": "es",
+  "topics": [
+   "events",
+   "culture",
+   "general"
+  ],
+  "audience": "locals",
+  "what_it_has": "Weekend agendas, fairs, outings",
+  "good_for": "ideas",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "La Teja - Turismo",
+  "url": "https://www.lateja.cr/tiempo-libre/turismo/explore-la-magia-de-la-naturaleza-en-una-caminata/253DNBMVHRD43GGQWDBWQSMEPU/story/",
+  "type": "press",
+  "language": "es",
+  "topics": [
+   "hiking",
+   "general"
+  ],
+  "audience": "locals",
+  "what_it_has": "Low-cost outings and hiking groups",
+  "good_for": "ideas",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "La República",
+  "url": "https://www.larepublica.net/noticia/conozca-los-sitios-reconditos-de-costa-rica-para-senderear-este-verano",
+  "type": "press",
+  "language": "es",
+  "topics": [
+   "hiking",
+   "waterfalls",
+   "events"
+  ],
+  "audience": "locals",
+  "what_it_has": "Stories on trails, waterfalls, outings",
+  "good_for": "ideas",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Teletica",
+  "url": "https://www.teletica.com/entretenimiento/catarata-rio-fortuna-destino-ideal-para-el-fin-de-semana_403044",
+  "type": "press",
+  "language": "es",
+  "topics": [
+   "waterfalls",
+   "general",
+   "safety"
+  ],
+  "audience": "locals",
+  "what_it_has": "Destination features and incident news",
+  "good_for": "ideas",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Teletica - Mascoticas",
+  "url": "https://www.teletica.com/mascoticas/existen-realmente-lugares-pet-friendly-en-costa-rica_390269",
+  "type": "press",
+  "language": "es",
+  "topics": [
+   "pets"
+  ],
+  "audience": "locals",
+  "what_it_has": "Pet-friendly places coverage and travel-with-pet tips",
+  "good_for": "ideas",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "CRHoy - ¿Qué hacer hoy?",
+  "url": "https://crhoy.com/cultura/que-hacer-hoy-esta-es-la-agenda-de-fin-de-semana-59/",
+  "type": "press",
+  "language": "es",
+  "topics": [
+   "events",
+   "culture"
+  ],
+  "audience": "locals",
+  "what_it_has": "Weekly weekend events agenda",
+  "good_for": "facts",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Diario Extra - Agenda Extra-Cultural",
+  "url": "https://www.diarioextra.com/noticia/agenda-extra-cultural-38/",
+  "type": "press",
+  "language": "es",
+  "topics": [
+   "events",
+   "culture"
+  ],
+  "audience": "locals",
+  "what_it_has": "Concerts, festivals, family activities",
+  "good_for": "facts",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Observador",
+  "url": "https://observador.cr/frecuencia-de-rescates-acuaticos-en-aumento-ante-alta-visitacion-en-playas-en-costa-rica/",
+  "type": "press",
+  "language": "es",
+  "topics": [
+   "safety",
+   "beaches",
+   "parks"
+  ],
+  "audience": "locals",
+  "what_it_has": "Drowning statistics, park ticketing explainers",
+  "good_for": "facts",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Delfino.cr",
+  "url": "https://delfino.cr/2026/09/costa-rica-estrena-mapa-interactivo-para-explorar-su-territorio-patrimonio-y-biodiversidad",
+  "type": "press",
+  "language": "es",
+  "topics": [
+   "general",
+   "safety",
+   "parks"
+  ],
+  "audience": "locals",
+  "what_it_has": "News incl. tourism, pets travel, lifeguard programmes",
+  "good_for": "facts",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "The Tico Times",
+  "url": "https://ticotimes.net/2021/04/09/costa-rica-turns-to-influencers-to-promote-tourism",
+  "type": "press",
+  "language": "en",
+  "topics": [
+   "general",
+   "culture",
+   "events"
+  ],
+  "audience": "tourists",
+  "what_it_has": "English-language Costa Rica news and travel",
+  "good_for": "ideas",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "The Costa Rica News",
+  "url": "https://thecostaricanews.com/discover-these-dog-friendly-travel-destinations-in-costa-rica/",
+  "type": "press",
+  "language": "en",
+  "topics": [
+   "general",
+   "pets"
+  ],
+  "audience": "tourists",
+  "what_it_has": "English news incl. dog-friendly destinations",
+  "good_for": "ideas",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Two Weeks in Costa Rica",
+  "url": "https://www.twoweeksincostarica.com/best-waterfalls-costa-rica/",
+  "type": "blog",
+  "language": "en",
+  "topics": [
+   "waterfalls",
+   "hiking",
+   "beaches",
+   "hot-springs"
+  ],
+  "audience": "tourists",
+  "what_it_has": "Detailed place guides with access notes",
+  "good_for": "competitor",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Mytanfeet",
+  "url": "https://mytanfeet.com/activities/el-tigre-waterfalls-monteverde/",
+  "type": "blog",
+  "language": "en",
+  "topics": [
+   "waterfalls",
+   "hiking",
+   "beaches"
+  ],
+  "audience": "tourists",
+  "what_it_has": "Activity guides and itineraries",
+  "good_for": "competitor",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Costa Rica Experts blog",
+  "url": "https://costaricaexperts.com/costa-rica-travel-blog/bajos-del-toro-waterfall-hike-guide/",
+  "type": "blog",
+  "language": "en",
+  "topics": [
+   "waterfalls",
+   "hiking"
+  ],
+  "audience": "tourists",
+  "what_it_has": "Trail guides tied to tour sales",
+  "good_for": "ideas",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Anywhere Costa Rica",
+  "url": "https://www.anywhere.com/es/costa-rica/attractions/catarata",
+  "type": "directory",
+  "language": "both",
+  "topics": [
+   "waterfalls",
+   "beaches",
+   "general"
+  ],
+  "audience": "tourists",
+  "what_it_has": "Attraction catalogue plus trip booking",
+  "good_for": "competitor",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Capture the Atlas - cataratas",
+  "url": "https://capturetheatlas.com/es/cascadas-en-costa-rica/",
+  "type": "blog",
+  "language": "both",
+  "topics": [
+   "waterfalls"
+  ],
+  "audience": "tourists",
+  "what_it_has": "Waterfall list with prices and tips",
+  "good_for": "ideas",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Rough Guides - waterfalls",
+  "url": "https://www.roughguides.com/articles/the-best-waterfalls-in-costa-rica/",
+  "type": "blog",
+  "language": "en",
+  "topics": [
+   "waterfalls"
+  ],
+  "audience": "tourists",
+  "what_it_has": "Editorial top list",
+  "good_for": "ideas",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Drink Tea & Travel - waterfalls",
+  "url": "https://drinkteatravel.com/costa-rica-waterfalls/",
+  "type": "blog",
+  "language": "en",
+  "topics": [
+   "waterfalls"
+  ],
+  "audience": "tourists",
+  "what_it_has": "Waterfall list",
+  "good_for": "ideas",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Vacations Costa Rica - pet friendly hotels",
+  "url": "https://www.vacationscostarica.com/stay/pet-friendly-hotels/",
+  "type": "operator-directory",
+  "language": "en",
+  "topics": [
+   "pets"
+  ],
+  "audience": "tourists",
+  "what_it_has": "Agency list of pet-friendly lodging",
+  "good_for": "ideas",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Booking.com - pet friendly CR",
+  "url": "https://www.booking.com/pets/country/cr.html",
+  "type": "operator-directory",
+  "language": "both",
+  "topics": [
+   "pets"
+  ],
+  "audience": "both",
+  "what_it_has": "Pet-friendly lodging listings",
+  "good_for": "ideas",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Tripadvisor - Costa Rica",
+  "url": "https://www.tripadvisor.com/Attractions-g291982",
+  "type": "directory",
+  "language": "both",
+  "topics": [
+   "general",
+   "waterfalls",
+   "beaches"
+  ],
+  "audience": "tourists",
+  "what_it_has": "Attraction and tour reviews",
+  "good_for": "competitor",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Wikiloc - Costa Rica",
+  "url": "https://www.wikiloc.com/trails/outdoor/costa-rica",
+  "type": "app",
+  "language": "both",
+  "topics": [
+   "hiking",
+   "biking",
+   "waterfalls"
+  ],
+  "audience": "both",
+  "what_it_has": "User GPS tracks",
+  "good_for": "facts",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "AllTrails - Costa Rica",
+  "url": "https://www.alltrails.com/costa-rica",
+  "type": "app",
+  "language": "both",
+  "topics": [
+   "hiking",
+   "biking"
+  ],
+  "audience": "both",
+  "what_it_has": "Ranked trails with reviews",
+  "good_for": "competitor",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Trailforks - Costa Rica",
+  "url": "https://www.trailforks.com/region/costa-rica/?activitytype=6",
+  "type": "app",
+  "language": "en",
+  "topics": [
+   "biking",
+   "hiking"
+  ],
+  "audience": "both",
+  "what_it_has": "MTB and hiking trail database (422 trails on the page seen)",
+  "good_for": "facts",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Komoot - MTB Costa Rica",
+  "url": "https://www.komoot.com/guide/71848/mtb-trails-in-costa-rica",
+  "type": "app",
+  "language": "both",
+  "topics": [
+   "biking"
+  ],
+  "audience": "both",
+  "what_it_has": "MTB route guides by region",
+  "good_for": "facts",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Bikemap - Costa Rica",
+  "url": "https://www.bikemap.net/es/l/3624060",
+  "type": "app",
+  "language": "both",
+  "topics": [
+   "biking"
+  ],
+  "audience": "both",
+  "what_it_has": "User cycling routes",
+  "good_for": "facts",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "CRMaps",
+  "url": "https://www.crmaps.com/en/",
+  "type": "app",
+  "language": "both",
+  "topics": [
+   "general",
+   "beaches",
+   "waterfalls"
+  ],
+  "audience": "both",
+  "what_it_has": "Illustrated regional maps, web/iOS/Android, free",
+  "good_for": "competitor",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Explore App Costa Rica",
+  "url": "https://apps.apple.com/cr/app/explore-app-costa-rica/id1584983102",
+  "type": "app",
+  "language": "both",
+  "topics": [
+   "general",
+   "pets"
+  ],
+  "audience": "both",
+  "what_it_has": "Tours, lodging, food, transport; accessibility and pet filters",
+  "good_for": "competitor",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Turismo+",
+  "url": "https://play.google.com/store/apps/details?id=com.turismoplus.app&hl=en_US",
+  "type": "app",
+  "language": "es",
+  "topics": [
+   "general"
+  ],
+  "audience": "locals",
+  "what_it_has": "Map of nearby tours, places and coupons",
+  "good_for": "competitor",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "PNCR App",
+  "url": "https://apps.apple.com/ae/app/pncr/id6796536880",
+  "type": "app",
+  "language": "both",
+  "topics": [
+   "parks"
+  ],
+  "audience": "both",
+  "what_it_has": "National parks app with directions",
+  "good_for": "competitor",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Descubrí Costa Rica (Esencial CR, Cancillería, UCR)",
+  "url": "https://delfino.cr/2026/09/costa-rica-estrena-mapa-interactivo-para-explorar-su-territorio-patrimonio-y-biodiversidad",
+  "type": "app",
+  "language": "es",
+  "topics": [
+   "parks",
+   "waterfalls",
+   "culture"
+  ],
+  "audience": "both",
+  "what_it_has": "Free interactive map of parks, volcanoes, waterfalls, culture (URL is the launch news)",
+  "good_for": "competitor",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "@ticospotcr",
+  "url": "https://www.tiktok.com/@ticospotcr",
+  "type": "tiktok",
+  "language": "es",
+  "topics": [
+   "general",
+   "waterfalls",
+   "beaches"
+  ],
+  "audience": "locals",
+  "what_it_has": "Short videos of places to visit",
+  "good_for": "ideas",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "@viajandojuntos_cr",
+  "url": "https://www.tiktok.com/@viajandojuntos_cr",
+  "type": "tiktok",
+  "language": "es",
+  "topics": [
+   "waterfalls",
+   "general"
+  ],
+  "audience": "locals",
+  "what_it_has": "Couple/travel videos of places",
+  "good_for": "partnership",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "@viajando.cr",
+  "url": "https://www.tiktok.com/@viajando.cr",
+  "type": "tiktok",
+  "language": "es",
+  "topics": [
+   "beaches",
+   "general"
+  ],
+  "audience": "locals",
+  "what_it_has": "Videos of places",
+  "good_for": "ideas",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "@duoviajerocr",
+  "url": "https://www.tiktok.com/@duoviajerocr",
+  "type": "tiktok",
+  "language": "es",
+  "topics": [
+   "waterfalls",
+   "general"
+  ],
+  "audience": "locals",
+  "what_it_has": "Videos with directions and entry prices",
+  "good_for": "partnership",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "@viviendo.aventuras",
+  "url": "https://www.tiktok.com/@viviendo.aventuras",
+  "type": "tiktok",
+  "language": "es",
+  "topics": [
+   "general"
+  ],
+  "audience": "locals",
+  "what_it_has": "Outing videos",
+  "good_for": "ideas",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "@el_montanaro (Jean Montanaro)",
+  "url": "https://www.tiktok.com/@el_montanaro",
+  "type": "tiktok",
+  "language": "es",
+  "topics": [
+   "hot-springs",
+   "general"
+  ],
+  "audience": "locals",
+  "what_it_has": "Recommendations incl. hot springs; also on Instagram",
+  "good_for": "partnership",
+  "followers": "181.1K Instagram (HypeAuditor ranking)",
+  "verified": true
+ },
+ {
+  "name": "@conociendocr",
+  "url": "https://www.tiktok.com/@conociendocr",
+  "type": "tiktok",
+  "language": "es",
+  "topics": [
+   "hot-springs",
+   "general"
+  ],
+  "audience": "locals",
+  "what_it_has": "Places with current entry prices",
+  "good_for": "partnership",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "@diegocervanteshd",
+  "url": "https://www.tiktok.com/@diegocervanteshd",
+  "type": "tiktok",
+  "language": "es",
+  "topics": [
+   "camping"
+  ],
+  "audience": "locals",
+  "what_it_has": "Camping spots",
+  "good_for": "ideas",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Diego Bravo (@eldiegobravo)",
+  "url": "https://www.instagram.com/eldiegobravo/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "general"
+  ],
+  "audience": "locals",
+  "what_it_has": "Travel creator; profile seen via HypeAuditor ranking, not opened",
+  "good_for": "partnership",
+  "followers": "222.5K (HypeAuditor ranking)",
+  "verified": false
+ },
+ {
+  "name": "Descubre Costa Rica (@descubrecostarica)",
+  "url": "https://www.instagram.com/descubrecostarica/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "general",
+   "beaches",
+   "waterfalls"
+  ],
+  "audience": "locals",
+  "what_it_has": "Places to visit, family spots (also on TikTok); profile seen via HypeAuditor ranking, not opened",
+  "good_for": "partnership",
+  "followers": "351.8K (HypeAuditor ranking)",
+  "verified": false
+ },
+ {
+  "name": "Karo Céspedes (@karo_trips)",
+  "url": "https://www.instagram.com/karo_trips/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "general"
+  ],
+  "audience": "locals",
+  "what_it_has": "Travel and lifestyle creator; profile seen via HypeAuditor ranking, not opened",
+  "good_for": "partnership",
+  "followers": "288.7K (HypeAuditor ranking)",
+  "verified": true
+ },
+ {
+  "name": "Mauricio Ulate (@mauricioulate)",
+  "url": "https://www.instagram.com/mauricioulate/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "general"
+  ],
+  "audience": "locals",
+  "what_it_has": "Travel creator; profile seen via HypeAuditor ranking, not opened",
+  "good_for": "partnership",
+  "followers": "49K (HypeAuditor ranking)",
+  "verified": false
+ },
+ {
+  "name": "Chepetown (@chepetown)",
+  "url": "https://www.instagram.com/chepetown/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "general",
+   "culture"
+  ],
+  "audience": "locals",
+  "what_it_has": "Creator listed under travel; profile seen via HypeAuditor ranking, not opened",
+  "good_for": "partnership",
+  "followers": "224.2K (HypeAuditor ranking)",
+  "verified": false
+ },
+ {
+  "name": "Thomas Solís (@trekkingtom.cr)",
+  "url": "https://www.instagram.com/trekkingtom.cr/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "hiking"
+  ],
+  "audience": "locals",
+  "what_it_has": "Trekking creator; profile seen via HypeAuditor ranking, not opened",
+  "good_for": "partnership",
+  "followers": "42K (HypeAuditor ranking)",
+  "verified": false
+ },
+ {
+  "name": "Costa Rica Cool (@costaricacool)",
+  "url": "https://www.instagram.com/costaricacool/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "general"
+  ],
+  "audience": "locals",
+  "what_it_has": "Costa Rica places account; profile seen via HypeAuditor ranking, not opened",
+  "good_for": "partnership",
+  "followers": "131.1K (HypeAuditor ranking)",
+  "verified": false
+ },
+ {
+  "name": "Mario Ugalde (@mariougalde.cr)",
+  "url": "https://www.instagram.com/mariougalde.cr/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "general"
+  ],
+  "audience": "locals",
+  "what_it_has": "Travel creator; profile seen via HypeAuditor ranking, not opened",
+  "good_for": "partnership",
+  "followers": "323.7K (HypeAuditor ranking)",
+  "verified": false
+ },
+ {
+  "name": "La mochila de Kike (@lamochiladekike)",
+  "url": "https://www.instagram.com/lamochiladekike/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "general"
+  ],
+  "audience": "locals",
+  "what_it_has": "Travel creator; profile seen via HypeAuditor ranking, not opened",
+  "good_for": "partnership",
+  "followers": "356.5K (HypeAuditor ranking)",
+  "verified": false
+ },
+ {
+  "name": "Katherinne González (@katherinne.gonzalezcr)",
+  "url": "https://www.instagram.com/katherinne.gonzalezcr/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "general"
+  ],
+  "audience": "locals",
+  "what_it_has": "Travel creator; profile seen via HypeAuditor ranking, not opened",
+  "good_for": "partnership",
+  "followers": "187K (HypeAuditor ranking)",
+  "verified": false
+ },
+ {
+  "name": "Nati Araya (@natiarayacr)",
+  "url": "https://www.instagram.com/natiarayacr/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "general"
+  ],
+  "audience": "locals",
+  "what_it_has": "Travel and unusual lodging; profile seen via HypeAuditor ranking, not opened",
+  "good_for": "partnership",
+  "followers": "142.4K (HypeAuditor ranking)",
+  "verified": false
+ },
+ {
+  "name": "La Fiebre de Viajar (@lafiebredeviajar_cr)",
+  "url": "https://www.instagram.com/lafiebredeviajar_cr/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "general"
+  ],
+  "audience": "locals",
+  "what_it_has": "Travel account; profile seen via HypeAuditor ranking, not opened",
+  "good_for": "partnership",
+  "followers": "178.4K (HypeAuditor ranking)",
+  "verified": false
+ },
+ {
+  "name": "Lu Fernández (@flight.modes)",
+  "url": "https://www.instagram.com/flight.modes/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "general"
+  ],
+  "audience": "locals",
+  "what_it_has": "Travel tips and cheap destinations (also TikTok); profile seen via HypeAuditor ranking, not opened",
+  "good_for": "partnership",
+  "followers": "282.7K (HypeAuditor ranking)",
+  "verified": false
+ },
+ {
+  "name": "HypeAuditor - top travel Instagram Costa Rica",
+  "url": "https://influencers.hypeauditor.com/top-instagram-travel-costa-rica/",
+  "type": "directory",
+  "language": "en",
+  "topics": [
+   "general"
+  ],
+  "audience": "both",
+  "what_it_has": "Ranking of Costa Rica travel accounts with follower counts",
+  "good_for": "partnership",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Ticos a Pata (@ticosapata)",
+  "url": "https://www.instagram.com/ticosapata/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "hiking",
+   "camping"
+  ],
+  "audience": "locals",
+  "what_it_has": "Rural tourism hiking agency, Camino de Costa Rica",
+  "good_for": "partnership",
+  "followers": "12K",
+  "verified": true
+ },
+ {
+  "name": "Costa Rica viajes y cultura (@costarica_viajesycultura)",
+  "url": "https://www.instagram.com/costarica_viajesycultura/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "general",
+   "culture"
+  ],
+  "audience": "locals",
+  "what_it_has": "Travel and culture posts",
+  "good_for": "ideas",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Senderismo Costa Rica (@senderismocostarica)",
+  "url": "https://www.instagram.com/senderismocostarica/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "hiking"
+  ],
+  "audience": "locals",
+  "what_it_has": "Guided hikes, volcanoes, wildlife",
+  "good_for": "partnership",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Tico Paradise (@ticoparadisecr)",
+  "url": "https://www.instagram.com/ticoparadisecr/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "general"
+  ],
+  "audience": "locals",
+  "what_it_has": "Places posts",
+  "good_for": "ideas",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Figues (@figues.cr)",
+  "url": "https://www.instagram.com/figues.cr/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "general"
+  ],
+  "audience": "locals",
+  "what_it_has": "Places posts (seen in search only)",
+  "good_for": "ideas",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Catarata Juco (@refugiodevidasilvestrejuco)",
+  "url": "https://www.instagram.com/refugiodevidasilvestrejuco/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "waterfalls",
+   "hiking"
+  ],
+  "audience": "locals",
+  "what_it_has": "Waterfall reserve in Puriscal",
+  "good_for": "partnership",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Catarata Uvita (@cataratauvita)",
+  "url": "https://www.instagram.com/cataratauvita/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "waterfalls"
+  ],
+  "audience": "both",
+  "what_it_has": "Waterfall and butterfly garden",
+  "good_for": "partnership",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Cataratas Nauyaca (@nauyaca_waterfalls)",
+  "url": "https://www.instagram.com/nauyaca_waterfalls/",
+  "type": "instagram",
+  "language": "both",
+  "topics": [
+   "waterfalls"
+  ],
+  "audience": "both",
+  "what_it_has": "Official attraction account",
+  "good_for": "partnership",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "La Gruta Bohemia (@cataratas_lagrutabohemia)",
+  "url": "https://www.instagram.com/cataratas_lagrutabohemia/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "waterfalls",
+   "hiking"
+  ],
+  "audience": "locals",
+  "what_it_has": "Tourism centre with trails, El Empalme",
+  "good_for": "partnership",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Catarata El Santuario (@catarataelsantuario)",
+  "url": "https://www.instagram.com/catarataelsantuario/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "waterfalls"
+  ],
+  "audience": "locals",
+  "what_it_has": "Family farm waterfall, Upala",
+  "good_for": "partnership",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Tico Rides (@ticorides)",
+  "url": "https://www.instagram.com/ticorides/",
+  "type": "instagram",
+  "language": "both",
+  "topics": [
+   "general"
+  ],
+  "audience": "tourists",
+  "what_it_has": "Tours and transport",
+  "good_for": "partnership",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Travel Costa Rica (@travelcostarica_guia)",
+  "url": "https://www.instagram.com/travelcostarica_guia/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "general"
+  ],
+  "audience": "tourists",
+  "what_it_has": "Guide account",
+  "good_for": "ideas",
+  "followers": "4,612",
+  "verified": true
+ },
+ {
+  "name": "My Costa Rica (@mycostarica)",
+  "url": "https://www.instagram.com/mycostarica/",
+  "type": "instagram",
+  "language": "en",
+  "topics": [
+   "general"
+  ],
+  "audience": "tourists",
+  "what_it_has": "Itineraries from local experts",
+  "good_for": "ideas",
+  "followers": "25K",
+  "verified": true
+ },
+ {
+  "name": "Costa Rica Traveler (@costaricatraveler)",
+  "url": "https://www.instagram.com/costaricatraveler/",
+  "type": "instagram",
+  "language": "en",
+  "topics": [
+   "general"
+  ],
+  "audience": "tourists",
+  "what_it_has": "Travel account",
+  "good_for": "ideas",
+  "followers": "64K",
+  "verified": true
+ },
+ {
+  "name": "Traveling with a Local (@travelingwithalocal)",
+  "url": "https://www.instagram.com/travelingwithalocal/",
+  "type": "instagram",
+  "language": "en",
+  "topics": [
+   "general"
+  ],
+  "audience": "tourists",
+  "what_it_has": "Custom road-trip operator",
+  "good_for": "ideas",
+  "followers": "1,226",
+  "verified": true
+ },
+ {
+  "name": "Two Weeks in Costa Rica (@twoweeksincostarica)",
+  "url": "https://www.instagram.com/twoweeksincostarica/",
+  "type": "instagram",
+  "language": "en",
+  "topics": [
+   "general",
+   "waterfalls"
+  ],
+  "audience": "tourists",
+  "what_it_has": "Blog's Instagram",
+  "good_for": "ideas",
+  "followers": "2,576",
+  "verified": true
+ },
+ {
+  "name": "¿Cómo llegar? (@como.llegar)",
+  "url": "https://www.instagram.com/como.llegar/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "general"
+  ],
+  "audience": "locals",
+  "what_it_has": "Certified tour guide; how to get to places",
+  "good_for": "ideas",
+  "followers": "about 170",
+  "verified": true
+ },
+ {
+  "name": "Pet Friendly CR (@pet.friendly.cr)",
+  "url": "https://www.instagram.com/pet.friendly.cr/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "pets"
+  ],
+  "audience": "locals",
+  "what_it_has": "Pet-friendly places account",
+  "good_for": "partnership",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "The Walking Dog CR (@thewalkingdog.cr)",
+  "url": "https://www.instagram.com/thewalkingdog.cr/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "pets"
+  ],
+  "audience": "locals",
+  "what_it_has": "Dog walkers",
+  "good_for": "partnership",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Camping.cr (@campingcr)",
+  "url": "https://www.instagram.com/campingcr/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "camping"
+  ],
+  "audience": "locals",
+  "what_it_has": "Camping account",
+  "good_for": "ideas",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Bravo Travel Costa Rica (@bravotravelcr)",
+  "url": "https://www.instagram.com/bravotravelcr/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "general"
+  ],
+  "audience": "locals",
+  "what_it_has": "Travel company",
+  "good_for": "competitor",
+  "followers": "10K",
+  "verified": true
+ },
+ {
+  "name": "Orosi (@orosi.cr)",
+  "url": "https://www.instagram.com/orosi.cr/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "general"
+  ],
+  "audience": "locals",
+  "what_it_has": "Orosi places (linked from Recorriendo Costa Rica on Facebook)",
+  "good_for": "ideas",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Viajando con Uchi Vargas",
+  "url": "https://www.youtube.com/@desdemiojodepez",
+  "type": "youtube",
+  "language": "es",
+  "topics": [
+   "general",
+   "beaches"
+  ],
+  "audience": "locals",
+  "what_it_has": "Travel/food series incl. Costa Rica episodes",
+  "good_for": "ideas",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "De terminal a terminal",
+  "url": "https://www.youtube.com/@DTT92/videos",
+  "type": "youtube",
+  "language": "es",
+  "topics": [
+   "general"
+  ],
+  "audience": "locals",
+  "what_it_has": "Bus travel around Costa Rica",
+  "good_for": "facts",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Catarata Tesoro Escondido - TicoFAm (video)",
+  "url": "https://www.youtube.com/watch?v=DEO5l89MKFQ",
+  "type": "youtube",
+  "language": "es",
+  "topics": [
+   "waterfalls"
+  ],
+  "audience": "locals",
+  "what_it_has": "Waterfall visit video",
+  "good_for": "ideas",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "DONDE ACAMPAR en Costa Rica (video)",
+  "url": "https://www.youtube.com/watch?v=3gBiNfCnwjU",
+  "type": "youtube",
+  "language": "es",
+  "topics": [
+   "camping"
+  ],
+  "audience": "locals",
+  "what_it_has": "Camping spots video",
+  "good_for": "ideas",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Senderistas Pérez Zeledón",
+  "url": "https://www.facebook.com/SenderistasPZ/",
+  "type": "facebook",
+  "language": "es",
+  "topics": [
+   "hiking"
+  ],
+  "audience": "locals",
+  "what_it_has": "Group hikes and rural tourism",
+  "good_for": "partnership",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Caminatas los amigos de la montaña",
+  "url": "https://www.facebook.com/506mountain/",
+  "type": "facebook",
+  "language": "es",
+  "topics": [
+   "hiking"
+  ],
+  "audience": "locals",
+  "what_it_has": "Guided group hikes, all levels",
+  "good_for": "partnership",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Caminantes Costa Rica",
+  "url": "https://www.facebook.com/p/Caminantes-COSTA-RICA-100068520159045/",
+  "type": "facebook",
+  "language": "es",
+  "topics": [
+   "hiking"
+  ],
+  "audience": "locals",
+  "what_it_has": "Hiking community",
+  "good_for": "partnership",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Senderismo Cartago CR",
+  "url": "https://www.facebook.com/senderismocartago/",
+  "type": "facebook",
+  "language": "es",
+  "topics": [
+   "hiking"
+  ],
+  "audience": "locals",
+  "what_it_has": "Hikes in Cartago",
+  "good_for": "partnership",
+  "followers": "more than 9,000",
+  "verified": true
+ },
+ {
+  "name": "Caminantes Acseri",
+  "url": "https://www.facebook.com/Caminantes.acseri/",
+  "type": "facebook",
+  "language": "es",
+  "topics": [
+   "hiking"
+  ],
+  "audience": "locals",
+  "what_it_has": "Mountain routes with guides, Aserrí",
+  "good_for": "partnership",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Senderismo La Montaña Mística",
+  "url": "https://www.facebook.com/p/Senderismo-La-Monta%C3%B1a-M%C3%ADstica--100063912821026/",
+  "type": "facebook",
+  "language": "es",
+  "topics": [
+   "hiking"
+  ],
+  "audience": "locals",
+  "what_it_has": "Nicoya hiking group",
+  "good_for": "partnership",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Hiking Orosi",
+  "url": "https://www.facebook.com/people/Hiking-Orosi/100063780955747/",
+  "type": "facebook",
+  "language": "es",
+  "topics": [
+   "hiking"
+  ],
+  "audience": "locals",
+  "what_it_has": "Guided hikes",
+  "good_for": "partnership",
+  "followers": "more than 22,000 likes",
+  "verified": true
+ },
+ {
+  "name": "Ticotrail",
+  "url": "https://www.facebook.com/Ticotrail/",
+  "type": "facebook",
+  "language": "es",
+  "topics": [
+   "hiking",
+   "camping"
+  ],
+  "audience": "locals",
+  "what_it_has": "Weekend hikes, tours, camping",
+  "good_for": "partnership",
+  "followers": "about 3,838 likes",
+  "verified": true
+ },
+ {
+  "name": "Ticos A Pata",
+  "url": "https://www.facebook.com/TicosApata/",
+  "type": "facebook",
+  "language": "es",
+  "topics": [
+   "hiking",
+   "camping"
+  ],
+  "audience": "locals",
+  "what_it_has": "Tours, hikes, camping (Heredia)",
+  "good_for": "partnership",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Lugares Pet Friendly Costa Rica",
+  "url": "https://www.facebook.com/LugaresPetFriendlyCR/",
+  "type": "facebook",
+  "language": "es",
+  "topics": [
+   "pets"
+  ],
+  "audience": "locals",
+  "what_it_has": "Pet-friendly places",
+  "good_for": "partnership",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Acampando en Costa Rica",
+  "url": "https://www.facebook.com/acampandoencostarica/",
+  "type": "facebook",
+  "language": "es",
+  "topics": [
+   "camping"
+  ],
+  "audience": "locals",
+  "what_it_has": "Camping community",
+  "good_for": "ideas",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Camping Costa Rica (Odyseoutdoor)",
+  "url": "https://www.facebook.com/odyseoutdoor/",
+  "type": "facebook",
+  "language": "es",
+  "topics": [
+   "camping"
+  ],
+  "audience": "locals",
+  "what_it_has": "Camping account",
+  "good_for": "ideas",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Asociación de Ciclismo de Montaña CR",
+  "url": "https://www.facebook.com/ancmtb",
+  "type": "facebook",
+  "language": "es",
+  "topics": [
+   "biking",
+   "events"
+  ],
+  "audience": "locals",
+  "what_it_has": "National MTB championship calendar",
+  "good_for": "facts",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "PuroMTB",
+  "url": "https://www.facebook.com/puromtb/",
+  "type": "facebook",
+  "language": "es",
+  "topics": [
+   "biking"
+  ],
+  "audience": "locals",
+  "what_it_has": "Bike shop and community",
+  "good_for": "partnership",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Pericos MTB",
+  "url": "https://www.facebook.com/pericosmtb/",
+  "type": "facebook",
+  "language": "es",
+  "topics": [
+   "biking"
+  ],
+  "audience": "locals",
+  "what_it_has": "MTB club and shop",
+  "good_for": "partnership",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "La Ruta de los Conquistadores",
+  "url": "https://www.facebook.com/RaceLaRuta/",
+  "type": "facebook",
+  "language": "es",
+  "topics": [
+   "biking",
+   "events"
+  ],
+  "audience": "locals",
+  "what_it_has": "MTB stage race",
+  "good_for": "facts",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "La Ruta del Quetzal Monchobikers",
+  "url": "https://www.facebook.com/larutadelquetzal/",
+  "type": "facebook",
+  "language": "es",
+  "topics": [
+   "biking",
+   "events"
+  ],
+  "audience": "locals",
+  "what_it_has": "Charity MTB event, San Ramón",
+  "good_for": "facts",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Coyote Trail & MTB",
+  "url": "https://www.facebook.com/people/Coyote-Trail-MTB/61556393048682/",
+  "type": "facebook",
+  "language": "es",
+  "topics": [
+   "biking"
+  ],
+  "audience": "locals",
+  "what_it_has": "Trail and MTB venue, Alajuela",
+  "good_for": "ideas",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Cacique en Costa Rica",
+  "url": "https://www.facebook.com/profile.php?id=100064049384671",
+  "type": "facebook",
+  "language": "es",
+  "topics": [
+   "pets"
+  ],
+  "audience": "locals",
+  "what_it_has": "Dog travel tips (e.g. ferry rules)",
+  "good_for": "ideas",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Federación/organizer site mtbcostarica.org",
+  "url": "https://mtbcostarica.org",
+  "type": "directory",
+  "language": "es",
+  "topics": [
+   "biking",
+   "events"
+  ],
+  "audience": "locals",
+  "what_it_has": "MTB race registration (mentioned in search text, not opened)",
+  "good_for": "facts",
+  "followers": null,
+  "verified": false
+ },
+ {
+  "name": "Cruz Roja Costarricense",
+  "url": "https://cruzroja.or.cr/",
+  "type": "official",
+  "language": "es",
+  "topics": [
+   "safety",
+   "beaches"
+  ],
+  "audience": "both",
+  "what_it_has": "Water-accident prevention, lifeguard posts, news",
+  "good_for": "facts",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Cruz Roja Costarricense (Facebook)",
+  "url": "https://www.facebook.com/cruzrojacostarricense/",
+  "type": "facebook",
+  "language": "es",
+  "topics": [
+   "safety",
+   "beaches"
+  ],
+  "audience": "locals",
+  "what_it_has": "Alerts and incident updates",
+  "good_for": "facts",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Cruz Roja - Búsqueda y Rescate Acuático",
+  "url": "https://www.facebook.com/ubracr/",
+  "type": "facebook",
+  "language": "es",
+  "topics": [
+   "safety",
+   "beaches"
+  ],
+  "audience": "locals",
+  "what_it_has": "Volunteer water rescue unit",
+  "good_for": "facts",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Perro Aventurero (@perro_aventurero_cr)",
+  "url": "https://www.instagram.com/perro_aventurero_cr/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "pets",
+   "hiking"
+  ],
+  "audience": "locals",
+  "what_it_has": "Dog hikes and pet-friendly tourism",
+  "good_for": "partnership",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Lugares Pet friendly CR (@lugarespetfriendly_cr)",
+  "url": "https://www.instagram.com/lugarespetfriendly_cr/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "pets"
+  ],
+  "audience": "locals",
+  "what_it_has": "Pet-friendly places guide",
+  "good_for": "partnership",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Cosas de Perros CR (@cosasdeperroscr)",
+  "url": "https://www.instagram.com/cosasdeperroscr/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "pets"
+  ],
+  "audience": "locals",
+  "what_it_has": "Dog-friendly walks and places",
+  "good_for": "partnership",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Mascota Feliz (@mascotafelizcr)",
+  "url": "https://www.instagram.com/mascotafelizcr/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "pets"
+  ],
+  "audience": "locals",
+  "what_it_has": "Pet account (not opened)",
+  "good_for": "ideas",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Pet Lounge Costa Rica (@petloungecr)",
+  "url": "https://www.instagram.com/petloungecr/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "pets"
+  ],
+  "audience": "locals",
+  "what_it_has": "Pet transport and boarding",
+  "good_for": "ideas",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "APata! Dog Walker (@apata.cr)",
+  "url": "https://www.instagram.com/apata.cr/",
+  "type": "instagram",
+  "language": "es",
+  "topics": [
+   "pets"
+  ],
+  "audience": "locals",
+  "what_it_has": "Dog walker",
+  "good_for": "ideas",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Perezeando (open-source map)",
+  "url": "https://github.com/Perezeando/Perezeando-Map",
+  "type": "app",
+  "language": "both",
+  "topics": [
+   "general",
+   "waterfalls",
+   "beaches",
+   "parks"
+  ],
+  "audience": "both",
+  "what_it_has": "835-place offline-capable map of Costa Rica, ES/EN, MIT code",
+  "good_for": "competitor",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Influye - marketplace de creadores CR",
+  "url": "https://influyecr.com/",
+  "type": "directory",
+  "language": "es",
+  "topics": [
+   "general",
+   "pets"
+  ],
+  "audience": "locals",
+  "what_it_has": "Ticos creators with rate cards; profiles shown on home page are marked fictitious examples",
+  "good_for": "partnership",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Ticoturismo",
+  "url": "https://ticoturismo.com/anunciarse/",
+  "type": "operator-directory",
+  "language": "es",
+  "topics": [
+   "general"
+  ],
+  "audience": "both",
+  "what_it_has": "Directory of hotels, activities, glamping; paid annual listings (price on request)",
+  "good_for": "competitor",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "Go Visit Costa Rica",
+  "url": "https://www.govisitcostarica.com/advertise/advertise_featured.asp",
+  "type": "operator-directory",
+  "language": "en",
+  "topics": [
+   "general"
+  ],
+  "audience": "tourists",
+  "what_it_has": "Directory with paid featured listings",
+  "good_for": "competitor",
+  "followers": null,
+  "verified": true
+ },
+ {
+  "name": "The Tico Times - advertise",
+  "url": "https://ticotimes.net/advertise-with-us",
+  "type": "press",
+  "language": "en",
+  "topics": [
+   "general"
+  ],
+  "audience": "tourists",
+  "what_it_has": "Sponsored articles/advertorials; price on request",
+  "good_for": "competitor",
+  "followers": null,
+  "verified": true
+ }
+]

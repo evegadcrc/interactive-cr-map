@@ -1,0 +1,2147 @@
+[
+  {
+    "id": "rio-pacuare",
+    "country": "cr",
+    "name": "Río Pacuare",
+    "name_en": null,
+    "province": "Cartago",
+    "area": "Turrialba y Siquirres",
+    "lat": 9.95,
+    "lon": -83.55,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "rivers"
+    ],
+    "subcategories": [
+      {
+        "id": "rafting",
+        "source": {
+          "name": "Visit Costa Rica, rafting",
+          "url": "https://www.visitcostarica.com/things-to-do/adventure/rafting",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Río de rafting con rápidos de clase III y IV. En setiembre y octubre el caudal es más alto y a veces se cancelan los viajes.",
+    "text_en": "A rafting river with class III and IV rapids. Water is highest in September and October, and trips are sometimes cancelled.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "Pacuare Lodge",
+        "url": "https://www.pacuarelodge.com/rafting/",
+        "published": "2025-11-13",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "yes",
+        "source": {
+          "name": "Vamos Rent-A-Car",
+          "url": "https://vamosrentacar.com/blog/rio-pacuare-white-wate-rafting/",
+          "published": "2026-11-13",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "strong-currents": {
+        "value": "yes",
+        "source": {
+          "name": "Visit Costa Rica, rafting",
+          "url": "https://www.visitcostarica.com/things-to-do/adventure/rafting",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "Viaje de un día: entre $95 y $120 por persona, según esta fuente.",
+      "en": "One-day trip: $95 to $120 per person, according to this source.",
+      "source": {
+        "name": "Vamos Rent-A-Car",
+        "url": "https://vamosrentacar.com/blog/rio-pacuare-white-wate-rafting/",
+        "published": "2026-11-13",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Visit Costa Rica, rafting",
+        "url": "https://www.visitcostarica.com/things-to-do/adventure/rafting",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Pacuare Lodge",
+        "url": "https://www.pacuarelodge.com/rafting/",
+        "published": "2025-11-13",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Vamos Rent-A-Car",
+        "url": "https://vamosrentacar.com/blog/rio-pacuare-white-wate-rafting/",
+        "published": "2026-11-13",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "rio-sarapiqui",
+    "country": "cr",
+    "name": "Río Sarapiquí",
+    "name_en": null,
+    "province": "Heredia",
+    "area": "La Virgen de Sarapiquí",
+    "lat": 10.4,
+    "lon": -84.13,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "rivers"
+    ],
+    "subcategories": [
+      {
+        "id": "rafting",
+        "source": {
+          "name": "Visit Costa Rica, rafting",
+          "url": "https://www.visitcostarica.com/things-to-do/adventure/rafting",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Río para hacer rafting, con tramos de clase II y III y un sector más suave en Chilamate. Es un río con corriente: en 2015 una turista murió haciendo rafting.",
+    "text_en": "A rafting river with class II and III stretches and a gentler section at Chilamate. It has real current: a tourist died rafting there in 2015.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "Visit Costa Rica, rafting",
+        "url": "https://www.visitcostarica.com/things-to-do/adventure/rafting",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "yes",
+        "source": {
+          "name": "The Tico Times",
+          "url": "https://ticotimes.net/2015/01/30/us-tourist-drowns-in-costa-rica-rafting-trip",
+          "published": "2015-01-30",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Visit Costa Rica, rafting",
+        "url": "https://www.visitcostarica.com/things-to-do/adventure/rafting",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "The Tico Times",
+        "url": "https://ticotimes.net/2015/01/30/us-tourist-drowns-in-costa-rica-rafting-trip",
+        "published": "2015-01-30",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "cano-negro",
+    "country": "cr",
+    "name": "Caño Negro",
+    "name_en": null,
+    "province": "Alajuela",
+    "area": "Los Chiles",
+    "lat": 10.89067,
+    "lon": -84.78596,
+    "coord_quality": "osm",
+    "coord_ref": "way/194526001",
+    "categories": [
+      "rivers",
+      "parks"
+    ],
+    "subcategories": [
+      {
+        "id": "kayaking",
+        "source": {
+          "name": "ICT, guía de Caño Negro",
+          "url": "https://ict.go.cr/flipbook/guias/flip-en/MINIGUIA_CANO_NEGRO/files/basic-html/page6.html",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "wildlife",
+        "source": {
+          "name": "Visit Costa Rica, Caño Negro",
+          "url": "https://visitcostarica.com/where-to-go/protected-areas/cano-negro-wildlife-refuge",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Humedal protegido con lagunas, aves y caimanes, que se recorre en bote o canoa según la época. El camino de acceso es de lastre.",
+    "text_en": "A protected wetland with lagoons, birds and caimans, explored by boat or canoe depending on the season. The access road is gravel.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "ICT, guía Llanuras del Norte",
+        "url": "https://www.ict.go.cr/flipbook/guias/flip-en/GUIA_LLANURAS_DEL_NORTE/files/basic-html/page38.html",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "not-allowed",
+      "source": {
+        "name": "La Voz de Guanacaste",
+        "url": "https://vozdeguanacaste.com/en/what-are-the-risks-if-you-take-your-pet-to-a-protected-beach/",
+        "published": "2021-11-11",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "no",
+        "source": {
+          "name": "ICT, guía de Caño Negro",
+          "url": "https://ict.go.cr/flipbook/guias/flip-en/MINIGUIA_CANO_NEGRO/files/basic-html/page6.html",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "Nacionales: ¢800 adultos, ¢500 niños. Extranjeros: $5.",
+      "en": "Nationals: ¢800 adults, ¢500 children. Foreigners: $5.",
+      "source": {
+        "name": "ICT, guía Llanuras del Norte",
+        "url": "https://www.ict.go.cr/flipbook/guias/flip-en/GUIA_LLANURAS_DEL_NORTE/files/basic-html/page38.html",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Todos los días de 8:00 a.m. a 4:00 p.m.",
+      "en": "Daily 8:00 a.m. to 4:00 p.m.",
+      "source": {
+        "name": "Visit Costa Rica, Caño Negro",
+        "url": "https://visitcostarica.com/where-to-go/protected-areas/cano-negro-wildlife-refuge",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": "https://visitcostarica.com/where-to-go/protected-areas/cano-negro-wildlife-refuge",
+    "videos": [],
+    "links": [
+      {
+        "name": "Visit Costa Rica, Caño Negro",
+        "url": "https://visitcostarica.com/where-to-go/protected-areas/cano-negro-wildlife-refuge",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "ICT, guía Llanuras del Norte",
+        "url": "https://www.ict.go.cr/flipbook/guias/flip-en/GUIA_LLANURAS_DEL_NORTE/files/basic-html/page38.html",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "ICT, guía de Caño Negro",
+        "url": "https://ict.go.cr/flipbook/guias/flip-en/MINIGUIA_CANO_NEGRO/files/basic-html/page6.html",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "lago-arenal",
+    "country": "cr",
+    "name": "Lago Arenal",
+    "name_en": null,
+    "province": "Guanacaste",
+    "area": "Nuevo Arenal y Tilarán",
+    "lat": 10.49206,
+    "lon": -84.85856,
+    "coord_quality": "osm",
+    "coord_ref": "relation/75917",
+    "categories": [
+      "rivers"
+    ],
+    "subcategories": [
+      {
+        "id": "kayaking",
+        "source": {
+          "name": "Wikipedia, Lake Arenal",
+          "url": "https://en.wikipedia.org/wiki/Lake_Arenal",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "El lago más grande del país, con vientos fuertes de noviembre a abril para windsurf. El viento y el oleaje pueden alejarle de la orilla.",
+    "text_en": "The largest lake in the country, with strong winds from November to April for windsurfing. Wind and waves can carry you far from shore.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Wikipedia, Lake Arenal",
+        "url": "https://en.wikipedia.org/wiki/Lake_Arenal",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "The Tico Times",
+        "url": "https://ticotimes.net/2014/01/08/swept-away-in-lake-arenal",
+        "published": "2014-01-08",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "humedal-terraba-sierpe",
+    "country": "cr",
+    "name": "Humedal Térraba-Sierpe",
+    "name_en": null,
+    "province": "Puntarenas",
+    "area": "Sierpe de Osa",
+    "lat": 8.85983,
+    "lon": -83.47148,
+    "coord_quality": "osm",
+    "coord_ref": "way/279280836",
+    "categories": [
+      "rivers"
+    ],
+    "subcategories": [],
+    "text_es": "Manglares que se recorren en bote desde Sierpe, ruta hacia Bahía Drake. La boca del río puede tener olas grandes y ahí han volcado lanchas.",
+    "text_en": "Mangroves explored by boat from Sierpe, the route to Drake Bay. The river mouth can have large waves and boats have capsized there.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "yes",
+        "source": {
+          "name": "Teletica",
+          "url": "https://www.teletica.com/sucesos/video-vuelco-de-lancha-con-turistas-dejo-una-persona-grave-en-sierpe_396650",
+          "published": "2025-11-06",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "The Tico Times",
+        "url": "https://ticotimes.net/2026/08/15/sierpe-to-drake-bay-water-taxi",
+        "published": "2026-08-15",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Teletica",
+        "url": "https://www.teletica.com/sucesos/video-vuelco-de-lancha-con-turistas-dejo-una-persona-grave-en-sierpe_396650",
+        "published": "2025-11-06",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "playa-tamarindo",
+    "country": "cr",
+    "name": "Playa Tamarindo",
+    "name_en": null,
+    "province": "Guanacaste",
+    "area": "Tamarindo",
+    "lat": 10.30094,
+    "lon": -85.84384,
+    "coord_quality": "osm",
+    "coord_ref": "relation/6905151",
+    "categories": [
+      "beaches",
+      "pets"
+    ],
+    "subcategories": [
+      {
+        "id": "surfing",
+        "source": {
+          "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+          "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+          "published": "2018",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "dog-beach",
+        "source": {
+          "name": "El Diario de Chichi",
+          "url": "https://eldiariodechichi.com/costa-rica-tips-de-viaje-pet-friendly/",
+          "published": "2022-03-23",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Playa de surf junto a un pueblo turístico. Hay corrientes fuertes, sobre todo con marea baja cerca del estero, donde además hay cocodrilos.",
+    "text_en": "A surf beach beside a resort town. Currents are strong, especially at low tide near the estuary, where there are also crocodiles.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "welcome",
+      "source": {
+        "name": "El Diario de Chichi",
+        "url": "https://eldiariodechichi.com/costa-rica-tips-de-viaje-pet-friendly/",
+        "published": "2022-03-23",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "yes",
+        "source": {
+          "name": "The Tico Times",
+          "url": "https://ticotimes.net/travel/2015/10/tamarindo-lifeguard-program-saves-lives-despite-lack-of-funding/",
+          "published": "2015-10-16",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+        "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+        "published": "2018",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "The Tico Times",
+        "url": "https://ticotimes.net/travel/2015/10/tamarindo-lifeguard-program-saves-lives-despite-lack-of-funding/",
+        "published": "2015-10-16",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Teletica",
+        "url": "https://www.teletica.com/amp/sucesos/extranjero-de-55-anos-aparece-ahogado-en-playa-tamarindo_407362",
+        "published": "2026-04-22",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "playa-conchal",
+    "country": "cr",
+    "name": "Playa Conchal",
+    "name_en": null,
+    "province": "Guanacaste",
+    "area": "Brasilito",
+    "lat": 10.4015,
+    "lon": -85.8077,
+    "coord_quality": "osm",
+    "coord_ref": "way/90454583",
+    "categories": [
+      "beaches"
+    ],
+    "subcategories": [
+      {
+        "id": "snorkeling",
+        "source": {
+          "name": "Teletica",
+          "url": "https://www.teletica.com/nacional/asi-se-formo-playa-conchal-el-tesoro-de-guanacaste-donde-la-arena-es-de-conchas_414030",
+          "published": "2026-07-23",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Playa de arena formada por conchas trituradas y agua clara. El acceso público es por playa Brasilito, desde donde se camina unos diez minutos.",
+    "text_en": "A beach made of crushed shells with clear water. Public access is through Brasilito beach, followed by a walk of about ten minutes.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "Teletica",
+        "url": "https://www.teletica.com/nacional/asi-se-formo-playa-conchal-el-tesoro-de-guanacaste-donde-la-arena-es-de-conchas_414030",
+        "published": "2026-07-23",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Teletica",
+        "url": "https://www.teletica.com/nacional/asi-se-formo-playa-conchal-el-tesoro-de-guanacaste-donde-la-arena-es-de-conchas_414030",
+        "published": "2026-07-23",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "ICT, guía Guanacaste Sur",
+        "url": "https://ict.go.cr/flipbook/guias/flip-en/GUIA_GUANACASTE_SUR/files/basic-html/page29.html",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "playa-grande",
+    "country": "cr",
+    "name": "Playa Grande",
+    "name_en": null,
+    "province": "Guanacaste",
+    "area": "Matapalo de Santa Cruz",
+    "lat": 10.32736,
+    "lon": -85.84856,
+    "coord_quality": "osm",
+    "coord_ref": "relation/6905150",
+    "categories": [
+      "beaches",
+      "parks"
+    ],
+    "subcategories": [
+      {
+        "id": "surfing",
+        "source": {
+          "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+          "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+          "published": "2018",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "turtle-nesting",
+        "source": {
+          "name": "Visit Costa Rica, Las Baulas",
+          "url": "https://visitcostarica.com/blog/discover-las-baulas-marine-national-park",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "wildlife",
+        "source": {
+          "name": "Visit Costa Rica, Las Baulas",
+          "url": "https://visitcostarica.com/blog/discover-las-baulas-marine-national-park",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Playa de surf del Parque Las Baulas, donde anida la tortuga baula. Está entre las más peligrosas de la zona por sus corrientes de resaca.",
+    "text_en": "A surf beach in Las Baulas park, where leatherback turtles nest. It is among the most dangerous in the area because of rip currents.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "not-allowed",
+      "source": {
+        "name": "La Voz de Guanacaste",
+        "url": "https://vozdeguanacaste.com/en/what-are-the-risks-if-you-take-your-pet-to-a-protected-beach/",
+        "published": "2021-11-11",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "yes",
+        "source": {
+          "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+          "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+          "published": "2018",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "Parque Las Baulas: ¢1600 nacionales, $12 extranjeros.",
+      "en": "Las Baulas park: ¢1600 nationals, $12 foreigners.",
+      "source": {
+        "name": "Visit Costa Rica, Las Baulas",
+        "url": "https://visitcostarica.com/blog/discover-las-baulas-marine-national-park",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Parque de 6:00 a.m. a 6:00 p.m.; en época de anidación (octubre a febrero) las playas cierran a las 5:00 p.m.",
+      "en": "Park 6:00 a.m. to 6:00 p.m.; during nesting season (October to February) beaches close at 5:00 p.m.",
+      "source": {
+        "name": "Visit Costa Rica, Las Baulas",
+        "url": "https://visitcostarica.com/blog/discover-las-baulas-marine-national-park",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Visit Costa Rica, Las Baulas",
+        "url": "https://visitcostarica.com/blog/discover-las-baulas-marine-national-park",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+        "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+        "published": "2018",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "La Voz de Guanacaste",
+        "url": "https://vozdeguanacaste.com/en/what-are-the-risks-if-you-take-your-pet-to-a-protected-beach/",
+        "published": "2021-11-11",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "playas-del-coco",
+    "country": "cr",
+    "name": "Playas del Coco",
+    "name_en": null,
+    "province": "Guanacaste",
+    "area": "El Coco",
+    "lat": 10.55787,
+    "lon": -85.69864,
+    "coord_quality": "osm",
+    "coord_ref": "way/104449687",
+    "categories": [
+      "beaches"
+    ],
+    "subcategories": [
+      {
+        "id": "diving",
+        "source": {
+          "name": "ICT, guía Guanacaste Sur",
+          "url": "https://ict.go.cr/flipbook/guias/flip-en/GUIA_GUANACASTE_SUR/files/basic-html/page59.html",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Pueblo costero y base para bucear, también para principiantes. Con oleaje de moderado a fuerte se pueden formar corrientes de resaca.",
+    "text_en": "A coastal town and diving base, including for beginners. Rip currents can form when the swell is moderate to strong.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "yes",
+        "source": {
+          "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+          "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+          "published": "2018",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "ICT, guía Guanacaste Sur",
+        "url": "https://ict.go.cr/flipbook/guias/flip-en/GUIA_GUANACASTE_SUR/files/basic-html/page59.html",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+        "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+        "published": "2018",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "playa-guiones",
+    "country": "cr",
+    "name": "Playa Guiones",
+    "name_en": null,
+    "province": "Guanacaste",
+    "area": "Nosara",
+    "lat": 9.92816,
+    "lon": -85.66823,
+    "coord_quality": "osm",
+    "coord_ref": "way/468979654",
+    "categories": [
+      "beaches"
+    ],
+    "subcategories": [
+      {
+        "id": "surfing",
+        "source": {
+          "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+          "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+          "published": "2018",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Playa larga y abierta, popular para surf. Es de las más peligrosas de la zona: corrientes de resaca frecuentes y rocas que no siempre se ven.",
+    "text_en": "A long open beach popular for surfing. It is among the most dangerous in the area, with frequent rip currents and rocks you may not see.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "not-allowed",
+      "source": {
+        "name": "La Voz de Guanacaste",
+        "url": "https://vozdeguanacaste.com/en/what-are-the-risks-if-you-take-your-pet-to-a-protected-beach/",
+        "published": "2021-11-11",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "yes",
+        "source": {
+          "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+          "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+          "published": "2018",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+        "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+        "published": "2018",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "La Voz de Guanacaste",
+        "url": "https://vozdeguanacaste.com/en/what-are-the-risks-if-you-take-your-pet-to-a-protected-beach/",
+        "published": "2021-11-11",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "playa-ostional",
+    "country": "cr",
+    "name": "Playa Ostional",
+    "name_en": null,
+    "province": "Guanacaste",
+    "area": "Ostional",
+    "lat": 10.00193,
+    "lon": -85.71037,
+    "coord_quality": "osm",
+    "coord_ref": "way/430734091",
+    "categories": [
+      "beaches",
+      "parks"
+    ],
+    "subcategories": [
+      {
+        "id": "turtle-nesting",
+        "source": {
+          "name": "The Tico Times",
+          "url": "https://ticotimes.net/2026/11/30/ostional-new-arribada-certified-guide-required",
+          "published": "2026-11-30",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "surfing",
+        "source": {
+          "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+          "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+          "published": "2018",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "wildlife",
+        "source": {
+          "name": "The Tico Times",
+          "url": "https://ticotimes.net/2026/11/30/ostional-new-arribada-certified-guide-required",
+          "published": "2026-11-30",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Refugio con arribadas de tortuga lora, para las que se requiere guía certificado. El mar es muy peligroso, con corrientes y rocas sumergidas.",
+    "text_en": "A refuge with mass olive ridley arrivals, where a certified guide is required to see them. The sea is very dangerous, with rips and submerged rocks.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "not-allowed",
+      "source": {
+        "name": "La Voz de Guanacaste",
+        "url": "https://vozdeguanacaste.com/en/what-are-the-risks-if-you-take-your-pet-to-a-protected-beach/",
+        "published": "2021-11-11",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "yes",
+        "source": {
+          "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+          "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+          "published": "2018",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "strong-currents": {
+        "value": "yes",
+        "source": {
+          "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+          "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+          "published": "2018",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "yes",
+        "source": {
+          "name": "The Tico Times",
+          "url": "https://ticotimes.net/2026/11/30/ostional-new-arribada-certified-guide-required",
+          "published": "2026-11-30",
+          "checked_on": "2026-12-23"
+        }
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "The Tico Times",
+        "url": "https://ticotimes.net/2026/11/30/ostional-new-arribada-certified-guide-required",
+        "published": "2026-11-30",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+        "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+        "published": "2018",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "La Voz de Guanacaste",
+        "url": "https://vozdeguanacaste.com/en/what-are-the-risks-if-you-take-your-pet-to-a-protected-beach/",
+        "published": "2021-11-11",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "playa-samara",
+    "country": "cr",
+    "name": "Playa Sámara",
+    "name_en": null,
+    "province": "Guanacaste",
+    "area": "Sámara",
+    "lat": 9.87359,
+    "lon": -85.5205,
+    "coord_quality": "osm",
+    "coord_ref": "way/54645026",
+    "categories": [
+      "beaches"
+    ],
+    "subcategories": [
+      {
+        "id": "calm-water",
+        "source": {
+          "name": "Two Weeks in Costa Rica, Sámara",
+          "url": "https://www.twoweeksincostarica.com/samara/",
+          "published": "2025-10-06",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Bahía con arrecife y agua relativamente tranquila, buena para ir con niños. Con oleaje fuerte puede formarse una gran corriente mar adentro.",
+    "text_en": "A bay with a reef and fairly calm water, good with children. In heavy swell a large current can form and pull out to sea.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "Two Weeks in Costa Rica, Sámara",
+        "url": "https://www.twoweeksincostarica.com/samara/",
+        "published": "2025-10-06",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "no",
+        "source": {
+          "name": "Two Weeks in Costa Rica, Sámara",
+          "url": "https://www.twoweeksincostarica.com/samara/",
+          "published": "2025-10-06",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Two Weeks in Costa Rica, Sámara",
+        "url": "https://www.twoweeksincostarica.com/samara/",
+        "published": "2025-10-06",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+        "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+        "published": "2018",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "playa-santa-teresa",
+    "country": "cr",
+    "name": "Playa Santa Teresa",
+    "name_en": null,
+    "province": "Puntarenas",
+    "area": "Santa Teresa de Cóbano",
+    "lat": 9.64381,
+    "lon": -85.17158,
+    "coord_quality": "osm",
+    "coord_ref": "way/503227829",
+    "categories": [
+      "beaches"
+    ],
+    "subcategories": [
+      {
+        "id": "surfing",
+        "source": {
+          "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+          "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+          "published": "2018",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Playa amplia y abierta, de arena clara y surf, con rocas. El peligro por corrientes de resaca es alto: tenga mucho cuidado al bañarse.",
+    "text_en": "A wide open surf beach with pale sand and rocks. The rip current danger is high, so take great care if you swim.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "yes",
+        "source": {
+          "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+          "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+          "published": "2018",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "strong-currents": {
+        "value": "yes",
+        "source": {
+          "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+          "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+          "published": "2018",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+        "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+        "published": "2018",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "isla-tortuga",
+    "country": "cr",
+    "name": "Isla Tortuga",
+    "name_en": null,
+    "province": "Puntarenas",
+    "area": "Golfo de Nicoya",
+    "lat": 9.77323,
+    "lon": -84.89545,
+    "coord_quality": "osm",
+    "coord_ref": "way/105827908",
+    "categories": [
+      "beaches"
+    ],
+    "subcategories": [
+      {
+        "id": "snorkeling",
+        "source": {
+          "name": "Visit Costa Rica, Isla Tortuga",
+          "url": "https://visitcostarica.com/en/costa-rica/blog/relax-isla-tortuga",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Islas de arena blanca y agua turquesa en el golfo de Nicoya. Solo se llega en bote y se visitan por el día, sin hospedaje.",
+    "text_en": "White sand and turquoise water islands in the Gulf of Nicoya. They are reached only by boat, for day visits with no lodging.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": {
+      "es": "Solo visitas de un día: salidas 7:30 a.m., regreso 4:00 p.m.",
+      "en": "Day visits only: departures 7:30 a.m., return 4:00 p.m.",
+      "source": {
+        "name": "Visit Costa Rica, Isla Tortuga",
+        "url": "https://visitcostarica.com/en/costa-rica/blog/relax-isla-tortuga",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Visit Costa Rica, Isla Tortuga",
+        "url": "https://visitcostarica.com/en/costa-rica/blog/relax-isla-tortuga",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+        "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+        "published": "2018",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "playa-jaco",
+    "country": "cr",
+    "name": "Playa Jacó",
+    "name_en": null,
+    "province": "Puntarenas",
+    "area": "Jacó",
+    "lat": 9.61,
+    "lon": -84.63128,
+    "coord_quality": "osm",
+    "coord_ref": "relation/14467835",
+    "categories": [
+      "beaches"
+    ],
+    "subcategories": [
+      {
+        "id": "surfing",
+        "source": {
+          "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+          "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+          "published": "2018",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Playa de ciudad con surf y todos los servicios. El peligro por corrientes de resaca es alto; nade cerca del puesto de guardavidas municipales.",
+    "text_en": "A town beach with surfing and full services. Rip current danger is high, so swim near the municipal lifeguard post.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "no",
+        "source": {
+          "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+          "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+          "published": "2018",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "yes",
+        "source": {
+          "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+          "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+          "published": "2018",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "CRHoy",
+        "url": "https://www.crhoy.com/nacionales/un-ano-sin-muertes-por-accidentes-acuaticos-en-jaco-que-hizo-garabito-para-alcanzar-este-resultado/",
+        "published": "2025-02-27",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+        "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+        "published": "2018",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Teletica",
+        "url": "https://www.teletica.com/nacional/cruz-roja-ubica-a-hombre-desaparecido-tras-ser-arrastrado-por-el-mar-en-jaco_404095",
+        "published": "2026-03-15",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "playa-dominical",
+    "country": "cr",
+    "name": "Playa Dominical",
+    "name_en": null,
+    "province": "Puntarenas",
+    "area": "Dominical de Osa",
+    "lat": 9.25022,
+    "lon": -83.86199,
+    "coord_quality": "osm",
+    "coord_ref": "relation/13566222",
+    "categories": [
+      "beaches"
+    ],
+    "subcategories": [
+      {
+        "id": "surfing",
+        "source": {
+          "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+          "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+          "published": "2018",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Playa de surf con piedras y olas fuertes. Es extremadamente peligrosa para bañarse por sus corrientes de resaca; hay cocodrilos en esteros de la zona.",
+    "text_en": "A surf beach with cobbles and heavy waves. Swimming is extremely dangerous because of rip currents, and local estuaries have crocodiles.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "no",
+        "source": {
+          "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+          "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+          "published": "2018",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "yes",
+        "source": {
+          "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+          "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+          "published": "2018",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "The Tico Times",
+        "url": "https://ticotimes.net/2026/08/29/dominical-costa-rica-lifeguard-program",
+        "published": "2026-08-29",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+        "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+        "published": "2018",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "playa-pavones",
+    "country": "cr",
+    "name": "Playa Pavones",
+    "name_en": null,
+    "province": "Puntarenas",
+    "area": "Pavones de Golfito",
+    "lat": 8.39514,
+    "lon": -83.13609,
+    "coord_quality": "osm",
+    "coord_ref": "way/138761614",
+    "categories": [
+      "beaches"
+    ],
+    "subcategories": [
+      {
+        "id": "surfing",
+        "source": {
+          "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+          "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+          "published": "2018",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Playas de arena oscura famosas por sus olas de izquierda para surf, con rocas. El peligro por corrientes de resaca es de alto a muy alto.",
+    "text_en": "Dark sand beaches famous for left-hand surf waves, with rocks. Rip current danger ranges from high to very high.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "yes",
+        "source": {
+          "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+          "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+          "published": "2018",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+        "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+        "published": "2018",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Tripbase",
+        "url": "https://www.tripbase.com/destinations/pavones-costa-rica/beach/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "puerto-viejo-y-cocles",
+    "country": "cr",
+    "name": "Puerto Viejo y Cocles",
+    "name_en": null,
+    "province": "Limón",
+    "area": "Puerto Viejo de Talamanca",
+    "lat": 9.64844,
+    "lon": -82.7319,
+    "coord_quality": "osm",
+    "coord_ref": "way/413725558",
+    "categories": [
+      "beaches",
+      "pets"
+    ],
+    "subcategories": [
+      {
+        "id": "surfing",
+        "source": {
+          "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+          "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+          "published": "2018",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "dog-beach",
+        "source": {
+          "name": "El Diario de Chichi",
+          "url": "https://eldiariodechichi.com/costa-rica-tips-de-viaje-pet-friendly/",
+          "published": "2022-03-23",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Pueblo caribeño y playa Cocles, buena para surf. Cocles es muy peligrosa por las corrientes, sobre todo al noreste: nade junto a guardavidas.",
+    "text_en": "A Caribbean town and Cocles beach, good for surfing. Cocles has very dangerous currents, especially to the northeast, so swim by lifeguards.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "welcome",
+      "source": {
+        "name": "El Diario de Chichi",
+        "url": "https://eldiariodechichi.com/costa-rica-tips-de-viaje-pet-friendly/",
+        "published": "2022-03-23",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "no",
+        "source": {
+          "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+          "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+          "published": "2018",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "yes",
+        "source": {
+          "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+          "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+          "published": "2018",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Delfino.cr",
+        "url": "https://delfino.cr/2025/04/programa-caribbean-guard-redujo-las-muertes-por-ahogamiento-en-playas-del-caribe-sur",
+        "published": "2025-04-10",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+        "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+        "published": "2018",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "punta-uva",
+    "country": "cr",
+    "name": "Punta Uva",
+    "name_en": null,
+    "province": "Limón",
+    "area": "Punta Uva, Talamanca",
+    "lat": 9.6388,
+    "lon": -82.69625,
+    "coord_quality": "osm",
+    "coord_ref": "way/458862624",
+    "categories": [
+      "beaches"
+    ],
+    "subcategories": [
+      {
+        "id": "calm-water",
+        "source": {
+          "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+          "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+          "published": "2018",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "snorkeling",
+        "source": {
+          "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+          "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+          "published": "2018",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Playa pequeña protegida por arrecife, de las más tranquilas del sector si el mar está calmo. Con oleaje, el arrecife puede crear corrientes.",
+    "text_en": "A small reef-sheltered beach, among the calmest around when the sea is flat. With swell, the reef can create currents.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "yes",
+      "source": {
+        "name": "Visit Costa Rica, folleto Gandoca-Manzanillo",
+        "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/10_PN%20Gandoca%20Manzanillo.pdf",
+        "published": "2023",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "no",
+        "source": {
+          "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+          "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+          "published": "2018",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Visit Costa Rica, Gandoca-Manzanillo",
+        "url": "https://visitcostarica.com/where-to-go/protected-areas/gandoca-manzanillo-natural-wildlife-refuge",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Visit Costa Rica, folleto Gandoca-Manzanillo",
+        "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/10_PN%20Gandoca%20Manzanillo.pdf",
+        "published": "2023",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+        "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+        "published": "2018",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "manzanillo",
+    "country": "cr",
+    "name": "Manzanillo",
+    "name_en": null,
+    "province": "Limón",
+    "area": "Manzanillo de Talamanca",
+    "lat": 9.63392,
+    "lon": -82.65718,
+    "coord_quality": "osm",
+    "coord_ref": "way/37606802",
+    "categories": [
+      "beaches",
+      "parks"
+    ],
+    "subcategories": [
+      {
+        "id": "snorkeling",
+        "source": {
+          "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+          "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+          "published": "2018",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "diving",
+        "source": {
+          "name": "Visit Costa Rica, folleto Gandoca-Manzanillo",
+          "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/10_PN%20Gandoca%20Manzanillo.pdf",
+          "published": "2023",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "wildlife",
+        "source": {
+          "name": "Visit Costa Rica, Gandoca-Manzanillo",
+          "url": "https://visitcostarica.com/where-to-go/protected-areas/gandoca-manzanillo-natural-wildlife-refuge",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Refugio con playas, senderos, mirador y arrecife. La playa Grande, a pocos cientos de metros, es extremadamente peligrosa por las corrientes.",
+    "text_en": "A refuge with beaches, trails, a lookout and reef. Playa Grande, a few hundred metres away, is extremely dangerous because of rip currents.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "yes",
+      "source": {
+        "name": "Visit Costa Rica, Gandoca-Manzanillo",
+        "url": "https://visitcostarica.com/where-to-go/protected-areas/gandoca-manzanillo-natural-wildlife-refuge",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "not-allowed",
+      "source": {
+        "name": "Visit Costa Rica, folleto Gandoca-Manzanillo",
+        "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/10_PN%20Gandoca%20Manzanillo.pdf",
+        "published": "2023",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "no",
+        "source": {
+          "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+          "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+          "published": "2018",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "yes",
+        "source": {
+          "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+          "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+          "published": "2018",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": {
+      "es": "Todos los días de 8:00 a.m. a 4:00 p.m.",
+      "en": "Daily 8:00 a.m. to 4:00 p.m.",
+      "source": {
+        "name": "Visit Costa Rica, Gandoca-Manzanillo",
+        "url": "https://visitcostarica.com/where-to-go/protected-areas/gandoca-manzanillo-natural-wildlife-refuge",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": "https://visitcostarica.com/where-to-go/protected-areas/gandoca-manzanillo-natural-wildlife-refuge",
+    "videos": [],
+    "links": [
+      {
+        "name": "Visit Costa Rica, Gandoca-Manzanillo",
+        "url": "https://visitcostarica.com/where-to-go/protected-areas/gandoca-manzanillo-natural-wildlife-refuge",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Visit Costa Rica, folleto Gandoca-Manzanillo",
+        "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/10_PN%20Gandoca%20Manzanillo.pdf",
+        "published": "2023",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
+        "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
+        "published": "2018",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "playa-potrero",
+    "country": "cr",
+    "name": "Playa Potrero",
+    "name_en": null,
+    "province": "Guanacaste",
+    "area": "Potrero",
+    "lat": 10.45414,
+    "lon": -85.77118,
+    "coord_quality": "osm",
+    "coord_ref": "node/4300060187",
+    "categories": [
+      "beaches"
+    ],
+    "subcategories": [
+      {
+        "id": "calm-water",
+        "source": {
+          "name": "ICT, guía Guanacaste Sur",
+          "url": "https://ict.go.cr/flipbook/guias/flip-en/GUIA_GUANACASTE_SUR/files/basic-html/page29.html",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Bahía protegida de arena café oscuro y agua generalmente tranquila, con esteros y manglares. Aun así, esté atento a posibles corrientes.",
+    "text_en": "A sheltered bay with dark tan sand and generally calm water, plus estuaries and mangroves. Still watch for possible rip currents.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "Two Weeks in Costa Rica, Potrero",
+        "url": "https://www.twoweeksincostarica.com/potrero-home-base-beaches-guanacaste/",
+        "published": "2026-11-05",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "ICT, guía Guanacaste Sur",
+        "url": "https://ict.go.cr/flipbook/guias/flip-en/GUIA_GUANACASTE_SUR/files/basic-html/page29.html",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Two Weeks in Costa Rica, Potrero",
+        "url": "https://www.twoweeksincostarica.com/potrero-home-base-beaches-guanacaste/",
+        "published": "2026-11-05",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "mirador-de-bahia-salinas",
+    "country": "cr",
+    "name": "Mirador de Bahía Salinas",
+    "name_en": null,
+    "province": "Guanacaste",
+    "area": "La Cruz",
+    "lat": 11.072,
+    "lon": -85.635,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "viewpoints"
+    ],
+    "subcategories": [
+      {
+        "id": "sunset",
+        "source": {
+          "name": "ICT, guía de La Cruz",
+          "url": "https://ict.go.cr/flipbook/guias/flip-en/MINIGUIA_LA_CRUZ/files/basic-html/page2.html",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Mirador en la ciudad de La Cruz con vista a bahía Salinas, conocido por sus atardeceres sobre el océano Pacífico.",
+    "text_en": "A lookout in the town of La Cruz over Salinas Bay, known for sunsets over the Pacific Ocean.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "ICT, guía de La Cruz",
+        "url": "https://ict.go.cr/flipbook/guias/flip-en/MINIGUIA_LA_CRUZ/files/basic-html/page2.html",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  }
+]
