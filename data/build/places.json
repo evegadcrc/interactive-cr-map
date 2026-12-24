@@ -480,7 +480,17 @@
     "checked_on": "2026-12-23"
    }
   ],
-  "photo": null
+  "photo": {
+   "src": "/photos/baldi-hot-springs.webp",
+   "author": "Sandra Cohen-Rose and   Colin Rose from Montreal, Canada",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Baldi_Hot_Springs_(4263469347).jpg",
+   "alt_es": "Baldí Hot Springs",
+   "alt_en": "Baldí Hot Springs",
+   "width": 1280,
+   "height": 960
+  }
  },
  {
   "id": "baruk-cafe-bistro",
@@ -4699,7 +4709,17 @@
     "checked_on": "2026-12-23"
    }
   ],
-  "photo": null
+  "photo": {
+   "src": "/photos/jardin-botanico-lankester.webp",
+   "author": "Laura Rodriguez, Universidad de Costa Rica",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page_url": "https://commons.wikimedia.org/wiki/File:RS244384_DSC_9131.jpg",
+   "alt_es": "Jardín Botánico Lankester",
+   "alt_en": "Jardín Botánico Lankester",
+   "width": 1280,
+   "height": 853
+  }
  },
  {
   "id": "kalambu-hot-springs",
@@ -6435,7 +6455,17 @@
     "checked_on": "2026-12-23"
    }
   ],
-  "photo": null
+  "photo": {
+   "src": "/photos/museo-de-los-ninos.webp",
+   "author": "Antonio.solera",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Museo_de_los_Ni%C3%B1os,_San_Jos%C3%A9,_Costa_Rica.JPG",
+   "alt_es": "Museo de los Niños",
+   "alt_en": "Museo de los Niños",
+   "width": 1279,
+   "height": 935
+  }
  },
  {
   "id": "museo-del-jade-y-la-cultura-precolombina",
@@ -6645,7 +6675,17 @@
     "checked_on": "2026-12-23"
    }
   ],
-  "photo": null
+  "photo": {
+   "src": "/photos/museo-del-oro-precolombino.webp",
+   "author": "Mariordo (Mario Roberto Durán Ortiz)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Museo_del_Oro_Precolombino_BCCR_CRI_07_2019_9141.jpg",
+   "alt_es": "Museo del Oro Precolombino",
+   "alt_en": "Museo del Oro Precolombino",
+   "width": 1280,
+   "height": 853
+  }
  },
  {
   "id": "museo-historico-cultural-juan-santamaria",
@@ -6855,7 +6895,17 @@
     "checked_on": "2026-12-23"
    }
   ],
-  "photo": null
+  "photo": {
+   "src": "/photos/museo-nacional-de-costa-rica.webp",
+   "author": "Mariordo (Mario Roberto Durán Ortiz)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Museo_Nacional_de_Costa_Rica_01_2020_4221.jpg",
+   "alt_es": "Museo Nacional de Costa Rica",
+   "alt_en": "Museo Nacional de Costa Rica",
+   "width": 1280,
+   "height": 1024
+  }
  },
  {
   "id": "parque-boa",
@@ -8649,7 +8699,17 @@
     "checked_on": "2026-12-23"
    }
   ],
-  "photo": null
+  "photo": {
+   "src": "/photos/parque-nacional-los-quetzales.webp",
+   "author": "Giles Laurent",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page_url": "https://commons.wikimedia.org/wiki/File:063_Northern_Emerald-toucanet_in_Los_Quetzales_National_Park_Photo_by_Giles_Laurent.jpg",
+   "alt_es": "Tucancillo esmeralda en el Parque Nacional Los Quetzales",
+   "alt_en": "Northern emerald-toucanet in Los Quetzales National Park",
+   "width": 1280,
+   "height": 853
+  }
  },
  {
   "id": "parque-nacional-manuel-antonio",
@@ -10057,7 +10117,17 @@
     "checked_on": "2026-12-23"
    }
   ],
-  "photo": null
+  "photo": {
+   "src": "/photos/playa-avellanas.webp",
+   "author": "DanielaAvila26",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Playa_Avellanas.jpg",
+   "alt_es": "Playa Avellanas",
+   "alt_en": "Playa Avellanas",
+   "width": 1280,
+   "height": 957
+  }
  },
  {
   "id": "playa-biesanz",
@@ -11047,7 +11117,17 @@
     "checked_on": "2026-12-23"
    }
   ],
-  "photo": null
+  "photo": {
+   "src": "/photos/playa-hermosa-garabito.webp",
+   "author": "Adam Jones from Kelowna, BC, Canada",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Beach_Scene_toward_Sunset_-_Playa_Hermosa_-_Near_Jaco_-_Costa_Rica_(8484315420).jpg",
+   "alt_es": "Playa Hermosa (Garabito)",
+   "alt_en": "Playa Hermosa (Garabito)",
+   "width": 1280,
+   "height": 1707
+  }
  },
  {
   "id": "playa-hermosa-guanacaste",
@@ -14199,7 +14279,17 @@
     "checked_on": "2026-12-23"
    }
   ],
-  "photo": null
+  "photo": {
+   "src": "/photos/reserva-cloudbridge.webp",
+   "author": "Cephas",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Cloudbridge_08.jpg",
+   "alt_es": "Reserva Cloudbridge",
+   "alt_en": "Reserva Cloudbridge",
+   "width": 1280,
+   "height": 853
+  }
  },
  {
   "id": "reserva-iyok-ami",
@@ -14503,7 +14593,17 @@
     "checked_on": "2026-12-23"
    }
   ],
-  "photo": null
+  "photo": {
+   "src": "/photos/rio-celeste-tramo-de-tubing.webp",
+   "author": "MongeNajera",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Rio_celeste_Costa_Rica_4.jpg",
+   "alt_es": "Río Celeste, tramo de tubing",
+   "alt_en": "Río Celeste, tramo de tubing",
+   "width": 1280,
+   "height": 960
+  }
  },
  {
   "id": "rio-corobici",
@@ -15038,7 +15138,17 @@
     "checked_on": "2026-12-23"
    }
   ],
-  "photo": null
+  "photo": {
+   "src": "/photos/rio-penas-blancas.webp",
+   "author": "Steve Knight",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Puente_R%C3%ADo_Pe%C3%B1as_Blancas_01.jpg",
+   "alt_es": "Río Peñas Blancas",
+   "alt_en": "Río Peñas Blancas",
+   "width": 1280,
+   "height": 1801
+  }
  },
  {
   "id": "rio-reventazon-seccion-pascua",
@@ -15360,7 +15470,17 @@
     "checked_on": "2026-12-23"
    }
   ],
-  "photo": null
+  "photo": {
+   "src": "/photos/rio-savegre.webp",
+   "author": "Rodtico21",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Savegre_river._Costa_Rica.jpg",
+   "alt_es": "Río Savegre",
+   "alt_en": "Río Savegre",
+   "width": 1280,
+   "height": 720
+  }
  },
  {
   "id": "rio-termal-el-choyin",
