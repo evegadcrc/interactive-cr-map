@@ -3,7 +3,8 @@ import Image from "next/image";
 import { useState } from "react";
 import type { Card } from "@/lib/places";
 import { CATEGORY_COLOR } from "@/lib/icons";
-import { DICT, placePath, WARNING_TEXT, type Lang } from "@/lib/i18n";
+import { DICT, placePath, WARNING_SHORT, WARNING_TEXT, type Lang } from "@/lib/i18n";
+import { hasWater } from "@/lib/filter";
 import { WARNINGS } from "@/lib/schema";
 import { track } from "@/lib/track";
 import { Icon } from "./icon";
@@ -24,10 +25,12 @@ export function Picture({ card, lang, sizes, className = "", eager = false, cred
   );
 }
 
-/** Dog answer, confirmed warnings, and an honest note when access was never checked. */
+/** Confirmed answers, plus one plain list of everything nobody has checked yet. */
 export function Labels({ card, lang }: { card: Card; lang: Lang }) {
   const t = DICT[lang], w = WARNING_TEXT[lang];
-  const water = card.categories.some((c) => c === "beaches" || c === "rivers");
+  const water = hasWater(card.categories);
+  const open = (["rainy-season", "booking-required", "guide-required"] as const).filter((k) => card.warnings[k] === "unknown").map((k) => WARNING_SHORT[lang][k]);
+  if (card.dogs === "unknown") open.unshift(t.noDogsWord);
   return (
     <ul className="flex flex-wrap gap-1.5 text-[13px] leading-tight font-semibold">
       {WARNINGS.filter((k) => card.warnings[k] === "yes").map((k) => <li key={k} className="rounded bg-sign px-2 py-1.5 text-forest">{w[k].yes}</li>)}
@@ -37,6 +40,7 @@ export function Labels({ card, lang }: { card: Card; lang: Lang }) {
       {card.dogs === "not-allowed" && <li className="rounded bg-white px-2 py-1.5 text-alert ring-1 ring-alert">{t.dogsNo}</li>}
       {card.free === "yes" && <li className="rounded bg-white px-2 py-1.5 ring-1 ring-line">{t.free}</li>}
       {card.kids === "yes" && <li className="rounded bg-white px-2 py-1.5 ring-1 ring-line">{t.kids}</li>}
+      {open.length > 0 && <li className="w-full py-0.5 font-normal text-soft">{t.unknown}: {open.join(", ")}</li>}
     </ul>
   );
 }

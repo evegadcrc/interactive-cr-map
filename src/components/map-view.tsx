@@ -9,6 +9,11 @@ import { DICT, type Lang } from "@/lib/i18n";
 import { CATEGORIES } from "@/lib/schema";
 
 const BOUNDS: [[number, number], [number, number]] = [[-85.95, 8.0], [-82.55, 11.2]];
+const ES = {
+  "AttributionControl.ToggleAttribution": "Mostrar u ocultar créditos", "AttributionControl.MapFeedback": "Comentarios sobre el mapa",
+  "GeolocateControl.FindMyLocation": "Buscar mi ubicación", "GeolocateControl.LocationNotAvailable": "Ubicación no disponible", "Map.Title": "Mapa",
+  "NavigationControl.ResetBearing": "Arrastre para girar el mapa, toque para volver al norte", "NavigationControl.ZoomIn": "Acercar", "NavigationControl.ZoomOut": "Alejar",
+};
 const calm = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 /** A square sign plate with the category icon, plus a paw when dogs are welcome. */
@@ -59,7 +64,7 @@ export default function MapView({ cards, lang, flat, selected, onSelect, resetKe
       if (gone || !box.current) return;
       const m = new ml.Map({
         container: box.current, style, bounds: BOUNDS, fitBoundsOptions: { padding: 10 }, pitch: 40, maxPitch: 75, minZoom: 5.5, maxZoom: 17,
-        maxBounds: [[-90, 4.5], [-79, 14]], attributionControl: { compact: true },
+        maxBounds: [[-90, 4.5], [-79, 14]], attributionControl: { compact: true }, locale: lang === "es" ? ES : undefined,
       });
       map.current = m;
       m.addControl(new ml.NavigationControl({ visualizePitch: true }), "bottom-right");
@@ -92,7 +97,7 @@ export default function MapView({ cards, lang, flat, selected, onSelect, resetKe
       });
     })().catch((e) => { console.error("map failed", e); if (!gone) setFailed(true); });
     return () => { gone = true; map.current?.remove(); map.current = null; };
-  }, []);
+  }, [lang]);
 
   useEffect(() => {
     if (!ready) return;
@@ -109,7 +114,8 @@ export default function MapView({ cards, lang, flat, selected, onSelect, resetKe
   }, [flat, ready]);
 
   useEffect(() => {
-    if (!ready || !selected) return;
+    if (!ready) return;
+    if (!selected) { map.current!.easeTo({ padding: { top: 0, bottom: 0, left: 0, right: 0 }, duration: 300, animate: !calm() }); return; }
     const c = cards.find((x) => x.id === selected);
     if (!c) return;
     // Keep the pin above the card that covers the bottom of a phone screen.

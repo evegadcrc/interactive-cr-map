@@ -89,3 +89,42 @@ test("works by keyboard, and unknown addresses give a 404", async ({ page, reque
   expect((await request.get("/playas/no-existe")).status()).toBe(404);
   expect((await request.get("/no-existe")).status()).toBe(404);
 });
+
+test("header links clear old filters and close the open card", async ({ page }) => {
+  await page.goto(`/?c=beaches&dogs=1&p=${places[0].id}`);
+  await expect(page.getByTestId("place-card")).toBeVisible();
+  await page.getByRole("link", { name: "Mapa", exact: true }).click();
+  await expect(page.getByTestId("place-card")).toHaveCount(0);
+  await expect(page.getByRole("button", { name: "Playas", exact: true })).toHaveAttribute("aria-pressed", "true");
+  await page.getByRole("link", { name: "¿Adónde vamos?" }).click();
+  await expect(page.getByRole("button", { name: "Playas", exact: true })).toHaveAttribute("aria-pressed", "false");
+});
+
+test("a place opens from the list by keyboard; Escape closes it and returns focus", async ({ page, isMobile }) => {
+  await page.goto("/");
+  if (isMobile) await page.getByRole("button", { name: "Lista" }).press("Enter");
+  await page.locator("#place-list li button").first().press("Enter");
+  await expect(page.getByTestId("place-card")).toBeFocused();
+  await page.keyboard.press("Escape");
+  await expect(page.getByTestId("place-card")).toHaveCount(0);
+  if (!isMobile) await expect(page.locator("#place-list li button").first()).toBeFocused();
+});
+
+test("unknown price, hours and dog rules say so, on the page and in Discover", async ({ page }) => {
+  const p = pick((x) => !x.price && !x.hours && x.dogs.value === "unknown");
+  await page.goto(placePath("es", p));
+  await expect(page.locator("dd").getByText("Sin confirmar")).toHaveCount(2);
+  await page.goto(`/descubrir?p=${p.id}`);
+  await expect(page.locator(`#feed-${p.id}`).getByText(/^Sin confirmar: perros/)).toBeInViewport();
+});
+
+test("Discover on any screen shows a way out of a filter that matches nothing", async ({ page }) => {
+  await page.goto("/descubrir?q=zzz");
+  await page.getByRole("button", { name: "Quitar filtros" }).click();
+  await expect(page.locator("article").first()).toBeVisible();
+});
+
+test("no place suggests swimming where strong currents are reported", () => {
+  const bad = places.filter((p) => p.warnings["strong-currents"].value === "yes" && p.subcategories.some((s) => /^(swimming|calm)/.test(s.id)));
+  expect(bad.map((p) => p.id)).toEqual([]);
+});

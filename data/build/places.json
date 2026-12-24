@@ -879,7 +879,7 @@
  {
   "id": "cafe-miel-garage",
   "country": "cr",
-  "name": "Café Miel Garage",
+  "name": "Café Miel",
   "name_en": null,
   "province": "San José",
   "area": "Barrio Otoya, San José",
@@ -1491,27 +1491,12 @@
   "categories": [
    "waterfalls"
   ],
-  "subcategories": [
-   {
-    "id": "swimming-allowed",
-    "source": {
-     "name": "Two Weeks in Costa Rica",
-     "url": "https://www.twoweeksincostarica.com/la-fortuna-waterfall/",
-     "published": "2023-08-17",
-     "checked_on": "2026-12-23"
-    }
-   }
-  ],
+  "subcategories": [],
   "text_es": "Catarata con unas 500 gradas de bajada y mirador accesible arriba. Se puede nadar si la corriente lo permite; después de lluvias fuertes cierran la poza.",
   "text_en": "Waterfall reached by about 500 steps, with an accessible lookout at the top. Swimming depends on the current; the pool closes after heavy rain.",
   "kids": {
-   "value": "yes",
-   "source": {
-    "name": "Two Weeks in Costa Rica",
-    "url": "https://www.twoweeksincostarica.com/la-fortuna-waterfall/",
-    "published": "2023-08-17",
-    "checked_on": "2026-12-23"
-   }
+   "value": "unknown",
+   "source": null
   },
   "free": {
    "value": "no",
@@ -1617,17 +1602,7 @@
    "waterfalls",
    "rivers"
   ],
-  "subcategories": [
-   {
-    "id": "swimming-allowed",
-    "source": {
-     "name": "Vacations Costa Rica",
-     "url": "https://vacationscostarica.com/places-to-visit/waterfalls/la-leona",
-     "published": null,
-     "checked_on": "2026-12-23"
-    }
-   }
-  ],
+  "subcategories": [],
   "text_es": "Caminata guiada que cruza el río y termina nadando por un cañón hasta la catarata. Es mejor en verano, cuando la corriente baja. Debe saber nadar o ir con chaleco.",
   "text_en": "Guided hike with river crossings, ending with a swim through a canyon to the fall. Best in dry season, when the current is lower. Swimming is involved.",
   "kids": {
@@ -1847,15 +1822,6 @@
   ],
   "subcategories": [
    {
-    "id": "swimming-allowed",
-    "source": {
-     "name": "Costa Rica Vibes",
-     "url": "https://www.costaricavibes.com/llanos-de-cortez-waterfall/",
-     "published": "2026-12-01",
-     "checked_on": "2026-12-23"
-    }
-   },
-   {
     "id": "easy-access",
     "source": {
      "name": "Costa Rica Vibes",
@@ -1865,16 +1831,11 @@
     }
    }
   ],
-  "text_es": "Catarata ancha con una zona de arena donde las familias se sientan y nadan. La entrada oficial queda a pocos minutos de la carretera.",
-  "text_en": "Wide waterfall with a sandy area where families sit and swim. The official entrance is a few minutes off the highway.",
+  "text_es": "Catarata ancha con una zona de arena. Cerca de la orilla es poco profundo, pero más adentro se pone hondo y el agua empuja fuerte; las piedras son muy resbalosas.",
+  "text_en": "Wide waterfall with a sandy area. It is shallow near the sand, but further out it gets deep and the water pushes hard, and the rocks are very slippery.",
   "kids": {
-   "value": "yes",
-   "source": {
-    "name": "Costa Rica Vibes",
-    "url": "https://www.costaricavibes.com/llanos-de-cortez-waterfall/",
-    "published": "2026-12-01",
-    "checked_on": "2026-12-23"
-   }
+   "value": "unknown",
+   "source": null
   },
   "free": {
    "value": "no",
@@ -1899,8 +1860,13 @@
     "source": null
    },
    "strong-currents": {
-    "value": "unknown",
-    "source": null
+    "value": "yes",
+    "source": {
+     "name": "Costa Rica Vibes",
+     "url": "https://www.costaricavibes.com/llanos-de-cortez-waterfall/",
+     "published": "2026-12-01",
+     "checked_on": "2026-12-23"
+    }
    },
    "booking-required": {
     "value": "unknown",
@@ -1957,27 +1923,12 @@
   "categories": [
    "waterfalls"
   ],
-  "subcategories": [
-   {
-    "id": "swimming-allowed",
-    "source": {
-     "name": "Costa Rica Vibes",
-     "url": "https://www.costaricavibes.com/montezuma-waterfall/",
-     "published": "2026-12-01",
-     "checked_on": "2026-12-23"
-    }
-   }
-  ],
+  "subcategories": [],
   "text_es": "Caminata por piedras y raíces desde el pueblo, con pozas para nadar. No se tire desde la catarata baja: ha habido muertes. En lluvias hay riesgo de cabezas de agua.",
   "text_en": "Rocky, rooty walk from the village to swimming pools. Do not jump from the lower fall: people have died there. Flash floods are a risk in rainy season.",
   "kids": {
-   "value": "yes",
-   "source": {
-    "name": "Two Weeks in Costa Rica",
-    "url": "https://www.twoweeksincostarica.com/montezuma-waterfalls/",
-    "published": "2026-09-07",
-    "checked_on": "2026-12-23"
-   }
+   "value": "unknown",
+   "source": null
   },
   "free": {
    "value": "yes",
@@ -2634,13 +2585,8 @@
   "text_es": "Dos cataratas en el bosque con una poza grande para nadar. Se llega a pie o en transporte 4x4 del operador; el parqueo se alcanza en carro corriente.",
   "text_en": "Two waterfalls in the forest with a large swimming pool. Reach them on foot or on the operator's 4x4 ride; a regular car gets you to the parking.",
   "kids": {
-   "value": "yes",
-   "source": {
-    "name": "Costa Rica Vibes",
-    "url": "https://www.costaricavibes.com/nauyaca-waterfalls-in-costa-rica/",
-    "published": "2026-12-01",
-    "checked_on": "2026-12-23"
-   }
+   "value": "unknown",
+   "source": null
   },
   "free": {
    "value": "no",
@@ -10305,13 +10251,8 @@
   "text_es": "Playa de arena formada por conchas trituradas y agua clara. El acceso público es por playa Brasilito, desde donde se camina unos diez minutos.",
   "text_en": "A beach made of crushed shells with clear water. Public access is through Brasilito beach, followed by a walk of about ten minutes.",
   "kids": {
-   "value": "yes",
-   "source": {
-    "name": "Teletica",
-    "url": "https://www.teletica.com/nacional/asi-se-formo-playa-conchal-el-tesoro-de-guanacaste-donde-la-arena-es-de-conchas_414030",
-    "published": "2026-07-23",
-    "checked_on": "2026-12-23"
-   }
+   "value": "unknown",
+   "source": null
   },
   "free": {
    "value": "unknown",
@@ -11408,16 +11349,11 @@
     }
    }
   ],
-  "text_es": "Playa larga y tranquila de Santa Cruz, con oleaje constante y un vivero de tortugas. No hay guardavidas y las corrientes de resaca son comunes; en marea baja se forman pozas entre las rocas al norte.",
-  "text_en": "Long quiet beach in Santa Cruz with steady surf and a turtle hatchery. There are no lifeguards and rip currents are common; at low tide, rock pools form at the north end.",
+  "text_es": "Playa larga y poco concurrida de Santa Cruz, con oleaje constante y un vivero de tortugas. No hay guardavidas y las corrientes de resaca son comunes; en marea baja se forman pozas entre las rocas al norte.",
+  "text_en": "Long, uncrowded beach in Santa Cruz with steady surf and a turtle hatchery. There are no lifeguards and rip currents are common; at low tide, rock pools form at the north end.",
   "kids": {
-   "value": "yes",
-   "source": {
-    "name": "Drink Tea & Travel",
-    "url": "https://drinkteatravel.com/playa-junquillal-guanacaste-costa-rica/",
-    "published": "2026-10-07",
-    "checked_on": "2026-12-23"
-   }
+   "value": "unknown",
+   "source": null
   },
   "free": {
    "value": "unknown",
@@ -12776,17 +12712,7 @@
   "categories": [
    "rivers"
   ],
-  "subcategories": [
-   {
-    "id": "swimming-holes",
-    "source": {
-     "name": "Walk My World",
-     "url": "https://walkmyworld.com/posts/el-salto-rope-swing",
-     "published": "2026-05-19",
-     "checked_on": "2026-12-23"
-    }
-   }
-  ],
+  "subcategories": [],
   "text_es": "Poza del río Fortuna bajo un puente, con mecate para tirarse. Hay rocas y la corriente puede ser fuerte, sobre todo después de llover.",
   "text_en": "Swimming hole on the Fortuna River below a bridge, with a rope swing. There are rocks and the current can be strong, especially after rain.",
   "kids": {
@@ -13039,8 +12965,7 @@
   "coord_quality": "osm",
   "coord_ref": "way/413725558",
   "categories": [
-   "beaches",
-   "pets"
+   "beaches"
   ],
   "subcategories": [
    {
@@ -13049,15 +12974,6 @@
      "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
      "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
      "published": "2018",
-     "checked_on": "2026-12-23"
-    }
-   },
-   {
-    "id": "dog-beach",
-    "source": {
-     "name": "El Diario de Chichi",
-     "url": "https://eldiariodechichi.com/costa-rica-tips-de-viaje-pet-friendly/",
-     "published": "2022-03-23",
      "checked_on": "2026-12-23"
     }
    }
@@ -13073,13 +12989,8 @@
    "source": null
   },
   "dogs": {
-   "value": "welcome",
-   "source": {
-    "name": "El Diario de Chichi",
-    "url": "https://eldiariodechichi.com/costa-rica-tips-de-viaje-pet-friendly/",
-    "published": "2022-03-23",
-    "checked_on": "2026-12-23"
-   }
+   "value": "unknown",
+   "source": null
   },
   "warnings": {
    "4x4": {
@@ -13774,8 +13685,8 @@
     }
    }
   ],
-  "text_es": "Refugio privado entre Paquera y Tambor con senderos, manglar y una playa de olas suaves donde los niños pueden nadar. Se ven monos y aves; algunos senderos pueden estar cerrados.",
-  "text_en": "Private refuge between Paquera and Tambor with trails, mangroves and a gentle beach where children can swim. Monkeys and birds are common; some trails may be closed.",
+  "text_es": "Refugio privado entre Paquera y Tambor con senderos, manglar y una playa de olas suaves donde los niños pueden nadar. Se ven monos y aves; algunos senderos pueden estar cerrados. Hay rótulos de cocodrilos en el río y la laguna.",
+  "text_en": "Private refuge between Paquera and Tambor with trails, mangroves and a gentle beach where children can swim. Monkeys and birds are common; some trails may be closed. Signs warn of crocodiles in the river and lagoon.",
   "kids": {
    "value": "yes",
    "source": {
@@ -14210,13 +14121,8 @@
   "text_es": "Reserva privada junto al Chirripó con senderos marcados de moderados a exigentes, desde paseos de 10 minutos hasta caminatas de todo el día. Hay una catarata a 10 minutos del centro de visitantes.",
   "text_en": "Private reserve next to Chirripó with marked trails from moderate to strenuous, from 10-minute walks to all-day hikes. A waterfall is 10 minutes from the welcome center.",
   "kids": {
-   "value": "yes",
-   "source": {
-    "name": "Cloudbridge Nature Reserve",
-    "url": "https://www.cloudbridge.org/visit/",
-    "published": null,
-    "checked_on": "2026-12-23"
-   }
+   "value": "unknown",
+   "source": null
   },
   "free": {
    "value": "no",
@@ -14973,16 +14879,11 @@
     }
    }
   ],
-  "text_es": "Río de rafting con rápidos de clase III y IV. En setiembre y octubre el caudal es más alto y a veces se cancelan los viajes.",
-  "text_en": "A rafting river with class III and IV rapids. Water is highest in September and October, and trips are sometimes cancelled.",
+  "text_es": "Río de rafting con rápidos de clase III y IV. En setiembre y octubre el caudal es más alto y a veces se cancelan los viajes. Un operador pide 9 años o más.",
+  "text_en": "A rafting river with class III and IV rapids. Water is highest in September and October, and trips are sometimes cancelled. One operator requires age 9 or older.",
   "kids": {
-   "value": "yes",
-   "source": {
-    "name": "Pacuare Lodge",
-    "url": "https://www.pacuarelodge.com/rafting/",
-    "published": "2025-11-13",
-    "checked_on": "2026-12-23"
-   }
+   "value": "unknown",
+   "source": null
   },
   "free": {
    "value": "unknown",
@@ -15322,13 +15223,8 @@
   "text_es": "Río para hacer rafting, con tramos de clase II y III y un sector más suave en Chilamate. Es un río con corriente: en 2015 una turista murió haciendo rafting.",
   "text_en": "A rafting river with class II and III stretches and a gentler section at Chilamate. It has real current: a tourist died rafting there in 2015.",
   "kids": {
-   "value": "yes",
-   "source": {
-    "name": "Visit Costa Rica, rafting",
-    "url": "https://www.visitcostarica.com/things-to-do/adventure/rafting",
-    "published": null,
-    "checked_on": "2026-12-23"
-   }
+   "value": "unknown",
+   "source": null
   },
   "free": {
    "value": "unknown",
@@ -15410,16 +15306,11 @@
     }
    }
   ],
-  "text_es": "Río de rápidos clase II y III cerca de Quepos, con temporada de rafting de mayo a enero.",
-  "text_en": "River with class II and III rapids near Quepos, with a rafting season from May to January.",
+  "text_es": "Río de rápidos clase II y III cerca de Quepos, con temporada de rafting de mayo a enero. Un operador pide más de 8 años.",
+  "text_en": "River with class II and III rapids near Quepos, with a rafting season from May to January. One operator requires children to be over 8.",
   "kids": {
-   "value": "yes",
-   "source": {
-    "name": "Costarica.org",
-    "url": "https://costarica.org/rivers/savegre/",
-    "published": null,
-    "checked_on": "2026-12-23"
-   }
+   "value": "unknown",
+   "source": null
   },
   "free": {
    "value": "unknown",

@@ -62,7 +62,7 @@ const es = {
   map: "Mapa", explore: "Fotos", discover: "Descubrir", favorites: "Guardados", all: "Todo",
   search: "Buscar lugar o provincia", clear: "Quitar filtros", results: "lugares", result: "lugar",
   kids: "Para niños", dogs: "Con perro", free: "Gratis", view3d: "3D", view2d: "2D", reset: "Ver todo el país",
-  directions: "Cómo llegar", save: "Guardar", saved: "Guardado", share: "Compartir", copied: "Enlace copiado", details: "Ver detalles", close: "Cerrar",
+  directions: "Cómo llegar", save: "Guardar", saved: "Guardado", share: "Compartir", copied: "Enlace copiado", details: "Ver detalles", close: "Cerrar", list: "Lista", noDogsWord: "perros",
   yes: "Sí", no: "No", unknown: "Sin confirmar", dogsWelcome: "Perros bienvenidos", dogsNo: "No se permiten perros", dogsUnknown: "Perros: sin confirmar",
   source: "Fuente", checked: "Revisado", published: "Publicado", price: "Precio", hours: "Horario", before: "Antes de ir", videos: "Videos", links: "Más información",
   nearby: "Cerca de aquí", approx: "Ubicación aproximada", noPhoto: "Todavía sin foto", photoBy: "Foto", featured: "Espacio destacado", paid: "Pagado",
@@ -76,7 +76,7 @@ const en: Dict = {
   map: "Map", explore: "Photos", discover: "Discover", favorites: "Saved", all: "All",
   search: "Search a place or province", clear: "Clear filters", results: "places", result: "place",
   kids: "Good for kids", dogs: "Dogs welcome", free: "Free", view3d: "3D", view2d: "2D", reset: "Show the whole country",
-  directions: "Directions", save: "Save", saved: "Saved", share: "Share", copied: "Link copied", details: "See details", close: "Close",
+  directions: "Directions", save: "Save", saved: "Saved", share: "Share", copied: "Link copied", details: "See details", close: "Close", list: "List", noDogsWord: "dogs",
   yes: "Yes", no: "No", unknown: "Not confirmed", dogsWelcome: "Dogs welcome", dogsNo: "Dogs not allowed", dogsUnknown: "Dogs: not confirmed",
   source: "Source", checked: "Checked", published: "Published", price: "Price", hours: "Hours", before: "Before you go", videos: "Videos", links: "More information",
   nearby: "Nearby", approx: "Approximate location", noPhoto: "No photo yet", photoBy: "Photo", featured: "Featured spot", paid: "Paid",
@@ -85,6 +85,12 @@ const en: Dict = {
   mapError: "The map couldn't load. You can still browse the places in Photos.", language: "Español", notFound: "This page doesn't exist", goMap: "Go to the map",
 };
 export const DICT: Record<Lang, Dict> = { es, en };
+
+/** Short names used in "Not confirmed: ..." on the small cards. */
+export const WARNING_SHORT: Record<Lang, Record<Warning, string>> = {
+  es: { "4x4": "acceso", "rainy-season": "época lluviosa", "strong-currents": "seguridad para nadar", "booking-required": "reserva", "guide-required": "guía" },
+  en: { "4x4": "access", "rainy-season": "rainy season", "strong-currents": "swimming safety", "booking-required": "booking", "guide-required": "guide" },
+};
 
 /** Ministry of Health advice that applies to every natural hot spring. */
 export const HOT_SPRING_NOTICE = {

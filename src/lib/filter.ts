@@ -3,6 +3,9 @@ import type { Category, Place } from "./schema";
 export type Filters = { q: string; category: Category | null; sub: string | null; kids: boolean; dogs: boolean; free: boolean };
 export const NO_FILTERS: Filters = { q: "", category: null, sub: null, kids: false, dogs: false, free: false };
 
+/** Places where someone may get in the water, so swimming safety must always be answered. */
+export const hasWater = (categories: readonly Category[]) => categories.some((c) => c === "beaches" || c === "rivers" || c === "waterfalls");
+
 export const normalize = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
 
 type Filterable = Pick<Place, "name" | "name_en" | "province" | "area" | "categories"> & {

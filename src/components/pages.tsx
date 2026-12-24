@@ -6,8 +6,10 @@ import { CATEGORY_NAME, categoryFromSlug, categoryPath, DICT, HOT_SPRING_NOTICE,
 import { CATEGORIES, WARNINGS, type Category, type Source } from "@/lib/schema";
 import { SITE_URL } from "@/lib/site";
 import { meta } from "@/lib/seo";
+import { hasWater } from "@/lib/filter";
 import { Explorer } from "./explorer";
 import { Header, type View } from "./header";
+import { TrackVisit } from "./track-visit";
 import { Actions, FeaturedSlot, Labels, Picture } from "./place-bits";
 
 const OTHER = { es: "en", en: "es" } as const;
@@ -62,6 +64,7 @@ function CategoryPage({ lang, category }: { lang: Lang; category: Category }) {
   const t = DICT[lang], places = inCategory(category), name = CATEGORY_NAME[lang][category];
   const provinces = [...new Set(places.map((p) => p.province))].sort((a, b) => a.localeCompare(b, "es"));
   return (<>
+    <TrackVisit />
     <Header lang={lang} other={categoryPath(OTHER[lang], category)} />
     <main className="mx-auto max-w-6xl px-4 pb-16">
       <Json data={{ "@context": "https://schema.org", "@type": "ItemList", name, itemListElement: places.map((p, i) => ({ "@type": "ListItem", position: i + 1, name: p.name, url: SITE_URL + placePath(lang, p) })) }} />
@@ -108,15 +111,14 @@ export function PlacePage({ lang, category, id }: { lang: Lang; category: string
   const p = find(lang, category, id);
   if (!p) notFound();
   const t = DICT[lang], w = WARNING_TEXT[lang], card = toCard(p), main = p.categories[0];
-  const water = p.categories.some((c) => ["beaches", "rivers", "waterfalls"].includes(c));
   const rows: [string, string, Source | null][] = [
-    ...WARNINGS.filter((k) => k !== "strong-currents" || water).map((k) => [w[k][p.warnings[k].value], p.warnings[k].value, p.warnings[k].source] as [string, string, Source | null]),
+    ...WARNINGS.filter((k) => k !== "strong-currents" || hasWater(p.categories) || p.warnings[k].value !== "unknown").map((k) => [w[k][p.warnings[k].value], p.warnings[k].value, p.warnings[k].source] as [string, string, Source | null]),
     [{ welcome: t.dogsWelcome, "not-allowed": t.dogsNo, unknown: t.dogsUnknown }[p.dogs.value], p.dogs.value, p.dogs.source],
     [`${t.kids}: ${t[p.kids.value].toLowerCase()}`, p.kids.value, p.kids.source],
     [`${t.free}: ${t[p.free.value].toLowerCase()}`, p.free.value, p.free.source],
   ];
-  const known = [p.kids, p.free, p.dogs, ...Object.values(p.warnings)];
   return (<>
+    <TrackVisit place={p.id} />
     <Header lang={lang} other={placePath(OTHER[lang], p)} />
     <main className="mx-auto max-w-5xl pb-16">
       <Json data={[{
@@ -147,11 +149,9 @@ export function PlacePage({ lang, category, id }: { lang: Lang; category: string
         <section><h2 className="text-xl font-black">{t.before}</h2>
           {p.categories.includes("hot-springs") && <div className="mt-3 rounded-lg bg-sign p-4"><p className="font-bold">{HOT_SPRING_NOTICE[lang]}</p><Cite s={HOT_SPRING_NOTICE.source} lang={lang} /></div>}
           <dl className="mt-3 divide-y divide-line border-y border-line">
-            {p.price && <div className="py-3"><dt className="font-bold">{t.price}</dt><dd>{p.price[lang]}<Cite s={p.price.source} lang={lang} /></dd></div>}
-            {p.hours && <div className="py-3"><dt className="font-bold">{t.hours}</dt><dd>{p.hours[lang]}<Cite s={p.hours.source} lang={lang} /></dd></div>}
+            {(["price", "hours"] as const).map((k) => <div key={k} className="py-3"><dt className="font-bold">{t[k]}</dt><dd className={p[k] ? "" : "text-soft"}>{p[k]?.[lang] ?? t.unknown}<Cite s={p[k]?.source ?? null} lang={lang} /></dd></div>)}
           </dl>
           <ul className="divide-y divide-line">{rows.map(([label, value, source]) => <li key={label} className="py-3"><span className={value === "unknown" ? "text-soft" : "font-bold"}>{label}</span><Cite s={source} lang={lang} /></li>)}</ul>
-          {known.every((f) => f.value === "unknown") && <p className="mt-3 text-sm text-soft">{t.unknown}</p>}
           <div className="mt-6"><FeaturedSlot lang={lang} /></div>
         </section>
       </div>
@@ -160,6 +160,9 @@ export function PlacePage({ lang, category, id }: { lang: Lang; category: string
   </>);
 }
 
-export function NotFoundPage({ lang }: { lang: Lang }) {
-  return (<><Header lang={lang} other={homePath(OTHER[lang])} /><main className="px-4 py-24 text-center"><h1 className="text-3xl font-black">{DICT[lang].notFound}</h1><Link className="mt-4 inline-block font-bold underline" href={homePath(lang)}>{DICT[lang].goMap}</Link></main></>);
+export function NotFoundPage() {
+  return (<><Header lang="es" other={homePath("en")} /><main className="px-4 py-24 text-center">
+    <h1 className="text-3xl font-black">{DICT.es.notFound}</h1><Link className="mt-3 inline-block py-2 font-bold underline" href={homePath("es")}>{DICT.es.goMap}</Link>
+    <div lang="en" className="mt-10"><p className="text-xl font-bold">{DICT.en.notFound}</p><a className="mt-2 inline-block py-2 font-bold underline" href={homePath("en")}>{DICT.en.goMap}</a></div>
+  </main></>);
 }
