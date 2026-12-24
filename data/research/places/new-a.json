@@ -286,13 +286,8 @@
     "text_es": "Reserva privada junto al Chirripó con senderos marcados de moderados a exigentes, desde paseos de 10 minutos hasta caminatas de todo el día. Hay una catarata a 10 minutos del centro de visitantes.",
     "text_en": "Private reserve next to Chirripó with marked trails from moderate to strenuous, from 10-minute walks to all-day hikes. A waterfall is 10 minutes from the welcome center.",
     "kids": {
-      "value": "yes",
-      "source": {
-        "name": "Cloudbridge Nature Reserve",
-        "url": "https://www.cloudbridge.org/visit/",
-        "published": null,
-        "checked_on": "2026-12-23"
-      }
+      "value": "unknown",
+      "source": null
     },
     "free": {
       "value": "no",
@@ -1262,16 +1257,11 @@
         }
       }
     ],
-    "text_es": "Río de rápidos clase II y III cerca de Quepos, con temporada de rafting de mayo a enero.",
-    "text_en": "River with class II and III rapids near Quepos, with a rafting season from May to January.",
+    "text_es": "Río de rápidos clase II y III cerca de Quepos, con temporada de rafting de mayo a enero. Un operador pide más de 8 años.",
+    "text_en": "River with class II and III rapids near Quepos, with a rafting season from May to January. One operator requires children to be over 8.",
     "kids": {
-      "value": "yes",
-      "source": {
-        "name": "Costarica.org",
-        "url": "https://costarica.org/rivers/savegre/",
-        "published": null,
-        "checked_on": "2026-12-23"
-      }
+      "value": "unknown",
+      "source": null
     },
     "free": {
       "value": "unknown",

@@ -24,16 +24,11 @@
         }
       }
     ],
-    "text_es": "Río de rafting con rápidos de clase III y IV. En setiembre y octubre el caudal es más alto y a veces se cancelan los viajes.",
-    "text_en": "A rafting river with class III and IV rapids. Water is highest in September and October, and trips are sometimes cancelled.",
+    "text_es": "Río de rafting con rápidos de clase III y IV. En setiembre y octubre el caudal es más alto y a veces se cancelan los viajes. Un operador pide 9 años o más.",
+    "text_en": "A rafting river with class III and IV rapids. Water is highest in September and October, and trips are sometimes cancelled. One operator requires age 9 or older.",
     "kids": {
-      "value": "yes",
-      "source": {
-        "name": "Pacuare Lodge",
-        "url": "https://www.pacuarelodge.com/rafting/",
-        "published": "2025-11-13",
-        "checked_on": "2026-12-23"
-      }
+      "value": "unknown",
+      "source": null
     },
     "free": {
       "value": "unknown",
@@ -617,13 +612,8 @@
     "text_es": "Playa de arena formada por conchas trituradas y agua clara. El acceso público es por playa Brasilito, desde donde se camina unos diez minutos.",
     "text_en": "A beach made of crushed shells with clear water. Public access is through Brasilito beach, followed by a walk of about ten minutes.",
     "kids": {
-      "value": "yes",
-      "source": {
-        "name": "Teletica",
-        "url": "https://www.teletica.com/nacional/asi-se-formo-playa-conchal-el-tesoro-de-guanacaste-donde-la-arena-es-de-conchas_414030",
-        "published": "2026-07-23",
-        "checked_on": "2026-12-23"
-      }
+      "value": "unknown",
+      "source": null
     },
     "free": {
       "value": "unknown",
@@ -1653,8 +1643,7 @@
     "coord_quality": "osm",
     "coord_ref": "way/413725558",
     "categories": [
-      "beaches",
-      "pets"
+      "beaches"
     ],
     "subcategories": [
       {
@@ -1663,15 +1652,6 @@
           "name": "ICT / I. Arozarena, Atlas de playas de Costa Rica con énfasis en la seguridad",
           "url": "https://ict.go.cr/en/documents/atlas-de-playas/2558-atlas-de-playas-costa-rica-1/file.html",
           "published": "2018",
-          "checked_on": "2026-12-23"
-        }
-      },
-      {
-        "id": "dog-beach",
-        "source": {
-          "name": "El Diario de Chichi",
-          "url": "https://eldiariodechichi.com/costa-rica-tips-de-viaje-pet-friendly/",
-          "published": "2022-03-23",
           "checked_on": "2026-12-23"
         }
       }
@@ -1687,13 +1667,8 @@
       "source": null
     },
     "dogs": {
-      "value": "welcome",
-      "source": {
-        "name": "El Diario de Chichi",
-        "url": "https://eldiariodechichi.com/costa-rica-tips-de-viaje-pet-friendly/",
-        "published": "2022-03-23",
-        "checked_on": "2026-12-23"
-      }
+      "value": "unknown",
+      "source": null
     },
     "warnings": {
       "4x4": {

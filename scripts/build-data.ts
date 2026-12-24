@@ -2,6 +2,7 @@
 // Merges data/research/places/*.json with data/photos.json into data/build/places.json.
 // With no research files yet, falls back to the prototype list with every detail unknown.
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { hasWater } from "../src/lib/filter.ts";
 import { PlaceSchema, WARNINGS, type Place } from "../src/lib/schema.ts";
 
 const read = (f: string) => JSON.parse(readFileSync(f, "utf8"));
@@ -33,6 +34,20 @@ for (const item of input) {
   for (const f of [p.kids, p.free, p.dogs, ...Object.values(p.warnings)] as { value: string; source: { checked_on: string } | null }[]) {
     if (f.source && Date.now() - Date.parse(f.source.checked_on) > YEAR) { f.value = "unknown"; f.source = null; stale++; }
   }
+  const old = (s: { checked_on: string }) => Date.now() - Date.parse(s.checked_on) > YEAR;
+  if (p.price && old(p.price.source)) { p.price = null; stale++; }
+  if (p.hours && old(p.hours.source)) { p.hours = null; stale++; }
+  if (p.warnings["strong-currents"].value === "yes" && p.kids.value === "yes" && hasWater(p.categories)) {
+    console.log(`${p.id}: "good for kids" reset, strong currents reported`);
+    p.kids = { value: "unknown", source: null };
+  }
+  // Never suggest a swim where a source reports strong currents.
+  const swim = ["swimming-allowed", "swimming-holes", "calm-water"];
+  p.subcategories = p.subcategories.filter((s) => {
+    const risky = p.warnings["strong-currents"].value === "yes" && swim.includes(s.id);
+    if (risky) console.log(`${p.id}: dropped ${s.id}, strong currents reported`);
+    return !risky && !old(s.source);
+  });
   seen.set(p.id, p);
 }
 mkdirSync("data/build", { recursive: true });

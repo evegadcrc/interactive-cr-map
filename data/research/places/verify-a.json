@@ -1,2691 +1,2691 @@
 [
- {
-  "id": "volcan-arenal",
-  "country": "cr",
-  "name": "Volcán Arenal",
-  "name_en": null,
-  "province": "Alajuela",
-  "area": "La Fortuna",
-  "lat": 10.46208,
-  "lon": -84.70341,
-  "coord_quality": "osm",
-  "coord_ref": "node/276216895",
-  "categories": [
-   "mountains",
-   "parks"
-  ],
-  "subcategories": [
-   {
-    "id": "hiking-easy",
-    "source": {
-     "name": "Two Weeks in Costa Rica",
-     "url": "https://www.twoweeksincostarica.com/hiking-in-arenal-national-park/",
-     "published": "2026-11-11",
-     "checked_on": "2026-12-23"
-    }
-   }
-  ],
-  "text_es": "Parque nacional al pie del volcán Arenal, con senderos para ver el bosque y las antiguas coladas de lava. El sector Península tiene senderos pavimentados y vista al lago Arenal.",
-  "text_en": "National park at the foot of Arenal Volcano, with trails through forest and old lava flows. The Peninsula sector has paved trails and views of Lake Arenal.",
-  "kids": {
-   "value": "yes",
-   "source": {
-    "name": "Two Weeks in Costa Rica",
-    "url": "https://www.twoweeksincostarica.com/hiking-in-arenal-national-park/",
-    "published": "2026-11-11",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "free": {
-   "value": "no",
-   "source": {
-    "name": "El Observador, tarifas SINAC",
-    "url": "https://observador.cr/prepare-su-visita-estos-son-los-13-parques-nacionales-que-venden-entradas-por-internet/",
-    "published": "2024-01-07",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "dogs": {
-   "value": "not-allowed",
-   "source": {
-    "name": "ICT, folleto PN Volcán Arenal",
-    "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/18_PN%20Volc%C3%A1n%20Arenal.pdf",
-    "published": "2023",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "warnings": {
-   "4x4": {
-    "value": "unknown",
-    "source": null
-   },
-   "rainy-season": {
-    "value": "unknown",
-    "source": null
-   },
-   "strong-currents": {
-    "value": "unknown",
-    "source": null
-   },
-   "booking-required": {
-    "value": "unknown",
-    "source": null
-   },
-   "guide-required": {
-    "value": "unknown",
-    "source": null
-   }
-  },
-  "price": {
-   "es": "SINAC: adultos ₡1.130 nacionales y residentes, US$13,56 no residentes; niños de 2 a 12 años ₡565 o US$5,65.",
-   "en": "SINAC: adults ₡1,130 nationals and residents, US$13.56 non-residents; ages 2 to 12 ₡565 or US$5.65.",
-   "source": {
-    "name": "El Observador, tarifas SINAC",
-    "url": "https://observador.cr/prepare-su-visita-estos-son-los-13-parques-nacionales-que-venden-entradas-por-internet/",
-    "published": "2024-01-07",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "hours": {
-   "es": "Todos los días de 8:00 a. m. a 4:00 p. m.",
-   "en": "Daily 8 a.m. to 4 p.m.",
-   "source": {
-    "name": "Visit Costa Rica",
-    "url": "https://visitcostarica.com/where-to-go/protected-areas/arenal-volcano-national-park",
-    "published": null,
-    "checked_on": "2026-12-23"
-   }
-  },
-  "official_url": null,
-  "videos": [],
-  "links": [
-   {
-    "name": "Visit Costa Rica",
-    "url": "https://visitcostarica.com/where-to-go/protected-areas/arenal-volcano-national-park",
-    "published": null,
-    "checked_on": "2026-12-23"
-   },
-   {
-    "name": "ICT, folleto PN Volcán Arenal",
-    "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/18_PN%20Volc%C3%A1n%20Arenal.pdf",
-    "published": "2023",
-    "checked_on": "2026-12-23"
-   },
-   {
-    "name": "Two Weeks in Costa Rica",
-    "url": "https://www.twoweeksincostarica.com/hiking-in-arenal-national-park/",
-    "published": "2026-11-11",
-    "checked_on": "2026-12-23"
-   }
-  ]
- },
- {
-  "id": "cerro-chirripo",
-  "country": "cr",
-  "name": "Cerro Chirripó",
-  "name_en": null,
-  "province": "San José",
-  "area": "San Gerardo de Rivas",
-  "lat": 9.48431,
-  "lon": -83.48858,
-  "coord_quality": "osm",
-  "coord_ref": "node/5923178557",
-  "categories": [
-   "mountains",
-   "parks"
-  ],
-  "subcategories": [
-   {
-    "id": "hiking-hard",
-    "source": {
-     "name": "ICT, folleto PN Chirripó",
-     "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/5_PN%20Chirripo.pdf",
-     "published": "2023",
-     "checked_on": "2026-12-23"
-    }
-   }
-  ],
-  "text_es": "El cerro más alto del país, con lagunas y valles de origen glaciar. Necesita reservación y debe registrarse en la oficina del parque el día antes de subir.",
-  "text_en": "The country's highest peak, with glacial lakes and valleys. You need a reservation and must check in at the park office the day before climbing.",
-  "kids": {
-   "value": "unknown",
-   "source": null
-  },
-  "free": {
-   "value": "no",
-   "source": {
-    "name": "El Observador, tarifas SINAC",
-    "url": "https://observador.cr/prepare-su-visita-estos-son-los-13-parques-nacionales-que-venden-entradas-por-internet/",
-    "published": "2024-01-07",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "dogs": {
-   "value": "not-allowed",
-   "source": {
-    "name": "El Observador",
-    "url": "https://observador.cr/ojo-estas-son-las-nuevas-reglas-para-visitar-el-chirripo/",
-    "published": "2022-12-18",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "warnings": {
-   "4x4": {
-    "value": "unknown",
-    "source": null
-   },
-   "rainy-season": {
-    "value": "unknown",
-    "source": null
-   },
-   "strong-currents": {
-    "value": "unknown",
-    "source": null
-   },
-   "booking-required": {
-    "value": "yes",
-    "source": {
-     "name": "El Observador",
-     "url": "https://observador.cr/ojo-estas-son-las-nuevas-reglas-para-visitar-el-chirripo/",
-     "published": "2022-12-18",
-     "checked_on": "2026-12-23"
-    }
-   },
-   "guide-required": {
-    "value": "unknown",
-    "source": null
-   }
-  },
-  "price": null,
-  "hours": {
-   "es": "Ingreso al sendero de 3:00 a. m. a 10:00 a. m.",
-   "en": "Trail entry from 3:00 to 10:00 a.m.",
-   "source": {
-    "name": "ICT, folleto PN Chirripó",
-    "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/5_PN%20Chirripo.pdf",
-    "published": "2023",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "official_url": "https://serviciosenlinea.sinac.go.cr/",
-  "videos": [],
-  "links": [
-   {
-    "name": "ICT, folleto PN Chirripó",
-    "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/5_PN%20Chirripo.pdf",
-    "published": "2023",
-    "checked_on": "2026-12-23"
-   },
-   {
-    "name": "Visit Costa Rica",
-    "url": "https://visitcostarica.com/where-to-go/protected-areas/chirripo-national-park",
-    "published": null,
-    "checked_on": "2026-12-23"
-   },
-   {
-    "name": "El Observador",
-    "url": "https://observador.cr/ojo-estas-son-las-nuevas-reglas-para-visitar-el-chirripo/",
-    "published": "2022-12-18",
-    "checked_on": "2026-12-23"
-   }
-  ]
- },
- {
-  "id": "volcan-irazu",
-  "country": "cr",
-  "name": "Volcán Irazú",
-  "name_en": null,
-  "province": "Cartago",
-  "area": "Potrero Cerrado",
-  "lat": 9.97629,
-  "lon": -83.85422,
-  "coord_quality": "osm",
-  "coord_ref": "node/4712036441",
-  "categories": [
-   "mountains",
-   "parks"
-  ],
-  "subcategories": [
-   {
-    "id": "wheelchair-access",
-    "source": {
-     "name": "The Tico Times",
-     "url": "https://ticotimes.net/?p=162681",
-     "published": "2023-01-23",
-     "checked_on": "2026-12-23"
-    }
-   }
-  ],
-  "text_es": "Se llega en carro casi hasta el cráter por camino pavimentado, con miradores y rampas. Hace mucho frío: lleve abrigo. Los tiquetes se compran en línea antes de ir.",
-  "text_en": "A paved road takes you almost to the crater, with lookouts and ramps. It is very cold, so bring warm layers. Tickets must be bought online before you go.",
-  "kids": {
-   "value": "yes",
-   "source": {
-    "name": "Two Weeks in Costa Rica",
-    "url": "https://www.twoweeksincostarica.com/irazu-volcano/",
-    "published": "2025-07-17",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "free": {
-   "value": "no",
-   "source": {
-    "name": "El Observador, tarifas SINAC",
-    "url": "https://observador.cr/prepare-su-visita-estos-son-los-13-parques-nacionales-que-venden-entradas-por-internet/",
-    "published": "2024-01-07",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "dogs": {
-   "value": "not-allowed",
-   "source": {
-    "name": "ICT, folleto PN Volcán Irazú",
-    "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/19_PN%20Volc%C3%A1n%20Irazu.pdf",
-    "published": "2023",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "warnings": {
-   "4x4": {
-    "value": "no",
-    "source": {
-     "name": "Two Weeks in Costa Rica",
-     "url": "https://www.twoweeksincostarica.com/irazu-volcano/",
-     "published": "2025-07-17",
-     "checked_on": "2026-12-23"
-    }
-   },
-   "rainy-season": {
-    "value": "unknown",
-    "source": null
-   },
-   "strong-currents": {
-    "value": "unknown",
-    "source": null
-   },
-   "booking-required": {
-    "value": "yes",
-    "source": {
-     "name": "ICT, folleto PN Volcán Irazú",
-     "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/19_PN%20Volc%C3%A1n%20Irazu.pdf",
-     "published": "2023",
-     "checked_on": "2026-12-23"
-    }
-   },
-   "guide-required": {
-    "value": "unknown",
-    "source": null
-   }
-  },
-  "price": {
-   "es": "SINAC: adultos ₡1.130 nacionales y residentes, US$13,56 no residentes; niños de 2 a 12 años ₡565 o US$5,65.",
-   "en": "SINAC: adults ₡1,130 nationals and residents, US$13.56 non-residents; ages 2 to 12 ₡565 or US$5.65.",
-   "source": {
-    "name": "El Observador, tarifas SINAC",
-    "url": "https://observador.cr/prepare-su-visita-estos-son-los-13-parques-nacionales-que-venden-entradas-por-internet/",
-    "published": "2024-01-07",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "hours": {
-   "es": "Todos los días de 8:00 a. m. a 3:30 p. m., incluidos feriados.",
-   "en": "Daily 8 a.m. to 3:30 p.m., holidays included.",
-   "source": {
-    "name": "Visit Costa Rica",
-    "url": "https://visitcostarica.com/where-to-go/protected-areas/irazu-volcano-national-park",
-    "published": null,
-    "checked_on": "2026-12-23"
-   }
-  },
-  "official_url": "https://serviciosenlinea.sinac.go.cr/",
-  "videos": [],
-  "links": [
-   {
-    "name": "Visit Costa Rica",
-    "url": "https://visitcostarica.com/where-to-go/protected-areas/irazu-volcano-national-park",
-    "published": null,
-    "checked_on": "2026-12-23"
-   },
-   {
-    "name": "ICT, folleto PN Volcán Irazú",
-    "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/19_PN%20Volc%C3%A1n%20Irazu.pdf",
-    "published": "2023",
-    "checked_on": "2026-12-23"
-   },
-   {
-    "name": "Two Weeks in Costa Rica",
-    "url": "https://www.twoweeksincostarica.com/irazu-volcano/",
-    "published": "2025-07-17",
-    "checked_on": "2026-12-23"
-   },
-   {
-    "name": "The Tico Times",
-    "url": "https://ticotimes.net/?p=162681",
-    "published": "2023-01-23",
-    "checked_on": "2026-12-23"
-   }
-  ]
- },
- {
-  "id": "volcan-poas",
-  "country": "cr",
-  "name": "Volcán Poás",
-  "name_en": null,
-  "province": "Alajuela",
-  "area": "Poasito",
-  "lat": 10.1907,
-  "lon": -84.23254,
-  "coord_quality": "osm",
-  "coord_ref": "node/430981048",
-  "categories": [
-   "mountains",
-   "parks"
-  ],
-  "subcategories": [],
-  "text_es": "Mirador a un cráter activo. Desde agosto de 2026 hay cupo reducido, casco obligatorio y 20 minutos en el mirador. Puede cerrar sin mucho aviso por actividad volcánica.",
-  "text_en": "Lookout over an active crater. Since August 2026 there is a reduced daily cap, mandatory helmets and 20 minutes at the viewpoint. It can close at short notice.",
-  "kids": {
-   "value": "yes",
-   "source": {
-    "name": "Two Weeks in Costa Rica",
-    "url": "https://www.twoweeksincostarica.com/poas-volcano/",
-    "published": "2022-06-03",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "free": {
-   "value": "no",
-   "source": {
-    "name": "El Observador, tarifas SINAC",
-    "url": "https://observador.cr/prepare-su-visita-estos-son-los-13-parques-nacionales-que-venden-entradas-por-internet/",
-    "published": "2024-01-07",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "dogs": {
-   "value": "unknown",
-   "source": null
-  },
-  "warnings": {
-   "4x4": {
-    "value": "unknown",
-    "source": null
-   },
-   "rainy-season": {
-    "value": "unknown",
-    "source": null
-   },
-   "strong-currents": {
-    "value": "unknown",
-    "source": null
-   },
-   "booking-required": {
-    "value": "yes",
-    "source": {
-     "name": "The Tico Times",
-     "url": "https://ticotimes.net/2026/11/22/costa-rica-poas-rincon-de-la-vieja-volcano-activity-2026",
-     "published": "2026-11-22",
-     "checked_on": "2026-12-23"
-    }
-   },
-   "guide-required": {
-    "value": "unknown",
-    "source": null
-   }
-  },
-  "price": {
-   "es": "SINAC: adultos ₡1.130 nacionales y residentes, US$13,56 no residentes; niños de 2 a 12 años ₡565 o US$5,65.",
-   "en": "SINAC: adults ₡1,130 nationals and residents, US$13.56 non-residents; ages 2 to 12 ₡565 or US$5.65.",
-   "source": {
-    "name": "El Observador, tarifas SINAC",
-    "url": "https://observador.cr/prepare-su-visita-estos-son-los-13-parques-nacionales-que-venden-entradas-por-internet/",
-    "published": "2024-01-07",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "hours": {
-   "es": "Todos los días de 8:00 a. m. a 3:30 p. m.",
-   "en": "Daily 8 a.m. to 3:30 p.m.",
-   "source": {
-    "name": "Visit Costa Rica",
-    "url": "https://visitcostarica.com/where-to-go/protected-areas/poas-volcano-national-park",
-    "published": null,
-    "checked_on": "2026-12-23"
-   }
-  },
-  "official_url": "https://serviciosenlinea.sinac.go.cr/",
-  "videos": [],
-  "links": [
-   {
-    "name": "Visit Costa Rica",
-    "url": "https://visitcostarica.com/where-to-go/protected-areas/poas-volcano-national-park",
-    "published": null,
-    "checked_on": "2026-12-23"
-   },
-   {
-    "name": "The Tico Times",
-    "url": "https://ticotimes.net/2026/08/28/costa-rica-tightens-poas-volcano-visitation-rules-after-eruption",
-    "published": "2026-08-28",
-    "checked_on": "2026-12-23"
-   },
-   {
-    "name": "The Tico Times",
-    "url": "https://ticotimes.net/2026/11/22/costa-rica-poas-rincon-de-la-vieja-volcano-activity-2026",
-    "published": "2026-11-22",
-    "checked_on": "2026-12-23"
-   },
-   {
-    "name": "El Observador",
-    "url": "https://observador.cr/poas-y-rincon-de-la-vieja-concentraron-las-erupciones-de-2026-como-se-encuentran-actualmente/",
-    "published": "2026-11-20",
-    "checked_on": "2026-12-23"
-   }
-  ]
- },
- {
-  "id": "volcan-rincon-de-la-vieja",
-  "country": "cr",
-  "name": "Volcán Rincón de la Vieja",
-  "name_en": null,
-  "province": "Guanacaste",
-  "area": "Curubandé",
-  "lat": 10.83136,
-  "lon": -85.33654,
-  "coord_quality": "osm",
-  "coord_ref": "node/367992484",
-  "categories": [
-   "mountains",
-   "parks",
-   "hot-springs"
-  ],
-  "subcategories": [],
-  "text_es": "El sector Las Pailas tiene pailas de barro y fumarolas, lejos de la cima. El sendero al cráter activo está cerrado por las erupciones. Se llega por unos 10 km de lastre.",
-  "text_en": "The Las Pailas sector has mud pots and steam vents well below the summit. The active crater trail is closed because of eruptions. The last 10 km are gravel.",
-  "kids": {
-   "value": "unknown",
-   "source": null
-  },
-  "free": {
-   "value": "no",
-   "source": {
-    "name": "El Observador, tarifas SINAC",
-    "url": "https://observador.cr/prepare-su-visita-estos-son-los-13-parques-nacionales-que-venden-entradas-por-internet/",
-    "published": "2024-01-07",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "dogs": {
-   "value": "not-allowed",
-   "source": {
-    "name": "ICT, folleto PN Rincón de la Vieja",
-    "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/14_PN%20Rinc%C3%B3n%20de%20la%20Vieja.pdf",
-    "published": "2023",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "warnings": {
-   "4x4": {
-    "value": "unknown",
-    "source": null
-   },
-   "rainy-season": {
-    "value": "unknown",
-    "source": null
-   },
-   "strong-currents": {
-    "value": "unknown",
-    "source": null
-   },
-   "booking-required": {
-    "value": "yes",
-    "source": {
-     "name": "The Tico Times",
-     "url": "https://ticotimes.net/2026/11/22/costa-rica-poas-rincon-de-la-vieja-volcano-activity-2026",
-     "published": "2026-11-22",
-     "checked_on": "2026-12-23"
-    }
-   },
-   "guide-required": {
-    "value": "unknown",
-    "source": null
-   }
-  },
-  "price": {
-   "es": "SINAC: adultos ₡1.130 nacionales y residentes, US$13,56 no residentes; niños de 2 a 12 años ₡565 o US$5,65.",
-   "en": "SINAC: adults ₡1,130 nationals and residents, US$13.56 non-residents; ages 2 to 12 ₡565 or US$5.65.",
-   "source": {
-    "name": "El Observador, tarifas SINAC",
-    "url": "https://observador.cr/prepare-su-visita-estos-son-los-13-parques-nacionales-que-venden-entradas-por-internet/",
-    "published": "2024-01-07",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "hours": {
-   "es": "Las Pailas: martes a domingo de 8:00 a. m. a 3:00 p. m. Santa María: jueves a lunes de 8:00 a. m. a 3:30 p. m.",
-   "en": "Las Pailas: Tuesday to Sunday 8 a.m. to 3 p.m. Santa María: Thursday to Monday 8 a.m. to 3:30 p.m.",
-   "source": {
-    "name": "Visit Costa Rica",
-    "url": "https://visitcostarica.com/where-to-go/protected-areas/rincon-de-la-vieja-volcano-national-park",
-    "published": null,
-    "checked_on": "2026-12-23"
-   }
-  },
-  "official_url": "https://serviciosenlinea.sinac.go.cr/",
-  "videos": [],
-  "links": [
-   {
-    "name": "Visit Costa Rica",
-    "url": "https://visitcostarica.com/where-to-go/protected-areas/rincon-de-la-vieja-volcano-national-park",
-    "published": null,
-    "checked_on": "2026-12-23"
-   },
-   {
-    "name": "ICT, folleto PN Rincón de la Vieja",
-    "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/14_PN%20Rinc%C3%B3n%20de%20la%20Vieja.pdf",
-    "published": "2023",
-    "checked_on": "2026-12-23"
-   },
-   {
-    "name": "The Tico Times",
-    "url": "https://ticotimes.net/2026/11/12/costa-rica-park-trails-closed-high-season",
-    "published": "2026-11-12",
-    "checked_on": "2026-12-23"
-   },
-   {
-    "name": "El Observador",
-    "url": "https://observador.cr/poas-y-rincon-de-la-vieja-concentraron-las-erupciones-de-2026-como-se-encuentran-actualmente/",
-    "published": "2026-11-20",
-    "checked_on": "2026-12-23"
-   }
-  ]
- },
- {
-  "id": "volcan-turrialba",
-  "country": "cr",
-  "name": "Volcán Turrialba",
-  "name_en": null,
-  "province": "Cartago",
-  "area": "La Central, Santa Cruz de Turrialba",
-  "lat": 10.01932,
-  "lon": -83.76315,
-  "coord_quality": "osm",
-  "coord_ref": "node/276219356",
-  "categories": [
-   "mountains",
-   "parks"
-  ],
-  "subcategories": [
-   {
-    "id": "hiking-moderate",
-    "source": {
-     "name": "El Financiero",
-     "url": "https://www.elfinancierocr.com/negocios/vuelven-las-caminatas-al-volcan-turrialba-conozca/DP3IW4UJE5CB7P33RHK3CV5KFA/story/",
-     "published": "2026-12-13",
-     "checked_on": "2026-12-23"
-    }
-   },
-   {
-    "id": "sunrise",
-    "source": {
-     "name": "Delfino.cr",
-     "url": "https://delfino.cr/2026/12/volcan-turrialba-reabrira-al-turismo-el-6-de-diciembre-con-operacion-a-cargo-de-organizacion-comunal",
-     "published": "2026-12-03",
-     "checked_on": "2026-12-23"
-    }
-   }
-  ],
-  "text_es": "Reabrió en diciembre de 2026 solo con caminatas guiadas reservadas por WhatsApp. Se necesita 4x4, casco y ser mayor de 13 años.",
-  "text_en": "Reopened in December 2026 for guided hikes only, booked by WhatsApp. You need a 4x4, a helmet, and visitors must be over 13.",
-  "kids": {
-   "value": "no",
-   "source": {
-    "name": "El Financiero",
-    "url": "https://www.elfinancierocr.com/negocios/vuelven-las-caminatas-al-volcan-turrialba-conozca/DP3IW4UJE5CB7P33RHK3CV5KFA/story/",
-    "published": "2026-12-13",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "free": {
-   "value": "no",
-   "source": {
-    "name": "El Financiero",
-    "url": "https://www.elfinancierocr.com/negocios/vuelven-las-caminatas-al-volcan-turrialba-conozca/DP3IW4UJE5CB7P33RHK3CV5KFA/story/",
-    "published": "2026-12-13",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "dogs": {
-   "value": "not-allowed",
-   "source": {
-    "name": "El Financiero",
-    "url": "https://www.elfinancierocr.com/negocios/vuelven-las-caminatas-al-volcan-turrialba-conozca/DP3IW4UJE5CB7P33RHK3CV5KFA/story/",
-    "published": "2026-12-13",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "warnings": {
-   "4x4": {
-    "value": "yes",
-    "source": {
-     "name": "El Financiero",
-     "url": "https://www.elfinancierocr.com/negocios/vuelven-las-caminatas-al-volcan-turrialba-conozca/DP3IW4UJE5CB7P33RHK3CV5KFA/story/",
-     "published": "2026-12-13",
-     "checked_on": "2026-12-23"
-    }
-   },
-   "rainy-season": {
-    "value": "unknown",
-    "source": null
-   },
-   "strong-currents": {
-    "value": "unknown",
-    "source": null
-   },
-   "booking-required": {
-    "value": "yes",
-    "source": {
-     "name": "El Financiero",
-     "url": "https://www.elfinancierocr.com/negocios/vuelven-las-caminatas-al-volcan-turrialba-conozca/DP3IW4UJE5CB7P33RHK3CV5KFA/story/",
-     "published": "2026-12-13",
-     "checked_on": "2026-12-23"
-    }
-   },
-   "guide-required": {
-    "value": "yes",
-    "source": {
-     "name": "Delfino.cr",
-     "url": "https://delfino.cr/2026/12/volcan-turrialba-reabrira-al-turismo-el-6-de-diciembre-con-operacion-a-cargo-de-organizacion-comunal",
-     "published": "2026-12-03",
-     "checked_on": "2026-12-23"
-    }
-   }
-  },
-  "price": {
-   "es": "Caminata diurna ₡10.000 nacionales y ₡13.000 extranjeros, más entrada SINAC de ₡1.130 o US$13,56 (solo tarjeta).",
-   "en": "Day hike ₡10,000 nationals and ₡13,000 foreigners, plus SINAC entry of ₡1,130 or US$13.56 (card only).",
-   "source": {
-    "name": "El Financiero",
-    "url": "https://www.elfinancierocr.com/negocios/vuelven-las-caminatas-al-volcan-turrialba-conozca/DP3IW4UJE5CB7P33RHK3CV5KFA/story/",
-    "published": "2026-12-13",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "hours": {
-   "es": "Caminata diurna todos los días desde las 7:00 a. m., con salidas cada 30 minutos.",
-   "en": "Day hike daily from 7 a.m., departures every 30 minutes.",
-   "source": {
-    "name": "El Financiero",
-    "url": "https://www.elfinancierocr.com/negocios/vuelven-las-caminatas-al-volcan-turrialba-conozca/DP3IW4UJE5CB7P33RHK3CV5KFA/story/",
-    "published": "2026-12-13",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "official_url": null,
-  "videos": [],
-  "links": [
-   {
-    "name": "El Financiero",
-    "url": "https://www.elfinancierocr.com/negocios/vuelven-las-caminatas-al-volcan-turrialba-conozca/DP3IW4UJE5CB7P33RHK3CV5KFA/story/",
-    "published": "2026-12-13",
-    "checked_on": "2026-12-23"
-   },
-   {
-    "name": "Delfino.cr",
-    "url": "https://delfino.cr/2026/12/volcan-turrialba-reabrira-al-turismo-el-6-de-diciembre-con-operacion-a-cargo-de-organizacion-comunal",
-    "published": "2026-12-03",
-    "checked_on": "2026-12-23"
-   }
-  ]
- },
- {
-  "id": "volcan-barva",
-  "country": "cr",
-  "name": "Volcán Barva",
-  "name_en": null,
-  "province": "Heredia",
-  "area": "Sacramento de Barva",
-  "lat": 10.13398,
-  "lon": -84.10549,
-  "coord_quality": "osm",
-  "coord_ref": "node/582825569",
-  "categories": [
-   "mountains",
-   "parks"
-  ],
-  "subcategories": [],
-  "text_es": "Sector del Parque Braulio Carrillo con bosque y la laguna Barva en el cráter. El camino de Sacramento se reabrió en diciembre de 2026 después de obras de pavimentación.",
-  "text_en": "Sector of Braulio Carrillo National Park with forest and the Barva crater lake. The Sacramento road reopened in December 2026 after paving works.",
-  "kids": {
-   "value": "unknown",
-   "source": null
-  },
-  "free": {
-   "value": "no",
-   "source": {
-    "name": "El Observador, tarifas SINAC",
-    "url": "https://observador.cr/prepare-su-visita-estos-son-los-13-parques-nacionales-que-venden-entradas-por-internet/",
-    "published": "2024-01-07",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "dogs": {
-   "value": "not-allowed",
-   "source": {
-    "name": "ICT, folleto PN Braulio Carrillo",
-    "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/2_PN%20Braulio%20Carrillo.pdf",
-    "published": "2023",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "warnings": {
-   "4x4": {
-    "value": "unknown",
-    "source": null
-   },
-   "rainy-season": {
-    "value": "unknown",
-    "source": null
-   },
-   "strong-currents": {
-    "value": "unknown",
-    "source": null
-   },
-   "booking-required": {
-    "value": "unknown",
-    "source": null
-   },
-   "guide-required": {
-    "value": "unknown",
-    "source": null
-   }
-  },
-  "price": {
-   "es": "SINAC: adultos ₡1.130 nacionales y residentes, US$13,56 no residentes; niños de 2 a 12 años ₡565 o US$5,65.",
-   "en": "SINAC: adults ₡1,130 nationals and residents, US$13.56 non-residents; ages 2 to 12 ₡565 or US$5.65.",
-   "source": {
-    "name": "El Observador, tarifas SINAC",
-    "url": "https://observador.cr/prepare-su-visita-estos-son-los-13-parques-nacionales-que-venden-entradas-por-internet/",
-    "published": "2024-01-07",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "hours": {
-   "es": "Todos los días de 8:00 a. m. a 3:30 p. m.; último ingreso a senderos 3:00 p. m.",
-   "en": "Daily 8 a.m. to 3:30 p.m.; last trail access 3 p.m.",
-   "source": {
-    "name": "ICT, folleto PN Braulio Carrillo",
-    "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/2_PN%20Braulio%20Carrillo.pdf",
-    "published": "2023",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "official_url": "https://serviciosenlinea.sinac.go.cr/",
-  "videos": [],
-  "links": [
-   {
-    "name": "Visit Costa Rica",
-    "url": "https://visitcostarica.com/where-to-go/protected-areas/braulio-carrillo-national-park",
-    "published": null,
-    "checked_on": "2026-12-23"
-   },
-   {
-    "name": "ICT, folleto PN Braulio Carrillo",
-    "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/2_PN%20Braulio%20Carrillo.pdf",
-    "published": "2023",
-    "checked_on": "2026-12-23"
-   },
-   {
-    "name": "Teletica",
-    "url": "https://teletica.com/nacional/camino-en-sacramento-de-barva-reabre-y-facilita-acceso-al-volcan-barva_422182",
-    "published": "2026-12-01",
-    "checked_on": "2026-12-23"
-   },
-   {
-    "name": "The Tico Times",
-    "url": "https://ticotimes.net/2026/04/12/costa-ricas-barva-volcano-access-restricted-for-several-months",
-    "published": "2026-04-12",
-    "checked_on": "2026-12-23"
-   }
-  ]
- },
- {
-  "id": "cerro-de-la-muerte",
-  "country": "cr",
-  "name": "Cerro de la Muerte",
-  "name_en": null,
-  "province": "San José",
-  "area": "Interamericana Sur, km 89",
-  "lat": 9.567,
-  "lon": -83.75,
-  "coord_quality": "source",
-  "coord_ref": "https://en.wikipedia.org/wiki/Cerro_de_la_Muerte",
-  "categories": [
-   "mountains"
-  ],
-  "subcategories": [],
-  "text_es": "Macizo de unos 3.450 m junto a la Interamericana Sur, con vegetación de páramo en lo alto. El clima es muy frío y cambia rápido.",
-  "text_en": "Massif of about 3,450 m beside the Interamericana Sur, with páramo vegetation on top. It is very cold and the weather changes fast.",
-  "kids": {
-   "value": "unknown",
-   "source": null
-  },
-  "free": {
-   "value": "unknown",
-   "source": null
-  },
-  "dogs": {
-   "value": "unknown",
-   "source": null
-  },
-  "warnings": {
-   "4x4": {
-    "value": "unknown",
-    "source": null
-   },
-   "rainy-season": {
-    "value": "unknown",
-    "source": null
-   },
-   "strong-currents": {
-    "value": "unknown",
-    "source": null
-   },
-   "booking-required": {
-    "value": "unknown",
-    "source": null
-   },
-   "guide-required": {
-    "value": "unknown",
-    "source": null
-   }
-  },
-  "price": null,
-  "hours": null,
-  "official_url": null,
-  "videos": [],
-  "links": [
-   {
-    "name": "Wikipedia",
-    "url": "https://en.wikipedia.org/wiki/Cerro_de_la_Muerte",
-    "published": "2026-10-17",
-    "checked_on": "2026-12-23"
-   }
-  ]
- },
- {
-  "id": "san-gerardo-de-dota",
-  "country": "cr",
-  "name": "San Gerardo de Dota",
-  "name_en": null,
-  "province": "San José",
-  "area": "Dota",
-  "lat": 9.55,
-  "lon": -83.8,
-  "coord_quality": "approx",
-  "coord_ref": null,
-  "categories": [
-   "mountains",
-   "rivers"
-  ],
-  "subcategories": [
-   {
-    "id": "birdwatching",
-    "source": {
-     "name": "Costa Rica Vibes",
-     "url": "https://www.costaricavibes.com/san-gerardo-de-dota/",
-     "published": "2026-12-18",
-     "checked_on": "2026-12-23"
-    }
-   }
-  ],
-  "text_es": "Valle de montaña fresco, conocido por los quetzales y la caminata a la catarata del río Savegre. La última bajada es de tierra y muy empinada.",
-  "text_en": "Cool mountain valley known for quetzals and the hike to the Savegre River waterfall. The last stretch down is unpaved and very steep.",
-  "kids": {
-   "value": "unknown",
-   "source": null
-  },
-  "free": {
-   "value": "unknown",
-   "source": null
-  },
-  "dogs": {
-   "value": "unknown",
-   "source": null
-  },
-  "warnings": {
-   "4x4": {
-    "value": "unknown",
-    "source": null
-   },
-   "rainy-season": {
-    "value": "unknown",
-    "source": null
-   },
-   "strong-currents": {
-    "value": "unknown",
-    "source": null
-   },
-   "booking-required": {
-    "value": "unknown",
-    "source": null
-   },
-   "guide-required": {
-    "value": "unknown",
-    "source": null
-   }
-  },
-  "price": null,
-  "hours": null,
-  "official_url": null,
-  "videos": [],
-  "links": [
-   {
-    "name": "Costa Rica Vibes",
-    "url": "https://www.costaricavibes.com/san-gerardo-de-dota/",
-    "published": "2026-12-18",
-    "checked_on": "2026-12-23"
-   }
-  ]
- },
- {
-  "id": "monteverde",
-  "country": "cr",
-  "name": "Monteverde",
-  "name_en": null,
-  "province": "Puntarenas",
-  "area": "Santa Elena de Monteverde",
-  "lat": 10.3,
-  "lon": -84.8,
-  "coord_quality": "approx",
-  "coord_ref": null,
-  "categories": [
-   "mountains"
-  ],
-  "subcategories": [],
-  "text_es": "Bosque nuboso con senderos y caminatas guiadas de día y de noche. La reserva vende tiquetes solo en línea, con hora fija y cupo limitado.",
-  "text_en": "Cloud forest with trails and guided walks by day and night. The reserve sells tickets online only, with a set time and limited capacity.",
-  "kids": {
-   "value": "yes",
-   "source": {
-    "name": "Visit Costa Rica",
-    "url": "https://www.visitcostarica.com/llms/attractions/monte-verde-cloud-forest.md",
-    "published": null,
-    "checked_on": "2026-12-23"
-   }
-  },
-  "free": {
-   "value": "no",
-   "source": {
-    "name": "Reserva Bosque Nuboso Monteverde",
-    "url": "https://cloudforestmonteverde.com/",
-    "published": null,
-    "checked_on": "2026-12-23"
-   }
-  },
-  "dogs": {
-   "value": "unknown",
-   "source": null
-  },
-  "warnings": {
-   "4x4": {
-    "value": "unknown",
-    "source": null
-   },
-   "rainy-season": {
-    "value": "unknown",
-    "source": null
-   },
-   "strong-currents": {
-    "value": "unknown",
-    "source": null
-   },
-   "booking-required": {
-    "value": "yes",
-    "source": {
-     "name": "Reserva Bosque Nuboso Monteverde",
-     "url": "https://cloudforestmonteverde.com/",
-     "published": null,
-     "checked_on": "2026-12-23"
-    }
-   },
-   "guide-required": {
-    "value": "unknown",
-    "source": null
-   }
-  },
-  "price": {
-   "es": "Reserva Bosque Nuboso: caminata desde US$29; caminata nocturna US$49 (adulto extranjero).",
-   "en": "Cloud Forest Reserve: walk from US$29; night walk US$49 (international adult).",
-   "source": {
-    "name": "Reserva Bosque Nuboso Monteverde",
-    "url": "https://cloudforestmonteverde.com/",
-    "published": null,
-    "checked_on": "2026-12-23"
-   }
-  },
-  "hours": {
-   "es": "Centro de visitantes de 6:00 a. m. a 4:00 p. m.",
-   "en": "Visitor center 6 a.m. to 4 p.m.",
-   "source": {
-    "name": "Reserva Bosque Nuboso Monteverde",
-    "url": "https://cloudforestmonteverde.com/",
-    "published": null,
-    "checked_on": "2026-12-23"
-   }
-  },
-  "official_url": "https://cloudforestmonteverde.com/",
-  "videos": [],
-  "links": [
-   {
-    "name": "Reserva Bosque Nuboso Monteverde",
-    "url": "https://cloudforestmonteverde.com/",
-    "published": null,
-    "checked_on": "2026-12-23"
-   },
-   {
-    "name": "Visit Costa Rica",
-    "url": "https://www.visitcostarica.com/llms/attractions/monte-verde-cloud-forest.md",
-    "published": null,
-    "checked_on": "2026-12-23"
-   }
-  ]
- },
- {
-  "id": "volcan-miravalles",
-  "country": "cr",
-  "name": "Volcán Miravalles",
-  "name_en": null,
-  "province": "Guanacaste",
-  "area": "Guayabo de Bagaces",
-  "lat": 10.71494,
-  "lon": -85.20528,
-  "coord_quality": "osm",
-  "coord_ref": "node/3934625926",
-  "categories": [
-   "mountains",
-   "hot-springs"
-  ],
-  "subcategories": [
-   {
-    "id": "hot-springs-paid",
-    "source": {
-     "name": "Vamos Rent-A-Car",
-     "url": "https://vamosrentacar.com/blog/miravalles-volcano/",
-     "published": "2026-11-13",
-     "checked_on": "2026-12-23"
-    }
-   },
-   {
-    "id": "hot-springs-family",
-    "source": {
-     "name": "Vamos Rent-A-Car",
-     "url": "https://vamosrentacar.com/blog/miravalles-volcano/",
-     "published": "2026-11-13",
-     "checked_on": "2026-12-23"
-    }
-   }
-  ],
-  "text_es": "Zona geotérmica en las faldas del volcán, con fincas privadas de aguas termales y barro. La subida al cráter no está abierta al público.",
-  "text_en": "Geothermal area on the volcano's slopes, with private hot spring and mud bath sites. The summit crater is not open to the public.",
-  "kids": {
-   "value": "yes",
-   "source": {
-    "name": "Vamos Rent-A-Car",
-    "url": "https://vamosrentacar.com/blog/miravalles-volcano/",
-    "published": "2026-11-13",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "free": {
-   "value": "no",
-   "source": {
-    "name": "Vamos Rent-A-Car",
-    "url": "https://vamosrentacar.com/blog/miravalles-volcano/",
-    "published": "2026-11-13",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "dogs": {
-   "value": "unknown",
-   "source": null
-  },
-  "warnings": {
-   "4x4": {
-    "value": "unknown",
-    "source": null
-   },
-   "rainy-season": {
-    "value": "yes",
-    "source": {
-     "name": "Vamos Rent-A-Car",
-     "url": "https://vamosrentacar.com/blog/miravalles-volcano/",
-     "published": "2026-11-13",
-     "checked_on": "2026-12-23"
-    }
-   },
-   "strong-currents": {
-    "value": "unknown",
-    "source": null
-   },
-   "booking-required": {
-    "value": "unknown",
-    "source": null
-   },
-   "guide-required": {
-    "value": "unknown",
-    "source": null
-   }
-  },
-  "price": {
-   "es": "Las Hornillas: cerca de US$30 por persona (pozas, barro y sendero).",
-   "en": "Las Hornillas: about US$30 per person (pools, mud and trail).",
-   "source": {
-    "name": "Vamos Rent-A-Car",
-    "url": "https://vamosrentacar.com/blog/miravalles-volcano/",
-    "published": "2026-11-13",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "hours": null,
-  "official_url": null,
-  "videos": [],
-  "links": [
-   {
-    "name": "Vamos Rent-A-Car",
-    "url": "https://vamosrentacar.com/blog/miravalles-volcano/",
-    "published": "2026-11-13",
-    "checked_on": "2026-12-23"
-   },
-   {
-    "name": "El Financiero",
-    "url": "https://www.elfinancierocr.com/lab-de-ideas/las-hornillas-el-rincon-de-guanacaste-donde/GE33LFYT4NGTRM4YKH3T5XZE3A/story/",
-    "published": "2026-06-19",
-    "checked_on": "2026-12-23"
-   }
-  ]
- },
- {
-  "id": "catarata-rio-celeste",
-  "country": "cr",
-  "name": "Catarata Río Celeste",
-  "name_en": null,
-  "province": "Alajuela",
-  "area": "Río Celeste, Guatuso",
-  "lat": 10.70358,
-  "lon": -84.99077,
-  "coord_quality": "osm",
-  "coord_ref": "node/2338504781",
-  "categories": [
-   "waterfalls",
-   "rivers",
-   "parks"
-  ],
-  "subcategories": [],
-  "text_es": "Catarata de agua celeste dentro del Parque Volcán Tenorio. No se permite meterse al agua, y después de aguaceros puede verse café.",
-  "text_en": "Sky-blue waterfall inside Tenorio Volcano National Park. Getting into the water is not allowed, and after downpours it can look brown.",
-  "kids": {
-   "value": "unknown",
-   "source": null
-  },
-  "free": {
-   "value": "no",
-   "source": {
-    "name": "El Observador, tarifas SINAC",
-    "url": "https://observador.cr/prepare-su-visita-estos-son-los-13-parques-nacionales-que-venden-entradas-por-internet/",
-    "published": "2024-01-07",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "dogs": {
-   "value": "not-allowed",
-   "source": {
-    "name": "ICT, folleto PN Volcán Tenorio",
-    "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/21_PN%20Volc%C3%A1n%20Tenorio.pdf",
-    "published": "2023",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "warnings": {
-   "4x4": {
-    "value": "unknown",
-    "source": null
-   },
-   "rainy-season": {
-    "value": "yes",
-    "source": {
-     "name": "The Tico Times",
-     "url": "https://ticotimes.net/2015/04/21/rio-celeste-dont-it-make-my-brown-river-blue",
-     "published": "2015-04-21",
-     "checked_on": "2026-12-23"
-    }
-   },
-   "strong-currents": {
-    "value": "unknown",
-    "source": null
-   },
-   "booking-required": {
-    "value": "unknown",
-    "source": null
-   },
-   "guide-required": {
-    "value": "unknown",
-    "source": null
-   }
-  },
-  "price": {
-   "es": "SINAC: adultos ₡1.130 nacionales y residentes, US$13,56 no residentes; niños de 2 a 12 años ₡565 o US$5,65.",
-   "en": "SINAC: adults ₡1,130 nationals and residents, US$13.56 non-residents; ages 2 to 12 ₡565 or US$5.65.",
-   "source": {
-    "name": "El Observador, tarifas SINAC",
-    "url": "https://observador.cr/prepare-su-visita-estos-son-los-13-parques-nacionales-que-venden-entradas-por-internet/",
-    "published": "2024-01-07",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "hours": {
-   "es": "Todos los días; ingreso de 8:00 a. m. a 2:00 p. m., salida a las 4:00 p. m.",
-   "en": "Daily; entry 8 a.m. to 2 p.m., exit by 4 p.m.",
-   "source": {
-    "name": "Visit Costa Rica",
-    "url": "https://visitcostarica.com/where-to-go/protected-areas/tenorio-volcano-national-park",
-    "published": null,
-    "checked_on": "2026-12-23"
-   }
-  },
-  "official_url": "https://serviciosenlinea.sinac.go.cr/",
-  "videos": [],
-  "links": [
-   {
-    "name": "Visit Costa Rica",
-    "url": "https://visitcostarica.com/where-to-go/protected-areas/tenorio-volcano-national-park",
-    "published": null,
-    "checked_on": "2026-12-23"
-   },
-   {
-    "name": "ICT, folleto PN Volcán Tenorio",
-    "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/21_PN%20Volc%C3%A1n%20Tenorio.pdf",
-    "published": "2023",
-    "checked_on": "2026-12-23"
-   },
-   {
-    "name": "The Tico Times",
-    "url": "https://ticotimes.net/2015/04/21/rio-celeste-dont-it-make-my-brown-river-blue",
-    "published": "2015-04-21",
-    "checked_on": "2026-12-23"
-   }
-  ]
- },
- {
-  "id": "catarata-la-fortuna",
-  "country": "cr",
-  "name": "Catarata La Fortuna",
-  "name_en": null,
-  "province": "Alajuela",
-  "area": "La Fortuna",
-  "lat": 10.43919,
-  "lon": -84.66933,
-  "coord_quality": "osm",
-  "coord_ref": "node/432065397",
-  "categories": [
-   "waterfalls"
-  ],
-  "subcategories": [
-   {
-    "id": "swimming-allowed",
-    "source": {
-     "name": "Two Weeks in Costa Rica",
-     "url": "https://www.twoweeksincostarica.com/la-fortuna-waterfall/",
-     "published": "2023-08-17",
-     "checked_on": "2026-12-23"
-    }
-   }
-  ],
-  "text_es": "Catarata con unas 500 gradas de bajada y mirador accesible arriba. Se puede nadar si la corriente lo permite; después de lluvias fuertes cierran la poza.",
-  "text_en": "Waterfall reached by about 500 steps, with an accessible lookout at the top. Swimming depends on the current; the pool closes after heavy rain.",
-  "kids": {
-   "value": "yes",
-   "source": {
-    "name": "Two Weeks in Costa Rica",
-    "url": "https://www.twoweeksincostarica.com/la-fortuna-waterfall/",
-    "published": "2023-08-17",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "free": {
-   "value": "no",
-   "source": {
-    "name": "Delfino.cr",
-    "url": "https://delfino.cr/2026/02/cada-entrada-cuenta-catarata-rio-la-fortuna-financia-desarrollo-social-educativo-y-ambiental-de-toda-la-comunidad",
-    "published": "2026-02-17",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "dogs": {
-   "value": "unknown",
-   "source": null
-  },
-  "warnings": {
-   "4x4": {
-    "value": "unknown",
-    "source": null
-   },
-   "rainy-season": {
-    "value": "yes",
-    "source": {
-     "name": "Two Weeks in Costa Rica",
-     "url": "https://www.twoweeksincostarica.com/la-fortuna-waterfall/",
-     "published": "2023-08-17",
-     "checked_on": "2026-12-23"
-    }
-   },
-   "strong-currents": {
-    "value": "yes",
-    "source": {
-     "name": "Two Weeks in Costa Rica",
-     "url": "https://www.twoweeksincostarica.com/la-fortuna-waterfall/",
-     "published": "2023-08-17",
-     "checked_on": "2026-12-23"
-    }
-   },
-   "booking-required": {
-    "value": "unknown",
-    "source": null
-   },
-   "guide-required": {
-    "value": "unknown",
-    "source": null
-   }
-  },
-  "price": {
-   "es": "US$10 nacionales y US$20 extranjeros; menores de 8 años gratis.",
-   "en": "US$10 nationals, US$20 foreigners; under 8 free.",
-   "source": {
-    "name": "Teletica",
-    "url": "https://www.teletica.com/masqn/catarata-rio-fortuna-530-escalones-hacia-la-aventura-y-la-naturaleza_382739",
-    "published": "2025-04-15",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "hours": {
-   "es": "Todos los días de 7:00 a. m. a 5:00 p. m.",
-   "en": "Daily 7 a.m. to 5 p.m.",
-   "source": {
-    "name": "Teletica",
-    "url": "https://www.teletica.com/masqn/catarata-rio-fortuna-530-escalones-hacia-la-aventura-y-la-naturaleza_382739",
-    "published": "2025-04-15",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "official_url": null,
-  "videos": [],
-  "links": [
-   {
-    "name": "Teletica",
-    "url": "https://www.teletica.com/masqn/catarata-rio-fortuna-530-escalones-hacia-la-aventura-y-la-naturaleza_382739",
-    "published": "2025-04-15",
-    "checked_on": "2026-12-23"
-   },
-   {
-    "name": "Delfino.cr",
-    "url": "https://delfino.cr/2026/02/cada-entrada-cuenta-catarata-rio-la-fortuna-financia-desarrollo-social-educativo-y-ambiental-de-toda-la-comunidad",
-    "published": "2026-02-17",
-    "checked_on": "2026-12-23"
-   },
-   {
-    "name": "Two Weeks in Costa Rica",
-    "url": "https://www.twoweeksincostarica.com/la-fortuna-waterfall/",
-    "published": "2023-08-17",
-    "checked_on": "2026-12-23"
-   }
-  ]
- },
- {
-  "id": "cataratas-nauyaca",
-  "country": "cr",
-  "name": "Cataratas Nauyaca",
-  "name_en": null,
-  "province": "San José",
-  "area": "Barú, camino a Dominical",
-  "lat": 9.25446,
-  "lon": -83.80692,
-  "coord_quality": "osm",
-  "coord_ref": "node/5491223826",
-  "categories": [
-   "waterfalls"
-  ],
-  "subcategories": [
-   {
-    "id": "swimming-allowed",
-    "source": {
-     "name": "Cataratas Nauyaca",
-     "url": "https://www.nauyacawaterfallscostarica.com/",
-     "published": null,
-     "checked_on": "2026-12-23"
-    }
-   }
-  ],
-  "text_es": "Dos cataratas en el bosque con una poza grande para nadar. Se llega a pie o en transporte 4x4 del operador; el parqueo se alcanza en carro corriente.",
-  "text_en": "Two waterfalls in the forest with a large swimming pool. Reach them on foot or on the operator's 4x4 ride; a regular car gets you to the parking.",
-  "kids": {
-   "value": "yes",
-   "source": {
-    "name": "Costa Rica Vibes",
-    "url": "https://www.costaricavibes.com/nauyaca-waterfalls-in-costa-rica/",
-    "published": "2026-12-01",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "free": {
-   "value": "no",
-   "source": {
+  {
+    "id": "volcan-arenal",
+    "country": "cr",
+    "name": "Volcán Arenal",
+    "name_en": null,
+    "province": "Alajuela",
+    "area": "La Fortuna",
+    "lat": 10.46208,
+    "lon": -84.70341,
+    "coord_quality": "osm",
+    "coord_ref": "node/276216895",
+    "categories": [
+      "mountains",
+      "parks"
+    ],
+    "subcategories": [
+      {
+        "id": "hiking-easy",
+        "source": {
+          "name": "Two Weeks in Costa Rica",
+          "url": "https://www.twoweeksincostarica.com/hiking-in-arenal-national-park/",
+          "published": "2026-11-11",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Parque nacional al pie del volcán Arenal, con senderos para ver el bosque y las antiguas coladas de lava. El sector Península tiene senderos pavimentados y vista al lago Arenal.",
+    "text_en": "National park at the foot of Arenal Volcano, with trails through forest and old lava flows. The Peninsula sector has paved trails and views of Lake Arenal.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "Two Weeks in Costa Rica",
+        "url": "https://www.twoweeksincostarica.com/hiking-in-arenal-national-park/",
+        "published": "2026-11-11",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "El Observador, tarifas SINAC",
+        "url": "https://observador.cr/prepare-su-visita-estos-son-los-13-parques-nacionales-que-venden-entradas-por-internet/",
+        "published": "2024-01-07",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "not-allowed",
+      "source": {
+        "name": "ICT, folleto PN Volcán Arenal",
+        "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/18_PN%20Volc%C3%A1n%20Arenal.pdf",
+        "published": "2023",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "SINAC: adultos ₡1.130 nacionales y residentes, US$13,56 no residentes; niños de 2 a 12 años ₡565 o US$5,65.",
+      "en": "SINAC: adults ₡1,130 nationals and residents, US$13.56 non-residents; ages 2 to 12 ₡565 or US$5.65.",
+      "source": {
+        "name": "El Observador, tarifas SINAC",
+        "url": "https://observador.cr/prepare-su-visita-estos-son-los-13-parques-nacionales-que-venden-entradas-por-internet/",
+        "published": "2024-01-07",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Todos los días de 8:00 a. m. a 4:00 p. m.",
+      "en": "Daily 8 a.m. to 4 p.m.",
+      "source": {
+        "name": "Visit Costa Rica",
+        "url": "https://visitcostarica.com/where-to-go/protected-areas/arenal-volcano-national-park",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Visit Costa Rica",
+        "url": "https://visitcostarica.com/where-to-go/protected-areas/arenal-volcano-national-park",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "ICT, folleto PN Volcán Arenal",
+        "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/18_PN%20Volc%C3%A1n%20Arenal.pdf",
+        "published": "2023",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Two Weeks in Costa Rica",
+        "url": "https://www.twoweeksincostarica.com/hiking-in-arenal-national-park/",
+        "published": "2026-11-11",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "cerro-chirripo",
+    "country": "cr",
+    "name": "Cerro Chirripó",
+    "name_en": null,
+    "province": "San José",
+    "area": "San Gerardo de Rivas",
+    "lat": 9.48431,
+    "lon": -83.48858,
+    "coord_quality": "osm",
+    "coord_ref": "node/5923178557",
+    "categories": [
+      "mountains",
+      "parks"
+    ],
+    "subcategories": [
+      {
+        "id": "hiking-hard",
+        "source": {
+          "name": "ICT, folleto PN Chirripó",
+          "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/5_PN%20Chirripo.pdf",
+          "published": "2023",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "El cerro más alto del país, con lagunas y valles de origen glaciar. Necesita reservación y debe registrarse en la oficina del parque el día antes de subir.",
+    "text_en": "The country's highest peak, with glacial lakes and valleys. You need a reservation and must check in at the park office the day before climbing.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "El Observador, tarifas SINAC",
+        "url": "https://observador.cr/prepare-su-visita-estos-son-los-13-parques-nacionales-que-venden-entradas-por-internet/",
+        "published": "2024-01-07",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "not-allowed",
+      "source": {
+        "name": "El Observador",
+        "url": "https://observador.cr/ojo-estas-son-las-nuevas-reglas-para-visitar-el-chirripo/",
+        "published": "2022-12-18",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "yes",
+        "source": {
+          "name": "El Observador",
+          "url": "https://observador.cr/ojo-estas-son-las-nuevas-reglas-para-visitar-el-chirripo/",
+          "published": "2022-12-18",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": {
+      "es": "Ingreso al sendero de 3:00 a. m. a 10:00 a. m.",
+      "en": "Trail entry from 3:00 to 10:00 a.m.",
+      "source": {
+        "name": "ICT, folleto PN Chirripó",
+        "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/5_PN%20Chirripo.pdf",
+        "published": "2023",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": "https://serviciosenlinea.sinac.go.cr/",
+    "videos": [],
+    "links": [
+      {
+        "name": "ICT, folleto PN Chirripó",
+        "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/5_PN%20Chirripo.pdf",
+        "published": "2023",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Visit Costa Rica",
+        "url": "https://visitcostarica.com/where-to-go/protected-areas/chirripo-national-park",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "El Observador",
+        "url": "https://observador.cr/ojo-estas-son-las-nuevas-reglas-para-visitar-el-chirripo/",
+        "published": "2022-12-18",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "volcan-irazu",
+    "country": "cr",
+    "name": "Volcán Irazú",
+    "name_en": null,
+    "province": "Cartago",
+    "area": "Potrero Cerrado",
+    "lat": 9.97629,
+    "lon": -83.85422,
+    "coord_quality": "osm",
+    "coord_ref": "node/4712036441",
+    "categories": [
+      "mountains",
+      "parks"
+    ],
+    "subcategories": [
+      {
+        "id": "wheelchair-access",
+        "source": {
+          "name": "The Tico Times",
+          "url": "https://ticotimes.net/?p=162681",
+          "published": "2023-01-23",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Se llega en carro casi hasta el cráter por camino pavimentado, con miradores y rampas. Hace mucho frío: lleve abrigo. Los tiquetes se compran en línea antes de ir.",
+    "text_en": "A paved road takes you almost to the crater, with lookouts and ramps. It is very cold, so bring warm layers. Tickets must be bought online before you go.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "Two Weeks in Costa Rica",
+        "url": "https://www.twoweeksincostarica.com/irazu-volcano/",
+        "published": "2025-07-17",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "El Observador, tarifas SINAC",
+        "url": "https://observador.cr/prepare-su-visita-estos-son-los-13-parques-nacionales-que-venden-entradas-por-internet/",
+        "published": "2024-01-07",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "not-allowed",
+      "source": {
+        "name": "ICT, folleto PN Volcán Irazú",
+        "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/19_PN%20Volc%C3%A1n%20Irazu.pdf",
+        "published": "2023",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "no",
+        "source": {
+          "name": "Two Weeks in Costa Rica",
+          "url": "https://www.twoweeksincostarica.com/irazu-volcano/",
+          "published": "2025-07-17",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "yes",
+        "source": {
+          "name": "ICT, folleto PN Volcán Irazú",
+          "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/19_PN%20Volc%C3%A1n%20Irazu.pdf",
+          "published": "2023",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "SINAC: adultos ₡1.130 nacionales y residentes, US$13,56 no residentes; niños de 2 a 12 años ₡565 o US$5,65.",
+      "en": "SINAC: adults ₡1,130 nationals and residents, US$13.56 non-residents; ages 2 to 12 ₡565 or US$5.65.",
+      "source": {
+        "name": "El Observador, tarifas SINAC",
+        "url": "https://observador.cr/prepare-su-visita-estos-son-los-13-parques-nacionales-que-venden-entradas-por-internet/",
+        "published": "2024-01-07",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Todos los días de 8:00 a. m. a 3:30 p. m., incluidos feriados.",
+      "en": "Daily 8 a.m. to 3:30 p.m., holidays included.",
+      "source": {
+        "name": "Visit Costa Rica",
+        "url": "https://visitcostarica.com/where-to-go/protected-areas/irazu-volcano-national-park",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": "https://serviciosenlinea.sinac.go.cr/",
+    "videos": [],
+    "links": [
+      {
+        "name": "Visit Costa Rica",
+        "url": "https://visitcostarica.com/where-to-go/protected-areas/irazu-volcano-national-park",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "ICT, folleto PN Volcán Irazú",
+        "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/19_PN%20Volc%C3%A1n%20Irazu.pdf",
+        "published": "2023",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Two Weeks in Costa Rica",
+        "url": "https://www.twoweeksincostarica.com/irazu-volcano/",
+        "published": "2025-07-17",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "The Tico Times",
+        "url": "https://ticotimes.net/?p=162681",
+        "published": "2023-01-23",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "volcan-poas",
+    "country": "cr",
+    "name": "Volcán Poás",
+    "name_en": null,
+    "province": "Alajuela",
+    "area": "Poasito",
+    "lat": 10.1907,
+    "lon": -84.23254,
+    "coord_quality": "osm",
+    "coord_ref": "node/430981048",
+    "categories": [
+      "mountains",
+      "parks"
+    ],
+    "subcategories": [],
+    "text_es": "Mirador a un cráter activo. Desde agosto de 2026 hay cupo reducido, casco obligatorio y 20 minutos en el mirador. Puede cerrar sin mucho aviso por actividad volcánica.",
+    "text_en": "Lookout over an active crater. Since August 2026 there is a reduced daily cap, mandatory helmets and 20 minutes at the viewpoint. It can close at short notice.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "Two Weeks in Costa Rica",
+        "url": "https://www.twoweeksincostarica.com/poas-volcano/",
+        "published": "2022-06-03",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "El Observador, tarifas SINAC",
+        "url": "https://observador.cr/prepare-su-visita-estos-son-los-13-parques-nacionales-que-venden-entradas-por-internet/",
+        "published": "2024-01-07",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "yes",
+        "source": {
+          "name": "The Tico Times",
+          "url": "https://ticotimes.net/2026/11/22/costa-rica-poas-rincon-de-la-vieja-volcano-activity-2026",
+          "published": "2026-11-22",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "SINAC: adultos ₡1.130 nacionales y residentes, US$13,56 no residentes; niños de 2 a 12 años ₡565 o US$5,65.",
+      "en": "SINAC: adults ₡1,130 nationals and residents, US$13.56 non-residents; ages 2 to 12 ₡565 or US$5.65.",
+      "source": {
+        "name": "El Observador, tarifas SINAC",
+        "url": "https://observador.cr/prepare-su-visita-estos-son-los-13-parques-nacionales-que-venden-entradas-por-internet/",
+        "published": "2024-01-07",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Todos los días de 8:00 a. m. a 3:30 p. m.",
+      "en": "Daily 8 a.m. to 3:30 p.m.",
+      "source": {
+        "name": "Visit Costa Rica",
+        "url": "https://visitcostarica.com/where-to-go/protected-areas/poas-volcano-national-park",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": "https://serviciosenlinea.sinac.go.cr/",
+    "videos": [],
+    "links": [
+      {
+        "name": "Visit Costa Rica",
+        "url": "https://visitcostarica.com/where-to-go/protected-areas/poas-volcano-national-park",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "The Tico Times",
+        "url": "https://ticotimes.net/2026/08/28/costa-rica-tightens-poas-volcano-visitation-rules-after-eruption",
+        "published": "2026-08-28",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "The Tico Times",
+        "url": "https://ticotimes.net/2026/11/22/costa-rica-poas-rincon-de-la-vieja-volcano-activity-2026",
+        "published": "2026-11-22",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "El Observador",
+        "url": "https://observador.cr/poas-y-rincon-de-la-vieja-concentraron-las-erupciones-de-2026-como-se-encuentran-actualmente/",
+        "published": "2026-11-20",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "volcan-rincon-de-la-vieja",
+    "country": "cr",
+    "name": "Volcán Rincón de la Vieja",
+    "name_en": null,
+    "province": "Guanacaste",
+    "area": "Curubandé",
+    "lat": 10.83136,
+    "lon": -85.33654,
+    "coord_quality": "osm",
+    "coord_ref": "node/367992484",
+    "categories": [
+      "mountains",
+      "parks",
+      "hot-springs"
+    ],
+    "subcategories": [],
+    "text_es": "El sector Las Pailas tiene pailas de barro y fumarolas, lejos de la cima. El sendero al cráter activo está cerrado por las erupciones. Se llega por unos 10 km de lastre.",
+    "text_en": "The Las Pailas sector has mud pots and steam vents well below the summit. The active crater trail is closed because of eruptions. The last 10 km are gravel.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "El Observador, tarifas SINAC",
+        "url": "https://observador.cr/prepare-su-visita-estos-son-los-13-parques-nacionales-que-venden-entradas-por-internet/",
+        "published": "2024-01-07",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "not-allowed",
+      "source": {
+        "name": "ICT, folleto PN Rincón de la Vieja",
+        "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/14_PN%20Rinc%C3%B3n%20de%20la%20Vieja.pdf",
+        "published": "2023",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "yes",
+        "source": {
+          "name": "The Tico Times",
+          "url": "https://ticotimes.net/2026/11/22/costa-rica-poas-rincon-de-la-vieja-volcano-activity-2026",
+          "published": "2026-11-22",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "SINAC: adultos ₡1.130 nacionales y residentes, US$13,56 no residentes; niños de 2 a 12 años ₡565 o US$5,65.",
+      "en": "SINAC: adults ₡1,130 nationals and residents, US$13.56 non-residents; ages 2 to 12 ₡565 or US$5.65.",
+      "source": {
+        "name": "El Observador, tarifas SINAC",
+        "url": "https://observador.cr/prepare-su-visita-estos-son-los-13-parques-nacionales-que-venden-entradas-por-internet/",
+        "published": "2024-01-07",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Las Pailas: martes a domingo de 8:00 a. m. a 3:00 p. m. Santa María: jueves a lunes de 8:00 a. m. a 3:30 p. m.",
+      "en": "Las Pailas: Tuesday to Sunday 8 a.m. to 3 p.m. Santa María: Thursday to Monday 8 a.m. to 3:30 p.m.",
+      "source": {
+        "name": "Visit Costa Rica",
+        "url": "https://visitcostarica.com/where-to-go/protected-areas/rincon-de-la-vieja-volcano-national-park",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": "https://serviciosenlinea.sinac.go.cr/",
+    "videos": [],
+    "links": [
+      {
+        "name": "Visit Costa Rica",
+        "url": "https://visitcostarica.com/where-to-go/protected-areas/rincon-de-la-vieja-volcano-national-park",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "ICT, folleto PN Rincón de la Vieja",
+        "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/14_PN%20Rinc%C3%B3n%20de%20la%20Vieja.pdf",
+        "published": "2023",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "The Tico Times",
+        "url": "https://ticotimes.net/2026/11/12/costa-rica-park-trails-closed-high-season",
+        "published": "2026-11-12",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "El Observador",
+        "url": "https://observador.cr/poas-y-rincon-de-la-vieja-concentraron-las-erupciones-de-2026-como-se-encuentran-actualmente/",
+        "published": "2026-11-20",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "volcan-turrialba",
+    "country": "cr",
+    "name": "Volcán Turrialba",
+    "name_en": null,
+    "province": "Cartago",
+    "area": "La Central, Santa Cruz de Turrialba",
+    "lat": 10.01932,
+    "lon": -83.76315,
+    "coord_quality": "osm",
+    "coord_ref": "node/276219356",
+    "categories": [
+      "mountains",
+      "parks"
+    ],
+    "subcategories": [
+      {
+        "id": "hiking-moderate",
+        "source": {
+          "name": "El Financiero",
+          "url": "https://www.elfinancierocr.com/negocios/vuelven-las-caminatas-al-volcan-turrialba-conozca/DP3IW4UJE5CB7P33RHK3CV5KFA/story/",
+          "published": "2026-12-13",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "sunrise",
+        "source": {
+          "name": "Delfino.cr",
+          "url": "https://delfino.cr/2026/12/volcan-turrialba-reabrira-al-turismo-el-6-de-diciembre-con-operacion-a-cargo-de-organizacion-comunal",
+          "published": "2026-12-03",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Reabrió en diciembre de 2026 solo con caminatas guiadas reservadas por WhatsApp. Se necesita 4x4, casco y ser mayor de 13 años.",
+    "text_en": "Reopened in December 2026 for guided hikes only, booked by WhatsApp. You need a 4x4, a helmet, and visitors must be over 13.",
+    "kids": {
+      "value": "no",
+      "source": {
+        "name": "El Financiero",
+        "url": "https://www.elfinancierocr.com/negocios/vuelven-las-caminatas-al-volcan-turrialba-conozca/DP3IW4UJE5CB7P33RHK3CV5KFA/story/",
+        "published": "2026-12-13",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "El Financiero",
+        "url": "https://www.elfinancierocr.com/negocios/vuelven-las-caminatas-al-volcan-turrialba-conozca/DP3IW4UJE5CB7P33RHK3CV5KFA/story/",
+        "published": "2026-12-13",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "not-allowed",
+      "source": {
+        "name": "El Financiero",
+        "url": "https://www.elfinancierocr.com/negocios/vuelven-las-caminatas-al-volcan-turrialba-conozca/DP3IW4UJE5CB7P33RHK3CV5KFA/story/",
+        "published": "2026-12-13",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "yes",
+        "source": {
+          "name": "El Financiero",
+          "url": "https://www.elfinancierocr.com/negocios/vuelven-las-caminatas-al-volcan-turrialba-conozca/DP3IW4UJE5CB7P33RHK3CV5KFA/story/",
+          "published": "2026-12-13",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "yes",
+        "source": {
+          "name": "El Financiero",
+          "url": "https://www.elfinancierocr.com/negocios/vuelven-las-caminatas-al-volcan-turrialba-conozca/DP3IW4UJE5CB7P33RHK3CV5KFA/story/",
+          "published": "2026-12-13",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "guide-required": {
+        "value": "yes",
+        "source": {
+          "name": "Delfino.cr",
+          "url": "https://delfino.cr/2026/12/volcan-turrialba-reabrira-al-turismo-el-6-de-diciembre-con-operacion-a-cargo-de-organizacion-comunal",
+          "published": "2026-12-03",
+          "checked_on": "2026-12-23"
+        }
+      }
+    },
+    "price": {
+      "es": "Caminata diurna ₡10.000 nacionales y ₡13.000 extranjeros, más entrada SINAC de ₡1.130 o US$13,56 (solo tarjeta).",
+      "en": "Day hike ₡10,000 nationals and ₡13,000 foreigners, plus SINAC entry of ₡1,130 or US$13.56 (card only).",
+      "source": {
+        "name": "El Financiero",
+        "url": "https://www.elfinancierocr.com/negocios/vuelven-las-caminatas-al-volcan-turrialba-conozca/DP3IW4UJE5CB7P33RHK3CV5KFA/story/",
+        "published": "2026-12-13",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Caminata diurna todos los días desde las 7:00 a. m., con salidas cada 30 minutos.",
+      "en": "Day hike daily from 7 a.m., departures every 30 minutes.",
+      "source": {
+        "name": "El Financiero",
+        "url": "https://www.elfinancierocr.com/negocios/vuelven-las-caminatas-al-volcan-turrialba-conozca/DP3IW4UJE5CB7P33RHK3CV5KFA/story/",
+        "published": "2026-12-13",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "El Financiero",
+        "url": "https://www.elfinancierocr.com/negocios/vuelven-las-caminatas-al-volcan-turrialba-conozca/DP3IW4UJE5CB7P33RHK3CV5KFA/story/",
+        "published": "2026-12-13",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Delfino.cr",
+        "url": "https://delfino.cr/2026/12/volcan-turrialba-reabrira-al-turismo-el-6-de-diciembre-con-operacion-a-cargo-de-organizacion-comunal",
+        "published": "2026-12-03",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "volcan-barva",
+    "country": "cr",
+    "name": "Volcán Barva",
+    "name_en": null,
+    "province": "Heredia",
+    "area": "Sacramento de Barva",
+    "lat": 10.13398,
+    "lon": -84.10549,
+    "coord_quality": "osm",
+    "coord_ref": "node/582825569",
+    "categories": [
+      "mountains",
+      "parks"
+    ],
+    "subcategories": [],
+    "text_es": "Sector del Parque Braulio Carrillo con bosque y la laguna Barva en el cráter. El camino de Sacramento se reabrió en diciembre de 2026 después de obras de pavimentación.",
+    "text_en": "Sector of Braulio Carrillo National Park with forest and the Barva crater lake. The Sacramento road reopened in December 2026 after paving works.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "El Observador, tarifas SINAC",
+        "url": "https://observador.cr/prepare-su-visita-estos-son-los-13-parques-nacionales-que-venden-entradas-por-internet/",
+        "published": "2024-01-07",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "not-allowed",
+      "source": {
+        "name": "ICT, folleto PN Braulio Carrillo",
+        "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/2_PN%20Braulio%20Carrillo.pdf",
+        "published": "2023",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "SINAC: adultos ₡1.130 nacionales y residentes, US$13,56 no residentes; niños de 2 a 12 años ₡565 o US$5,65.",
+      "en": "SINAC: adults ₡1,130 nationals and residents, US$13.56 non-residents; ages 2 to 12 ₡565 or US$5.65.",
+      "source": {
+        "name": "El Observador, tarifas SINAC",
+        "url": "https://observador.cr/prepare-su-visita-estos-son-los-13-parques-nacionales-que-venden-entradas-por-internet/",
+        "published": "2024-01-07",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Todos los días de 8:00 a. m. a 3:30 p. m.; último ingreso a senderos 3:00 p. m.",
+      "en": "Daily 8 a.m. to 3:30 p.m.; last trail access 3 p.m.",
+      "source": {
+        "name": "ICT, folleto PN Braulio Carrillo",
+        "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/2_PN%20Braulio%20Carrillo.pdf",
+        "published": "2023",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": "https://serviciosenlinea.sinac.go.cr/",
+    "videos": [],
+    "links": [
+      {
+        "name": "Visit Costa Rica",
+        "url": "https://visitcostarica.com/where-to-go/protected-areas/braulio-carrillo-national-park",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "ICT, folleto PN Braulio Carrillo",
+        "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/2_PN%20Braulio%20Carrillo.pdf",
+        "published": "2023",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Teletica",
+        "url": "https://teletica.com/nacional/camino-en-sacramento-de-barva-reabre-y-facilita-acceso-al-volcan-barva_422182",
+        "published": "2026-12-01",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "The Tico Times",
+        "url": "https://ticotimes.net/2026/04/12/costa-ricas-barva-volcano-access-restricted-for-several-months",
+        "published": "2026-04-12",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "cerro-de-la-muerte",
+    "country": "cr",
+    "name": "Cerro de la Muerte",
+    "name_en": null,
+    "province": "San José",
+    "area": "Interamericana Sur, km 89",
+    "lat": 9.567,
+    "lon": -83.75,
+    "coord_quality": "source",
+    "coord_ref": "https://en.wikipedia.org/wiki/Cerro_de_la_Muerte",
+    "categories": [
+      "mountains"
+    ],
+    "subcategories": [],
+    "text_es": "Macizo de unos 3.450 m junto a la Interamericana Sur, con vegetación de páramo en lo alto. El clima es muy frío y cambia rápido.",
+    "text_en": "Massif of about 3,450 m beside the Interamericana Sur, with páramo vegetation on top. It is very cold and the weather changes fast.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cerro_de_la_Muerte",
+        "published": "2026-10-17",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "san-gerardo-de-dota",
+    "country": "cr",
+    "name": "San Gerardo de Dota",
+    "name_en": null,
+    "province": "San José",
+    "area": "Dota",
+    "lat": 9.55,
+    "lon": -83.8,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "mountains",
+      "rivers"
+    ],
+    "subcategories": [
+      {
+        "id": "birdwatching",
+        "source": {
+          "name": "Costa Rica Vibes",
+          "url": "https://www.costaricavibes.com/san-gerardo-de-dota/",
+          "published": "2026-12-18",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Valle de montaña fresco, conocido por los quetzales y la caminata a la catarata del río Savegre. La última bajada es de tierra y muy empinada.",
+    "text_en": "Cool mountain valley known for quetzals and the hike to the Savegre River waterfall. The last stretch down is unpaved and very steep.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "unknown",
+      "source": null
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Costa Rica Vibes",
+        "url": "https://www.costaricavibes.com/san-gerardo-de-dota/",
+        "published": "2026-12-18",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "monteverde",
+    "country": "cr",
+    "name": "Monteverde",
+    "name_en": null,
+    "province": "Puntarenas",
+    "area": "Santa Elena de Monteverde",
+    "lat": 10.3,
+    "lon": -84.8,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "mountains"
+    ],
+    "subcategories": [],
+    "text_es": "Bosque nuboso con senderos y caminatas guiadas de día y de noche. La reserva vende tiquetes solo en línea, con hora fija y cupo limitado.",
+    "text_en": "Cloud forest with trails and guided walks by day and night. The reserve sells tickets online only, with a set time and limited capacity.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "Visit Costa Rica",
+        "url": "https://www.visitcostarica.com/llms/attractions/monte-verde-cloud-forest.md",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Reserva Bosque Nuboso Monteverde",
+        "url": "https://cloudforestmonteverde.com/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "yes",
+        "source": {
+          "name": "Reserva Bosque Nuboso Monteverde",
+          "url": "https://cloudforestmonteverde.com/",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "Reserva Bosque Nuboso: caminata desde US$29; caminata nocturna US$49 (adulto extranjero).",
+      "en": "Cloud Forest Reserve: walk from US$29; night walk US$49 (international adult).",
+      "source": {
+        "name": "Reserva Bosque Nuboso Monteverde",
+        "url": "https://cloudforestmonteverde.com/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Centro de visitantes de 6:00 a. m. a 4:00 p. m.",
+      "en": "Visitor center 6 a.m. to 4 p.m.",
+      "source": {
+        "name": "Reserva Bosque Nuboso Monteverde",
+        "url": "https://cloudforestmonteverde.com/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": "https://cloudforestmonteverde.com/",
+    "videos": [],
+    "links": [
+      {
+        "name": "Reserva Bosque Nuboso Monteverde",
+        "url": "https://cloudforestmonteverde.com/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Visit Costa Rica",
+        "url": "https://www.visitcostarica.com/llms/attractions/monte-verde-cloud-forest.md",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "volcan-miravalles",
+    "country": "cr",
+    "name": "Volcán Miravalles",
+    "name_en": null,
+    "province": "Guanacaste",
+    "area": "Guayabo de Bagaces",
+    "lat": 10.71494,
+    "lon": -85.20528,
+    "coord_quality": "osm",
+    "coord_ref": "node/3934625926",
+    "categories": [
+      "mountains",
+      "hot-springs"
+    ],
+    "subcategories": [
+      {
+        "id": "hot-springs-paid",
+        "source": {
+          "name": "Vamos Rent-A-Car",
+          "url": "https://vamosrentacar.com/blog/miravalles-volcano/",
+          "published": "2026-11-13",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "hot-springs-family",
+        "source": {
+          "name": "Vamos Rent-A-Car",
+          "url": "https://vamosrentacar.com/blog/miravalles-volcano/",
+          "published": "2026-11-13",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Zona geotérmica en las faldas del volcán, con fincas privadas de aguas termales y barro. La subida al cráter no está abierta al público.",
+    "text_en": "Geothermal area on the volcano's slopes, with private hot spring and mud bath sites. The summit crater is not open to the public.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "Vamos Rent-A-Car",
+        "url": "https://vamosrentacar.com/blog/miravalles-volcano/",
+        "published": "2026-11-13",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Vamos Rent-A-Car",
+        "url": "https://vamosrentacar.com/blog/miravalles-volcano/",
+        "published": "2026-11-13",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "yes",
+        "source": {
+          "name": "Vamos Rent-A-Car",
+          "url": "https://vamosrentacar.com/blog/miravalles-volcano/",
+          "published": "2026-11-13",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "Las Hornillas: cerca de US$30 por persona (pozas, barro y sendero).",
+      "en": "Las Hornillas: about US$30 per person (pools, mud and trail).",
+      "source": {
+        "name": "Vamos Rent-A-Car",
+        "url": "https://vamosrentacar.com/blog/miravalles-volcano/",
+        "published": "2026-11-13",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Vamos Rent-A-Car",
+        "url": "https://vamosrentacar.com/blog/miravalles-volcano/",
+        "published": "2026-11-13",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "El Financiero",
+        "url": "https://www.elfinancierocr.com/lab-de-ideas/las-hornillas-el-rincon-de-guanacaste-donde/GE33LFYT4NGTRM4YKH3T5XZE3A/story/",
+        "published": "2026-06-19",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "catarata-rio-celeste",
+    "country": "cr",
+    "name": "Catarata Río Celeste",
+    "name_en": null,
+    "province": "Alajuela",
+    "area": "Río Celeste, Guatuso",
+    "lat": 10.70358,
+    "lon": -84.99077,
+    "coord_quality": "osm",
+    "coord_ref": "node/2338504781",
+    "categories": [
+      "waterfalls",
+      "rivers",
+      "parks"
+    ],
+    "subcategories": [],
+    "text_es": "Catarata de agua celeste dentro del Parque Volcán Tenorio. No se permite meterse al agua, y después de aguaceros puede verse café.",
+    "text_en": "Sky-blue waterfall inside Tenorio Volcano National Park. Getting into the water is not allowed, and after downpours it can look brown.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "El Observador, tarifas SINAC",
+        "url": "https://observador.cr/prepare-su-visita-estos-son-los-13-parques-nacionales-que-venden-entradas-por-internet/",
+        "published": "2024-01-07",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "not-allowed",
+      "source": {
+        "name": "ICT, folleto PN Volcán Tenorio",
+        "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/21_PN%20Volc%C3%A1n%20Tenorio.pdf",
+        "published": "2023",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "yes",
+        "source": {
+          "name": "The Tico Times",
+          "url": "https://ticotimes.net/2015/04/21/rio-celeste-dont-it-make-my-brown-river-blue",
+          "published": "2015-04-21",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "SINAC: adultos ₡1.130 nacionales y residentes, US$13,56 no residentes; niños de 2 a 12 años ₡565 o US$5,65.",
+      "en": "SINAC: adults ₡1,130 nationals and residents, US$13.56 non-residents; ages 2 to 12 ₡565 or US$5.65.",
+      "source": {
+        "name": "El Observador, tarifas SINAC",
+        "url": "https://observador.cr/prepare-su-visita-estos-son-los-13-parques-nacionales-que-venden-entradas-por-internet/",
+        "published": "2024-01-07",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Todos los días; ingreso de 8:00 a. m. a 2:00 p. m., salida a las 4:00 p. m.",
+      "en": "Daily; entry 8 a.m. to 2 p.m., exit by 4 p.m.",
+      "source": {
+        "name": "Visit Costa Rica",
+        "url": "https://visitcostarica.com/where-to-go/protected-areas/tenorio-volcano-national-park",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": "https://serviciosenlinea.sinac.go.cr/",
+    "videos": [],
+    "links": [
+      {
+        "name": "Visit Costa Rica",
+        "url": "https://visitcostarica.com/where-to-go/protected-areas/tenorio-volcano-national-park",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "ICT, folleto PN Volcán Tenorio",
+        "url": "https://www.visitcostarica.com/sites/default/files/legacy/pdf/21_PN%20Volc%C3%A1n%20Tenorio.pdf",
+        "published": "2023",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "The Tico Times",
+        "url": "https://ticotimes.net/2015/04/21/rio-celeste-dont-it-make-my-brown-river-blue",
+        "published": "2015-04-21",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "catarata-la-fortuna",
+    "country": "cr",
+    "name": "Catarata La Fortuna",
+    "name_en": null,
+    "province": "Alajuela",
+    "area": "La Fortuna",
+    "lat": 10.43919,
+    "lon": -84.66933,
+    "coord_quality": "osm",
+    "coord_ref": "node/432065397",
+    "categories": [
+      "waterfalls"
+    ],
+    "subcategories": [
+      {
+        "id": "swimming-allowed",
+        "source": {
+          "name": "Two Weeks in Costa Rica",
+          "url": "https://www.twoweeksincostarica.com/la-fortuna-waterfall/",
+          "published": "2023-08-17",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Catarata con unas 500 gradas de bajada y mirador accesible arriba. Se puede nadar si la corriente lo permite; después de lluvias fuertes cierran la poza.",
+    "text_en": "Waterfall reached by about 500 steps, with an accessible lookout at the top. Swimming depends on the current; the pool closes after heavy rain.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "Two Weeks in Costa Rica",
+        "url": "https://www.twoweeksincostarica.com/la-fortuna-waterfall/",
+        "published": "2023-08-17",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Delfino.cr",
+        "url": "https://delfino.cr/2026/02/cada-entrada-cuenta-catarata-rio-la-fortuna-financia-desarrollo-social-educativo-y-ambiental-de-toda-la-comunidad",
+        "published": "2026-02-17",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "yes",
+        "source": {
+          "name": "Two Weeks in Costa Rica",
+          "url": "https://www.twoweeksincostarica.com/la-fortuna-waterfall/",
+          "published": "2023-08-17",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "strong-currents": {
+        "value": "yes",
+        "source": {
+          "name": "Two Weeks in Costa Rica",
+          "url": "https://www.twoweeksincostarica.com/la-fortuna-waterfall/",
+          "published": "2023-08-17",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "US$10 nacionales y US$20 extranjeros; menores de 8 años gratis.",
+      "en": "US$10 nationals, US$20 foreigners; under 8 free.",
+      "source": {
+        "name": "Teletica",
+        "url": "https://www.teletica.com/masqn/catarata-rio-fortuna-530-escalones-hacia-la-aventura-y-la-naturaleza_382739",
+        "published": "2025-04-15",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Todos los días de 7:00 a. m. a 5:00 p. m.",
+      "en": "Daily 7 a.m. to 5 p.m.",
+      "source": {
+        "name": "Teletica",
+        "url": "https://www.teletica.com/masqn/catarata-rio-fortuna-530-escalones-hacia-la-aventura-y-la-naturaleza_382739",
+        "published": "2025-04-15",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Teletica",
+        "url": "https://www.teletica.com/masqn/catarata-rio-fortuna-530-escalones-hacia-la-aventura-y-la-naturaleza_382739",
+        "published": "2025-04-15",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Delfino.cr",
+        "url": "https://delfino.cr/2026/02/cada-entrada-cuenta-catarata-rio-la-fortuna-financia-desarrollo-social-educativo-y-ambiental-de-toda-la-comunidad",
+        "published": "2026-02-17",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Two Weeks in Costa Rica",
+        "url": "https://www.twoweeksincostarica.com/la-fortuna-waterfall/",
+        "published": "2023-08-17",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "cataratas-nauyaca",
+    "country": "cr",
     "name": "Cataratas Nauyaca",
-    "url": "https://www.nauyacawaterfallscostarica.com/",
-    "published": null,
-    "checked_on": "2026-12-23"
-   }
+    "name_en": null,
+    "province": "San José",
+    "area": "Barú, camino a Dominical",
+    "lat": 9.25446,
+    "lon": -83.80692,
+    "coord_quality": "osm",
+    "coord_ref": "node/5491223826",
+    "categories": [
+      "waterfalls"
+    ],
+    "subcategories": [
+      {
+        "id": "swimming-allowed",
+        "source": {
+          "name": "Cataratas Nauyaca",
+          "url": "https://www.nauyacawaterfallscostarica.com/",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Dos cataratas en el bosque con una poza grande para nadar. Se llega a pie o en transporte 4x4 del operador; el parqueo se alcanza en carro corriente.",
+    "text_en": "Two waterfalls in the forest with a large swimming pool. Reach them on foot or on the operator's 4x4 ride; a regular car gets you to the parking.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Cataratas Nauyaca",
+        "url": "https://www.nauyacawaterfallscostarica.com/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "no",
+        "source": {
+          "name": "Earth Trekkers",
+          "url": "https://www.earthtrekkers.com/nauyaca-waterfalls/",
+          "published": "2026-05-07",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "no",
+        "source": {
+          "name": "Cataratas Nauyaca",
+          "url": "https://www.nauyacawaterfallscostarica.com/",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "Cataratas Nauyaca: caminata US$10; transporte 4x4 desde US$32.",
+      "en": "Cataratas Nauyaca: hike US$10; 4x4 ride from US$32.",
+      "source": {
+        "name": "Cataratas Nauyaca",
+        "url": "https://www.nauyacawaterfallscostarica.com/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Ingreso de 7:00 a. m. a 2:00 p. m.; las cataratas cierran a las 3:30 p. m.",
+      "en": "Entry 7 a.m. to 2 p.m.; falls close at 3:30 p.m.",
+      "source": {
+        "name": "Costa Rica Vibes",
+        "url": "https://www.costaricavibes.com/nauyaca-waterfalls-in-costa-rica/",
+        "published": "2026-12-01",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": "https://www.nauyacawaterfallscostarica.com/",
+    "videos": [],
+    "links": [
+      {
+        "name": "Cataratas Nauyaca",
+        "url": "https://www.nauyacawaterfallscostarica.com/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Earth Trekkers",
+        "url": "https://www.earthtrekkers.com/nauyaca-waterfalls/",
+        "published": "2026-05-07",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Costa Rica Vibes",
+        "url": "https://www.costaricavibes.com/nauyaca-waterfalls-in-costa-rica/",
+        "published": "2026-12-01",
+        "checked_on": "2026-12-23"
+      }
+    ]
   },
-  "dogs": {
-   "value": "unknown",
-   "source": null
-  },
-  "warnings": {
-   "4x4": {
-    "value": "no",
-    "source": {
-     "name": "Earth Trekkers",
-     "url": "https://www.earthtrekkers.com/nauyaca-waterfalls/",
-     "published": "2026-05-07",
-     "checked_on": "2026-12-23"
-    }
-   },
-   "rainy-season": {
-    "value": "unknown",
-    "source": null
-   },
-   "strong-currents": {
-    "value": "unknown",
-    "source": null
-   },
-   "booking-required": {
-    "value": "no",
-    "source": {
-     "name": "Cataratas Nauyaca",
-     "url": "https://www.nauyacawaterfallscostarica.com/",
-     "published": null,
-     "checked_on": "2026-12-23"
-    }
-   },
-   "guide-required": {
-    "value": "unknown",
-    "source": null
-   }
-  },
-  "price": {
-   "es": "Cataratas Nauyaca: caminata US$10; transporte 4x4 desde US$32.",
-   "en": "Cataratas Nauyaca: hike US$10; 4x4 ride from US$32.",
-   "source": {
-    "name": "Cataratas Nauyaca",
-    "url": "https://www.nauyacawaterfallscostarica.com/",
-    "published": null,
-    "checked_on": "2026-12-23"
-   }
-  },
-  "hours": {
-   "es": "Ingreso de 7:00 a. m. a 2:00 p. m.; las cataratas cierran a las 3:30 p. m.",
-   "en": "Entry 7 a.m. to 2 p.m.; falls close at 3:30 p.m.",
-   "source": {
-    "name": "Costa Rica Vibes",
-    "url": "https://www.costaricavibes.com/nauyaca-waterfalls-in-costa-rica/",
-    "published": "2026-12-01",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "official_url": "https://www.nauyacawaterfallscostarica.com/",
-  "videos": [],
-  "links": [
-   {
-    "name": "Cataratas Nauyaca",
-    "url": "https://www.nauyacawaterfallscostarica.com/",
-    "published": null,
-    "checked_on": "2026-12-23"
-   },
-   {
-    "name": "Earth Trekkers",
-    "url": "https://www.earthtrekkers.com/nauyaca-waterfalls/",
-    "published": "2026-05-07",
-    "checked_on": "2026-12-23"
-   },
-   {
-    "name": "Costa Rica Vibes",
-    "url": "https://www.costaricavibes.com/nauyaca-waterfalls-in-costa-rica/",
-    "published": "2026-12-01",
-    "checked_on": "2026-12-23"
-   }
-  ]
- },
- {
-  "id": "catarata-del-toro",
-  "country": "cr",
-  "name": "Catarata del Toro",
-  "name_en": null,
-  "province": "Alajuela",
-  "area": "Bajos del Toro",
-  "lat": 10.25324,
-  "lon": -84.27259,
-  "coord_quality": "osm",
-  "coord_ref": "node/3605953453",
-  "categories": [
-   "waterfalls"
-  ],
-  "subcategories": [],
-  "text_es": "Catarata de unos 90 m que cae en un cráter volcánico antiguo, en una reserva privada. Tiene miradores y muchas gradas hasta la base; no se permite nadar.",
-  "text_en": "Waterfall of about 90 m dropping into an old volcanic crater, in a private reserve. Lookouts and many steps to the base; swimming is not allowed.",
-  "kids": {
-   "value": "yes",
-   "source": {
-    "name": "Tico Travel",
-    "url": "https://www.ticotravel.com/catarata-del-toro-waterfall/",
-    "published": "2026-10-18",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "free": {
-   "value": "no",
-   "source": {
+  {
+    "id": "catarata-del-toro",
+    "country": "cr",
     "name": "Catarata del Toro",
-    "url": "https://www.catarata-del-toro.com/",
-    "published": "2026-12-19",
-    "checked_on": "2026-12-23"
-   }
+    "name_en": null,
+    "province": "Alajuela",
+    "area": "Bajos del Toro",
+    "lat": 10.25324,
+    "lon": -84.27259,
+    "coord_quality": "osm",
+    "coord_ref": "node/3605953453",
+    "categories": [
+      "waterfalls"
+    ],
+    "subcategories": [],
+    "text_es": "Catarata de unos 90 m que cae en un cráter volcánico antiguo, en una reserva privada. Tiene miradores y muchas gradas hasta la base; no se permite nadar.",
+    "text_en": "Waterfall of about 90 m dropping into an old volcanic crater, in a private reserve. Lookouts and many steps to the base; swimming is not allowed.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "Tico Travel",
+        "url": "https://www.ticotravel.com/catarata-del-toro-waterfall/",
+        "published": "2026-10-18",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Catarata del Toro",
+        "url": "https://www.catarata-del-toro.com/",
+        "published": "2026-12-19",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "not-allowed",
+      "source": {
+        "name": "Catarata del Toro",
+        "url": "https://www.catarata-del-toro.com/",
+        "published": "2026-12-19",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "no",
+        "source": {
+          "name": "Catarata del Toro",
+          "url": "https://www.catarata-del-toro.com/",
+          "published": "2026-12-19",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "no",
+        "source": {
+          "name": "Catarata del Toro",
+          "url": "https://www.catarata-del-toro.com/",
+          "published": "2026-12-19",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "Adultos US$15; niños US$7,50; 3 años o menos gratis.",
+      "en": "Adults US$15; children US$7.50; 3 and under free.",
+      "source": {
+        "name": "Tico Travel",
+        "url": "https://www.ticotravel.com/catarata-del-toro-waterfall/",
+        "published": "2026-10-18",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Lunes a sábado de 7:00 a. m. a 5:00 p. m.; domingos cerrado.",
+      "en": "Monday to Saturday 7 a.m. to 5 p.m.; closed Sundays.",
+      "source": {
+        "name": "Catarata del Toro",
+        "url": "https://www.catarata-del-toro.com/",
+        "published": "2026-12-19",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": "https://www.catarata-del-toro.com/",
+    "videos": [],
+    "links": [
+      {
+        "name": "Catarata del Toro",
+        "url": "https://www.catarata-del-toro.com/",
+        "published": "2026-12-19",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Tico Travel",
+        "url": "https://www.ticotravel.com/catarata-del-toro-waterfall/",
+        "published": "2026-10-18",
+        "checked_on": "2026-12-23"
+      }
+    ]
   },
-  "dogs": {
-   "value": "not-allowed",
-   "source": {
-    "name": "Catarata del Toro",
-    "url": "https://www.catarata-del-toro.com/",
-    "published": "2026-12-19",
-    "checked_on": "2026-12-23"
-   }
+  {
+    "id": "catarata-la-paz",
+    "country": "cr",
+    "name": "Catarata La Paz",
+    "name_en": null,
+    "province": "Alajuela",
+    "area": "Vara Blanca",
+    "lat": 10.20648,
+    "lon": -84.16379,
+    "coord_quality": "osm",
+    "coord_ref": "node/5930203005",
+    "categories": [
+      "waterfalls"
+    ],
+    "subcategories": [],
+    "text_es": "Cinco cataratas dentro de La Paz Waterfall Gardens, con senderos, refugio de animales, colibríes y mariposas. Se llega por carretera pavimentada.",
+    "text_en": "Five waterfalls inside La Paz Waterfall Gardens, with trails, a wildlife refuge, hummingbirds and butterflies. The road there is paved.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "Costa Rica Vibes",
+        "url": "https://www.costaricavibes.com/la-paz-waterfall-gardens/",
+        "published": "2026-12-01",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Costa Rica Vibes",
+        "url": "https://www.costaricavibes.com/la-paz-waterfall-gardens/",
+        "published": "2026-12-01",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "no",
+        "source": {
+          "name": "Costa Rica Vibes",
+          "url": "https://www.costaricavibes.com/la-paz-waterfall-gardens/",
+          "published": "2026-12-01",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "Extranjeros sin almuerzo: adultos US$54, niños de 3 a 12 años US$38 (tarifas 2025).",
+      "en": "Foreigners without lunch: adults US$54, ages 3 to 12 US$38 (2025 rates).",
+      "source": {
+        "name": "Costa Rica Vibes",
+        "url": "https://www.costaricavibes.com/la-paz-waterfall-gardens/",
+        "published": "2026-12-01",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Todos los días de 8:00 a. m. a 5:00 p. m.",
+      "en": "Daily 8 a.m. to 5 p.m.",
+      "source": {
+        "name": "Costa Rica Vibes",
+        "url": "https://www.costaricavibes.com/la-paz-waterfall-gardens/",
+        "published": "2026-12-01",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": "https://www.waterfallgardens.com/",
+    "videos": [],
+    "links": [
+      {
+        "name": "La Paz Waterfall Gardens",
+        "url": "https://www.waterfallgardens.com/",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Costa Rica Vibes",
+        "url": "https://www.costaricavibes.com/la-paz-waterfall-gardens/",
+        "published": "2026-12-01",
+        "checked_on": "2026-12-23"
+      }
+    ]
   },
-  "warnings": {
-   "4x4": {
-    "value": "no",
-    "source": {
-     "name": "Catarata del Toro",
-     "url": "https://www.catarata-del-toro.com/",
-     "published": "2026-12-19",
-     "checked_on": "2026-12-23"
-    }
-   },
-   "rainy-season": {
-    "value": "unknown",
-    "source": null
-   },
-   "strong-currents": {
-    "value": "unknown",
-    "source": null
-   },
-   "booking-required": {
-    "value": "no",
-    "source": {
-     "name": "Catarata del Toro",
-     "url": "https://www.catarata-del-toro.com/",
-     "published": "2026-12-19",
-     "checked_on": "2026-12-23"
-    }
-   },
-   "guide-required": {
-    "value": "unknown",
-    "source": null
-   }
+  {
+    "id": "catarata-montezuma",
+    "country": "cr",
+    "name": "Catarata Montezuma",
+    "name_en": null,
+    "province": "Puntarenas",
+    "area": "Montezuma",
+    "lat": 9.65,
+    "lon": -85.07,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "waterfalls"
+    ],
+    "subcategories": [
+      {
+        "id": "swimming-allowed",
+        "source": {
+          "name": "Costa Rica Vibes",
+          "url": "https://www.costaricavibes.com/montezuma-waterfall/",
+          "published": "2026-12-01",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Caminata por piedras y raíces desde el pueblo, con pozas para nadar. No se tire desde la catarata baja: ha habido muertes. En lluvias hay riesgo de cabezas de agua.",
+    "text_en": "Rocky, rooty walk from the village to swimming pools. Do not jump from the lower fall: people have died there. Flash floods are a risk in rainy season.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "Two Weeks in Costa Rica",
+        "url": "https://www.twoweeksincostarica.com/montezuma-waterfalls/",
+        "published": "2026-09-07",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "yes",
+      "source": {
+        "name": "Two Weeks in Costa Rica",
+        "url": "https://www.twoweeksincostarica.com/montezuma-waterfalls/",
+        "published": "2026-09-07",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "yes",
+        "source": {
+          "name": "Costa Rica Vibes",
+          "url": "https://www.costaricavibes.com/montezuma-waterfall/",
+          "published": "2026-12-01",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "strong-currents": {
+        "value": "yes",
+        "source": {
+          "name": "Costa Rica Vibes",
+          "url": "https://www.costaricavibes.com/montezuma-waterfall/",
+          "published": "2026-12-01",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "no",
+        "source": {
+          "name": "Costa Rica Vibes",
+          "url": "https://www.costaricavibes.com/montezuma-waterfall/",
+          "published": "2026-12-01",
+          "checked_on": "2026-12-23"
+        }
+      }
+    },
+    "price": {
+      "es": "Catarata baja sin cobro de entrada; parqueo cerca de ₡2.000. El acceso a las altas cuesta unos US$5.",
+      "en": "No entry fee for the lower fall; parking about ₡2,000. Access to the upper falls is about US$5.",
+      "source": {
+        "name": "Two Weeks in Costa Rica",
+        "url": "https://www.twoweeksincostarica.com/montezuma-waterfalls/",
+        "published": "2026-09-07",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Costa Rica Vibes",
+        "url": "https://www.costaricavibes.com/montezuma-waterfall/",
+        "published": "2026-12-01",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Two Weeks in Costa Rica",
+        "url": "https://www.twoweeksincostarica.com/montezuma-waterfalls/",
+        "published": "2026-09-07",
+        "checked_on": "2026-12-23"
+      }
+    ]
   },
-  "price": {
-   "es": "Adultos US$15; niños US$7,50; 3 años o menos gratis.",
-   "en": "Adults US$15; children US$7.50; 3 and under free.",
-   "source": {
-    "name": "Tico Travel",
-    "url": "https://www.ticotravel.com/catarata-del-toro-waterfall/",
-    "published": "2026-10-18",
-    "checked_on": "2026-12-23"
-   }
+  {
+    "id": "catarata-llanos-de-cortes",
+    "country": "cr",
+    "name": "Catarata Llanos de Cortés",
+    "name_en": null,
+    "province": "Guanacaste",
+    "area": "Bagaces",
+    "lat": 10.5243,
+    "lon": -85.2986,
+    "coord_quality": "osm",
+    "coord_ref": "node/3262252805",
+    "categories": [
+      "waterfalls"
+    ],
+    "subcategories": [
+      {
+        "id": "swimming-allowed",
+        "source": {
+          "name": "Costa Rica Vibes",
+          "url": "https://www.costaricavibes.com/llanos-de-cortez-waterfall/",
+          "published": "2026-12-01",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "easy-access",
+        "source": {
+          "name": "Costa Rica Vibes",
+          "url": "https://www.costaricavibes.com/llanos-de-cortez-waterfall/",
+          "published": "2026-12-01",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Catarata ancha con una zona de arena. Cerca de la orilla es poco profundo, pero más adentro se pone hondo y el agua empuja fuerte; las piedras son muy resbalosas.",
+    "text_en": "Wide waterfall with a sandy area. It is shallow near the sand, but further out it gets deep and the water pushes hard, and the rocks are very slippery.",
+    "kids": {
+      "value": "yes",
+      "source": {
+        "name": "Costa Rica Vibes",
+        "url": "https://www.costaricavibes.com/llanos-de-cortez-waterfall/",
+        "published": "2026-12-01",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Costa Rica Vibes",
+        "url": "https://www.costaricavibes.com/llanos-de-cortez-waterfall/",
+        "published": "2026-12-01",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "yes",
+        "source": {
+          "name": "Costa Rica Vibes",
+          "url": "https://www.costaricavibes.com/llanos-de-cortez-waterfall/",
+          "published": "2026-12-01",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "Entrada oficial: adultos US$8, niños US$4.",
+      "en": "Official entrance: adults US$8, children US$4.",
+      "source": {
+        "name": "Costa Rica Vibes",
+        "url": "https://www.costaricavibes.com/llanos-de-cortez-waterfall/",
+        "published": "2026-12-01",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "De 8:00 a. m. a 4:00 p. m.",
+      "en": "8 a.m. to 4 p.m.",
+      "source": {
+        "name": "Costa Rica Vibes",
+        "url": "https://www.costaricavibes.com/llanos-de-cortez-waterfall/",
+        "published": "2026-12-01",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Costa Rica Vibes",
+        "url": "https://www.costaricavibes.com/llanos-de-cortez-waterfall/",
+        "published": "2026-12-01",
+        "checked_on": "2026-12-23"
+      }
+    ]
   },
-  "hours": {
-   "es": "Lunes a sábado de 7:00 a. m. a 5:00 p. m.; domingos cerrado.",
-   "en": "Monday to Saturday 7 a.m. to 5 p.m.; closed Sundays.",
-   "source": {
-    "name": "Catarata del Toro",
-    "url": "https://www.catarata-del-toro.com/",
-    "published": "2026-12-19",
-    "checked_on": "2026-12-23"
-   }
+  {
+    "id": "cataratas-viento-fresco",
+    "country": "cr",
+    "name": "Cataratas Viento Fresco",
+    "name_en": null,
+    "province": "Guanacaste",
+    "area": "Tilarán, camino a Monteverde",
+    "lat": 10.42088,
+    "lon": -84.9239,
+    "coord_quality": "osm",
+    "coord_ref": "node/4713838290",
+    "categories": [
+      "waterfalls"
+    ],
+    "subcategories": [
+      {
+        "id": "swimming-allowed",
+        "source": {
+          "name": "The Outbound",
+          "url": "https://api.theoutbound.com/costa-rica/hiking/hike-through-the-jungle-to-viento-fresco-waterfalls",
+          "published": "2020-10-20",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Cuatro cataratas en una propiedad privada junto a la ruta 145, entre Tilarán y Monteverde, con pozas de agua fría para nadar.",
+    "text_en": "Four waterfalls on private land off Route 145, between Tilarán and Monteverde, with cold pools for swimming.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "The Outbound",
+        "url": "https://api.theoutbound.com/costa-rica/hiking/hike-through-the-jungle-to-viento-fresco-waterfalls",
+        "published": "2020-10-20",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "Entrada US$16 (dato de 2020).",
+      "en": "Entry US$16 (2020 figure).",
+      "source": {
+        "name": "The Outbound",
+        "url": "https://api.theoutbound.com/costa-rica/hiking/hike-through-the-jungle-to-viento-fresco-waterfalls",
+        "published": "2020-10-20",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Anywhere Costa Rica",
+        "url": "https://www.anywhere.com/costa-rica/attractions/viento-fresco-waterfalls-waterfall",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "The Outbound",
+        "url": "https://api.theoutbound.com/costa-rica/hiking/hike-through-the-jungle-to-viento-fresco-waterfalls",
+        "published": "2020-10-20",
+        "checked_on": "2026-12-23"
+      }
+    ]
   },
-  "official_url": "https://www.catarata-del-toro.com/",
-  "videos": [],
-  "links": [
-   {
-    "name": "Catarata del Toro",
-    "url": "https://www.catarata-del-toro.com/",
-    "published": "2026-12-19",
-    "checked_on": "2026-12-23"
-   },
-   {
-    "name": "Tico Travel",
-    "url": "https://www.ticotravel.com/catarata-del-toro-waterfall/",
-    "published": "2026-10-18",
-    "checked_on": "2026-12-23"
-   }
-  ]
- },
- {
-  "id": "catarata-la-paz",
-  "country": "cr",
-  "name": "Catarata La Paz",
-  "name_en": null,
-  "province": "Alajuela",
-  "area": "Vara Blanca",
-  "lat": 10.20648,
-  "lon": -84.16379,
-  "coord_quality": "osm",
-  "coord_ref": "node/5930203005",
-  "categories": [
-   "waterfalls"
-  ],
-  "subcategories": [],
-  "text_es": "Cinco cataratas dentro de La Paz Waterfall Gardens, con senderos, refugio de animales, colibríes y mariposas. Se llega por carretera pavimentada.",
-  "text_en": "Five waterfalls inside La Paz Waterfall Gardens, with trails, a wildlife refuge, hummingbirds and butterflies. The road there is paved.",
-  "kids": {
-   "value": "yes",
-   "source": {
-    "name": "Costa Rica Vibes",
-    "url": "https://www.costaricavibes.com/la-paz-waterfall-gardens/",
-    "published": "2026-12-01",
-    "checked_on": "2026-12-23"
-   }
+  {
+    "id": "catarata-la-leona",
+    "country": "cr",
+    "name": "Catarata La Leona",
+    "name_en": null,
+    "province": "Guanacaste",
+    "area": "Curubandé, Liberia",
+    "lat": 10.72814,
+    "lon": -85.40621,
+    "coord_quality": "osm",
+    "coord_ref": "node/9165211119",
+    "categories": [
+      "waterfalls",
+      "rivers"
+    ],
+    "subcategories": [
+      {
+        "id": "swimming-allowed",
+        "source": {
+          "name": "Vacations Costa Rica",
+          "url": "https://vacationscostarica.com/places-to-visit/waterfalls/la-leona",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Caminata guiada que cruza el río y termina nadando por un cañón hasta la catarata. Es mejor en verano, cuando la corriente baja. Debe saber nadar o ir con chaleco.",
+    "text_en": "Guided hike with river crossings, ending with a swim through a canyon to the fall. Best in dry season, when the current is lower. Swimming is involved.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Visit Costa Rica",
+        "url": "https://visitcostarica.com/blog/discover-catarata-la-leona",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "yes",
+        "source": {
+          "name": "Vacations Costa Rica",
+          "url": "https://vacationscostarica.com/places-to-visit/waterfalls/la-leona",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      "strong-currents": {
+        "value": "yes",
+        "source": {
+          "name": "Vacations Costa Rica",
+          "url": "https://vacationscostarica.com/places-to-visit/waterfalls/la-leona",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      "booking-required": {
+        "value": "yes",
+        "source": {
+          "name": "Vacations Costa Rica",
+          "url": "https://vacationscostarica.com/places-to-visit/waterfalls/la-leona",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      "guide-required": {
+        "value": "yes",
+        "source": {
+          "name": "Vacations Costa Rica",
+          "url": "https://vacationscostarica.com/places-to-visit/waterfalls/la-leona",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    },
+    "price": {
+      "es": "Entrada a la finca ₡5.000 por persona; el guiado puede cobrarse aparte.",
+      "en": "Farm admission ₡5,000 per person; guiding may be extra.",
+      "source": {
+        "name": "Visit Costa Rica",
+        "url": "https://visitcostarica.com/blog/discover-catarata-la-leona",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "Todos los días de 8:00 a. m. a 4:00 p. m.",
+      "en": "Daily 8 a.m. to 4 p.m.",
+      "source": {
+        "name": "Vacations Costa Rica",
+        "url": "https://vacationscostarica.com/places-to-visit/waterfalls/la-leona",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Visit Costa Rica",
+        "url": "https://visitcostarica.com/blog/discover-catarata-la-leona",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Vacations Costa Rica",
+        "url": "https://vacationscostarica.com/places-to-visit/waterfalls/la-leona",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
   },
-  "free": {
-   "value": "no",
-   "source": {
-    "name": "Costa Rica Vibes",
-    "url": "https://www.costaricavibes.com/la-paz-waterfall-gardens/",
-    "published": "2026-12-01",
-    "checked_on": "2026-12-23"
-   }
+  {
+    "id": "catarata-bijagual",
+    "country": "cr",
+    "name": "Catarata Bijagual",
+    "name_en": null,
+    "province": "San José",
+    "area": "Bijagual de Turrubares",
+    "lat": 9.74,
+    "lon": -84.58,
+    "coord_quality": "approx",
+    "coord_ref": null,
+    "categories": [
+      "waterfalls"
+    ],
+    "subcategories": [],
+    "text_es": "Catarata muy alta cerca de Jacó, con mirador y pozas. Se baja por más de 400 gradas y la subida de regreso es dura.",
+    "text_en": "Very tall waterfall near Jacó, with a lookout and pools. More than 400 steps down and a tough climb back.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Qué Buen Lugar",
+        "url": "https://quebuenlugar.com/en/lugares/catarata-bijagual",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "welcome",
+      "source": {
+        "name": "Qué Buen Lugar",
+        "url": "https://quebuenlugar.com/en/lugares/catarata-bijagual",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "Cerca de ₡5.000 (dato de 2020).",
+      "en": "About ₡5,000 (2020 figure).",
+      "source": {
+        "name": "Qué Buen Lugar",
+        "url": "https://quebuenlugar.com/en/lugares/catarata-bijagual",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Qué Buen Lugar",
+        "url": "https://quebuenlugar.com/en/lugares/catarata-bijagual",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "The Tico Times",
+        "url": "https://ticotimes.net/travel/costa-rica-of-yesteryear-is-just-20-minutes-from-jaco",
+        "published": "2015-03-03",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Wikipedia, cantón de Turrubares",
+        "url": "https://es.wikipedia.org/wiki/Cant%C3%B3n_de_Turrubares",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
   },
-  "dogs": {
-   "value": "unknown",
-   "source": null
+  {
+    "id": "catarata-uvita",
+    "country": "cr",
+    "name": "Catarata Uvita",
+    "name_en": null,
+    "province": "Puntarenas",
+    "area": "Uvita",
+    "lat": 9.17689,
+    "lon": -83.73034,
+    "coord_quality": "osm",
+    "coord_ref": "node/12442590171",
+    "categories": [
+      "waterfalls",
+      "rivers"
+    ],
+    "subcategories": [
+      {
+        "id": "swimming-allowed",
+        "source": {
+          "name": "Triptins",
+          "url": "https://triptins.com/uvita-waterfall/",
+          "published": "2026-11-27",
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "swimming-holes",
+        "source": {
+          "name": "Triptins",
+          "url": "https://triptins.com/uvita-waterfall/",
+          "published": "2026-11-27",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Catarata con tobogán natural y poza para nadar, a pocos minutos de Uvita. Parte del camino es de tierra, pero no necesita 4x4.",
+    "text_en": "Waterfall with a natural rock slide and swimming pool, minutes from Uvita. Part of the road is unpaved, but no 4x4 is needed.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "no",
+      "source": {
+        "name": "Triptins",
+        "url": "https://triptins.com/uvita-waterfall/",
+        "published": "2026-11-27",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "no",
+        "source": {
+          "name": "Triptins",
+          "url": "https://triptins.com/uvita-waterfall/",
+          "published": "2026-11-27",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": {
+      "es": "₡2.000 o US$3 (a partir de 5 años).",
+      "en": "₡2,000 or US$3 (ages 5 and up).",
+      "source": {
+        "name": "Triptins",
+        "url": "https://triptins.com/uvita-waterfall/",
+        "published": "2026-11-27",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "hours": {
+      "es": "De 8:00 a. m. a 5:00 p. m.",
+      "en": "8 a.m. to 5 p.m.",
+      "source": {
+        "name": "Triptins",
+        "url": "https://triptins.com/uvita-waterfall/",
+        "published": "2026-11-27",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Triptins",
+        "url": "https://triptins.com/uvita-waterfall/",
+        "published": "2026-11-27",
+        "checked_on": "2026-12-23"
+      }
+    ]
   },
-  "warnings": {
-   "4x4": {
-    "value": "no",
-    "source": {
-     "name": "Costa Rica Vibes",
-     "url": "https://www.costaricavibes.com/la-paz-waterfall-gardens/",
-     "published": "2026-12-01",
-     "checked_on": "2026-12-23"
-    }
-   },
-   "rainy-season": {
-    "value": "unknown",
-    "source": null
-   },
-   "strong-currents": {
-    "value": "unknown",
-    "source": null
-   },
-   "booking-required": {
-    "value": "unknown",
-    "source": null
-   },
-   "guide-required": {
-    "value": "unknown",
-    "source": null
-   }
+  {
+    "id": "poza-el-salto",
+    "country": "cr",
+    "name": "Poza El Salto",
+    "name_en": null,
+    "province": "Alajuela",
+    "area": "La Fortuna",
+    "lat": 10.45795,
+    "lon": -84.64287,
+    "coord_quality": "osm",
+    "coord_ref": "node/2390756702",
+    "categories": [
+      "rivers"
+    ],
+    "subcategories": [
+      {
+        "id": "swimming-holes",
+        "source": {
+          "name": "Walk My World",
+          "url": "https://walkmyworld.com/posts/el-salto-rope-swing",
+          "published": "2026-05-19",
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Poza del río Fortuna bajo un puente, con mecate para tirarse. Hay rocas y la corriente puede ser fuerte, sobre todo después de llover.",
+    "text_en": "Swimming hole on the Fortuna River below a bridge, with a rope swing. There are rocks and the current can be strong, especially after rain.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "yes",
+      "source": {
+        "name": "Uprooted Traveler",
+        "url": "https://uprootedtraveler.com/el-salto-rope-swing/",
+        "published": "2026-04-27",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "yes",
+        "source": {
+          "name": "Walk My World",
+          "url": "https://walkmyworld.com/posts/el-salto-rope-swing",
+          "published": "2026-05-19",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "strong-currents": {
+        "value": "yes",
+        "source": {
+          "name": "Uprooted Traveler",
+          "url": "https://uprootedtraveler.com/el-salto-rope-swing/",
+          "published": "2026-04-27",
+          "checked_on": "2026-12-23"
+        }
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Walk My World",
+        "url": "https://walkmyworld.com/posts/el-salto-rope-swing",
+        "published": "2026-05-19",
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Uprooted Traveler",
+        "url": "https://uprootedtraveler.com/el-salto-rope-swing/",
+        "published": "2026-04-27",
+        "checked_on": "2026-12-23"
+      }
+    ]
   },
-  "price": {
-   "es": "Extranjeros sin almuerzo: adultos US$54, niños de 3 a 12 años US$38 (tarifas 2025).",
-   "en": "Foreigners without lunch: adults US$54, ages 3 to 12 US$38 (2025 rates).",
-   "source": {
-    "name": "Costa Rica Vibes",
-    "url": "https://www.costaricavibes.com/la-paz-waterfall-gardens/",
-    "published": "2026-12-01",
-    "checked_on": "2026-12-23"
-   }
+  {
+    "id": "poza-azul",
+    "country": "cr",
+    "name": "Poza Azul",
+    "name_en": null,
+    "province": "Puntarenas",
+    "area": "Dominicalito",
+    "lat": 9.2349,
+    "lon": -83.83634,
+    "coord_quality": "osm",
+    "coord_ref": "node/5864446587",
+    "categories": [
+      "rivers",
+      "waterfalls"
+    ],
+    "subcategories": [
+      {
+        "id": "swimming-holes",
+        "source": {
+          "name": "Komoot",
+          "url": "https://www.komoot.com/highlight/6966847",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      },
+      {
+        "id": "swimming-allowed",
+        "source": {
+          "name": "Komoot",
+          "url": "https://www.komoot.com/highlight/6966847",
+          "published": null,
+          "checked_on": "2026-12-23"
+        }
+      }
+    ],
+    "text_es": "Catarata pequeña con poza para nadar junto a la Costanera, al sur de Dominical. La bajada es corta y empinada, y en verano el agua baja bastante.",
+    "text_en": "Small waterfall with a swimming pool off the Costanera, south of Dominical. Short steep path down; the pool gets quite shallow in dry season.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "yes",
+      "source": {
+        "name": "Airial Travel",
+        "url": "https://airial.travel/attractions/costa-rica/poza-azul-waterfall-FXYE1wu-",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Airial Travel",
+        "url": "https://airial.travel/attractions/costa-rica/poza-azul-waterfall-FXYE1wu-",
+        "published": null,
+        "checked_on": "2026-12-23"
+      },
+      {
+        "name": "Komoot",
+        "url": "https://www.komoot.com/highlight/6966847",
+        "published": null,
+        "checked_on": "2026-12-23"
+      }
+    ]
   },
-  "hours": {
-   "es": "Todos los días de 8:00 a. m. a 5:00 p. m.",
-   "en": "Daily 8 a.m. to 5 p.m.",
-   "source": {
-    "name": "Costa Rica Vibes",
-    "url": "https://www.costaricavibes.com/la-paz-waterfall-gardens/",
-    "published": "2026-12-01",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "official_url": "https://www.waterfallgardens.com/",
-  "videos": [],
-  "links": [
-   {
-    "name": "La Paz Waterfall Gardens",
-    "url": "https://www.waterfallgardens.com/",
-    "published": null,
-    "checked_on": "2026-12-23"
-   },
-   {
-    "name": "Costa Rica Vibes",
-    "url": "https://www.costaricavibes.com/la-paz-waterfall-gardens/",
-    "published": "2026-12-01",
-    "checked_on": "2026-12-23"
-   }
-  ]
- },
- {
-  "id": "catarata-montezuma",
-  "country": "cr",
-  "name": "Catarata Montezuma",
-  "name_en": null,
-  "province": "Puntarenas",
-  "area": "Montezuma",
-  "lat": 9.65,
-  "lon": -85.07,
-  "coord_quality": "approx",
-  "coord_ref": null,
-  "categories": [
-   "waterfalls"
-  ],
-  "subcategories": [
-   {
-    "id": "swimming-allowed",
-    "source": {
-     "name": "Costa Rica Vibes",
-     "url": "https://www.costaricavibes.com/montezuma-waterfall/",
-     "published": "2026-12-01",
-     "checked_on": "2026-12-23"
-    }
-   }
-  ],
-  "text_es": "Caminata por piedras y raíces desde el pueblo, con pozas para nadar. No se tire desde la catarata baja: ha habido muertes. En lluvias hay riesgo de cabezas de agua.",
-  "text_en": "Rocky, rooty walk from the village to swimming pools. Do not jump from the lower fall: people have died there. Flash floods are a risk in rainy season.",
-  "kids": {
-   "value": "yes",
-   "source": {
-    "name": "Two Weeks in Costa Rica",
-    "url": "https://www.twoweeksincostarica.com/montezuma-waterfalls/",
-    "published": "2026-09-07",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "free": {
-   "value": "yes",
-   "source": {
-    "name": "Two Weeks in Costa Rica",
-    "url": "https://www.twoweeksincostarica.com/montezuma-waterfalls/",
-    "published": "2026-09-07",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "dogs": {
-   "value": "unknown",
-   "source": null
-  },
-  "warnings": {
-   "4x4": {
-    "value": "unknown",
-    "source": null
-   },
-   "rainy-season": {
-    "value": "yes",
-    "source": {
-     "name": "Costa Rica Vibes",
-     "url": "https://www.costaricavibes.com/montezuma-waterfall/",
-     "published": "2026-12-01",
-     "checked_on": "2026-12-23"
-    }
-   },
-   "strong-currents": {
-    "value": "yes",
-    "source": {
-     "name": "Costa Rica Vibes",
-     "url": "https://www.costaricavibes.com/montezuma-waterfall/",
-     "published": "2026-12-01",
-     "checked_on": "2026-12-23"
-    }
-   },
-   "booking-required": {
-    "value": "unknown",
-    "source": null
-   },
-   "guide-required": {
-    "value": "no",
-    "source": {
-     "name": "Costa Rica Vibes",
-     "url": "https://www.costaricavibes.com/montezuma-waterfall/",
-     "published": "2026-12-01",
-     "checked_on": "2026-12-23"
-    }
-   }
-  },
-  "price": {
-   "es": "Catarata baja sin cobro de entrada; parqueo cerca de ₡2.000. El acceso a las altas cuesta unos US$5.",
-   "en": "No entry fee for the lower fall; parking about ₡2,000. Access to the upper falls is about US$5.",
-   "source": {
-    "name": "Two Weeks in Costa Rica",
-    "url": "https://www.twoweeksincostarica.com/montezuma-waterfalls/",
-    "published": "2026-09-07",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "hours": null,
-  "official_url": null,
-  "videos": [],
-  "links": [
-   {
-    "name": "Costa Rica Vibes",
-    "url": "https://www.costaricavibes.com/montezuma-waterfall/",
-    "published": "2026-12-01",
-    "checked_on": "2026-12-23"
-   },
-   {
-    "name": "Two Weeks in Costa Rica",
-    "url": "https://www.twoweeksincostarica.com/montezuma-waterfalls/",
-    "published": "2026-09-07",
-    "checked_on": "2026-12-23"
-   }
-  ]
- },
- {
-  "id": "catarata-llanos-de-cortes",
-  "country": "cr",
-  "name": "Catarata Llanos de Cortés",
-  "name_en": null,
-  "province": "Guanacaste",
-  "area": "Bagaces",
-  "lat": 10.5243,
-  "lon": -85.2986,
-  "coord_quality": "osm",
-  "coord_ref": "node/3262252805",
-  "categories": [
-   "waterfalls"
-  ],
-  "subcategories": [
-   {
-    "id": "swimming-allowed",
-    "source": {
-     "name": "Costa Rica Vibes",
-     "url": "https://www.costaricavibes.com/llanos-de-cortez-waterfall/",
-     "published": "2026-12-01",
-     "checked_on": "2026-12-23"
-    }
-   },
-   {
-    "id": "easy-access",
-    "source": {
-     "name": "Costa Rica Vibes",
-     "url": "https://www.costaricavibes.com/llanos-de-cortez-waterfall/",
-     "published": "2026-12-01",
-     "checked_on": "2026-12-23"
-    }
-   }
-  ],
-  "text_es": "Catarata ancha con una zona de arena donde las familias se sientan y nadan. La entrada oficial queda a pocos minutos de la carretera.",
-  "text_en": "Wide waterfall with a sandy area where families sit and swim. The official entrance is a few minutes off the highway.",
-  "kids": {
-   "value": "yes",
-   "source": {
-    "name": "Costa Rica Vibes",
-    "url": "https://www.costaricavibes.com/llanos-de-cortez-waterfall/",
-    "published": "2026-12-01",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "free": {
-   "value": "no",
-   "source": {
-    "name": "Costa Rica Vibes",
-    "url": "https://www.costaricavibes.com/llanos-de-cortez-waterfall/",
-    "published": "2026-12-01",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "dogs": {
-   "value": "unknown",
-   "source": null
-  },
-  "warnings": {
-   "4x4": {
-    "value": "unknown",
-    "source": null
-   },
-   "rainy-season": {
-    "value": "unknown",
-    "source": null
-   },
-   "strong-currents": {
-    "value": "unknown",
-    "source": null
-   },
-   "booking-required": {
-    "value": "unknown",
-    "source": null
-   },
-   "guide-required": {
-    "value": "unknown",
-    "source": null
-   }
-  },
-  "price": {
-   "es": "Entrada oficial: adultos US$8, niños US$4.",
-   "en": "Official entrance: adults US$8, children US$4.",
-   "source": {
-    "name": "Costa Rica Vibes",
-    "url": "https://www.costaricavibes.com/llanos-de-cortez-waterfall/",
-    "published": "2026-12-01",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "hours": {
-   "es": "De 8:00 a. m. a 4:00 p. m.",
-   "en": "8 a.m. to 4 p.m.",
-   "source": {
-    "name": "Costa Rica Vibes",
-    "url": "https://www.costaricavibes.com/llanos-de-cortez-waterfall/",
-    "published": "2026-12-01",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "official_url": null,
-  "videos": [],
-  "links": [
-   {
-    "name": "Costa Rica Vibes",
-    "url": "https://www.costaricavibes.com/llanos-de-cortez-waterfall/",
-    "published": "2026-12-01",
-    "checked_on": "2026-12-23"
-   }
-  ]
- },
- {
-  "id": "cataratas-viento-fresco",
-  "country": "cr",
-  "name": "Cataratas Viento Fresco",
-  "name_en": null,
-  "province": "Guanacaste",
-  "area": "Tilarán, camino a Monteverde",
-  "lat": 10.42088,
-  "lon": -84.9239,
-  "coord_quality": "osm",
-  "coord_ref": "node/4713838290",
-  "categories": [
-   "waterfalls"
-  ],
-  "subcategories": [
-   {
-    "id": "swimming-allowed",
-    "source": {
-     "name": "The Outbound",
-     "url": "https://api.theoutbound.com/costa-rica/hiking/hike-through-the-jungle-to-viento-fresco-waterfalls",
-     "published": "2020-10-20",
-     "checked_on": "2026-12-23"
-    }
-   }
-  ],
-  "text_es": "Cuatro cataratas en una propiedad privada junto a la ruta 145, entre Tilarán y Monteverde, con pozas de agua fría para nadar.",
-  "text_en": "Four waterfalls on private land off Route 145, between Tilarán and Monteverde, with cold pools for swimming.",
-  "kids": {
-   "value": "unknown",
-   "source": null
-  },
-  "free": {
-   "value": "no",
-   "source": {
-    "name": "The Outbound",
-    "url": "https://api.theoutbound.com/costa-rica/hiking/hike-through-the-jungle-to-viento-fresco-waterfalls",
-    "published": "2020-10-20",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "dogs": {
-   "value": "unknown",
-   "source": null
-  },
-  "warnings": {
-   "4x4": {
-    "value": "unknown",
-    "source": null
-   },
-   "rainy-season": {
-    "value": "unknown",
-    "source": null
-   },
-   "strong-currents": {
-    "value": "unknown",
-    "source": null
-   },
-   "booking-required": {
-    "value": "unknown",
-    "source": null
-   },
-   "guide-required": {
-    "value": "unknown",
-    "source": null
-   }
-  },
-  "price": {
-   "es": "Entrada US$16 (dato de 2020).",
-   "en": "Entry US$16 (2020 figure).",
-   "source": {
-    "name": "The Outbound",
-    "url": "https://api.theoutbound.com/costa-rica/hiking/hike-through-the-jungle-to-viento-fresco-waterfalls",
-    "published": "2020-10-20",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "hours": null,
-  "official_url": null,
-  "videos": [],
-  "links": [
-   {
-    "name": "Anywhere Costa Rica",
-    "url": "https://www.anywhere.com/costa-rica/attractions/viento-fresco-waterfalls-waterfall",
-    "published": null,
-    "checked_on": "2026-12-23"
-   },
-   {
-    "name": "The Outbound",
-    "url": "https://api.theoutbound.com/costa-rica/hiking/hike-through-the-jungle-to-viento-fresco-waterfalls",
-    "published": "2020-10-20",
-    "checked_on": "2026-12-23"
-   }
-  ]
- },
- {
-  "id": "catarata-la-leona",
-  "country": "cr",
-  "name": "Catarata La Leona",
-  "name_en": null,
-  "province": "Guanacaste",
-  "area": "Curubandé, Liberia",
-  "lat": 10.72814,
-  "lon": -85.40621,
-  "coord_quality": "osm",
-  "coord_ref": "node/9165211119",
-  "categories": [
-   "waterfalls",
-   "rivers"
-  ],
-  "subcategories": [
-   {
-    "id": "swimming-allowed",
-    "source": {
-     "name": "Vacations Costa Rica",
-     "url": "https://vacationscostarica.com/places-to-visit/waterfalls/la-leona",
-     "published": null,
-     "checked_on": "2026-12-23"
-    }
-   }
-  ],
-  "text_es": "Caminata guiada que cruza el río y termina nadando por un cañón hasta la catarata. Es mejor en verano, cuando la corriente baja. Debe saber nadar o ir con chaleco.",
-  "text_en": "Guided hike with river crossings, ending with a swim through a canyon to the fall. Best in dry season, when the current is lower. Swimming is involved.",
-  "kids": {
-   "value": "unknown",
-   "source": null
-  },
-  "free": {
-   "value": "no",
-   "source": {
-    "name": "Visit Costa Rica",
-    "url": "https://visitcostarica.com/blog/discover-catarata-la-leona",
-    "published": null,
-    "checked_on": "2026-12-23"
-   }
-  },
-  "dogs": {
-   "value": "unknown",
-   "source": null
-  },
-  "warnings": {
-   "4x4": {
-    "value": "unknown",
-    "source": null
-   },
-   "rainy-season": {
-    "value": "yes",
-    "source": {
-     "name": "Vacations Costa Rica",
-     "url": "https://vacationscostarica.com/places-to-visit/waterfalls/la-leona",
-     "published": null,
-     "checked_on": "2026-12-23"
-    }
-   },
-   "strong-currents": {
-    "value": "yes",
-    "source": {
-     "name": "Vacations Costa Rica",
-     "url": "https://vacationscostarica.com/places-to-visit/waterfalls/la-leona",
-     "published": null,
-     "checked_on": "2026-12-23"
-    }
-   },
-   "booking-required": {
-    "value": "yes",
-    "source": {
-     "name": "Vacations Costa Rica",
-     "url": "https://vacationscostarica.com/places-to-visit/waterfalls/la-leona",
-     "published": null,
-     "checked_on": "2026-12-23"
-    }
-   },
-   "guide-required": {
-    "value": "yes",
-    "source": {
-     "name": "Vacations Costa Rica",
-     "url": "https://vacationscostarica.com/places-to-visit/waterfalls/la-leona",
-     "published": null,
-     "checked_on": "2026-12-23"
-    }
-   }
-  },
-  "price": {
-   "es": "Entrada a la finca ₡5.000 por persona; el guiado puede cobrarse aparte.",
-   "en": "Farm admission ₡5,000 per person; guiding may be extra.",
-   "source": {
-    "name": "Visit Costa Rica",
-    "url": "https://visitcostarica.com/blog/discover-catarata-la-leona",
-    "published": null,
-    "checked_on": "2026-12-23"
-   }
-  },
-  "hours": {
-   "es": "Todos los días de 8:00 a. m. a 4:00 p. m.",
-   "en": "Daily 8 a.m. to 4 p.m.",
-   "source": {
-    "name": "Vacations Costa Rica",
-    "url": "https://vacationscostarica.com/places-to-visit/waterfalls/la-leona",
-    "published": null,
-    "checked_on": "2026-12-23"
-   }
-  },
-  "official_url": null,
-  "videos": [],
-  "links": [
-   {
-    "name": "Visit Costa Rica",
-    "url": "https://visitcostarica.com/blog/discover-catarata-la-leona",
-    "published": null,
-    "checked_on": "2026-12-23"
-   },
-   {
-    "name": "Vacations Costa Rica",
-    "url": "https://vacationscostarica.com/places-to-visit/waterfalls/la-leona",
-    "published": null,
-    "checked_on": "2026-12-23"
-   }
-  ]
- },
- {
-  "id": "catarata-bijagual",
-  "country": "cr",
-  "name": "Catarata Bijagual",
-  "name_en": null,
-  "province": "San José",
-  "area": "Bijagual de Turrubares",
-  "lat": 9.74,
-  "lon": -84.58,
-  "coord_quality": "approx",
-  "coord_ref": null,
-  "categories": [
-   "waterfalls"
-  ],
-  "subcategories": [],
-  "text_es": "Catarata muy alta cerca de Jacó, con mirador y pozas. Se baja por más de 400 gradas y la subida de regreso es dura.",
-  "text_en": "Very tall waterfall near Jacó, with a lookout and pools. More than 400 steps down and a tough climb back.",
-  "kids": {
-   "value": "unknown",
-   "source": null
-  },
-  "free": {
-   "value": "no",
-   "source": {
-    "name": "Qué Buen Lugar",
-    "url": "https://quebuenlugar.com/en/lugares/catarata-bijagual",
-    "published": null,
-    "checked_on": "2026-12-23"
-   }
-  },
-  "dogs": {
-   "value": "welcome",
-   "source": {
-    "name": "Qué Buen Lugar",
-    "url": "https://quebuenlugar.com/en/lugares/catarata-bijagual",
-    "published": null,
-    "checked_on": "2026-12-23"
-   }
-  },
-  "warnings": {
-   "4x4": {
-    "value": "unknown",
-    "source": null
-   },
-   "rainy-season": {
-    "value": "unknown",
-    "source": null
-   },
-   "strong-currents": {
-    "value": "unknown",
-    "source": null
-   },
-   "booking-required": {
-    "value": "unknown",
-    "source": null
-   },
-   "guide-required": {
-    "value": "unknown",
-    "source": null
-   }
-  },
-  "price": {
-   "es": "Cerca de ₡5.000 (dato de 2020).",
-   "en": "About ₡5,000 (2020 figure).",
-   "source": {
-    "name": "Qué Buen Lugar",
-    "url": "https://quebuenlugar.com/en/lugares/catarata-bijagual",
-    "published": null,
-    "checked_on": "2026-12-23"
-   }
-  },
-  "hours": null,
-  "official_url": null,
-  "videos": [],
-  "links": [
-   {
-    "name": "Qué Buen Lugar",
-    "url": "https://quebuenlugar.com/en/lugares/catarata-bijagual",
-    "published": null,
-    "checked_on": "2026-12-23"
-   },
-   {
-    "name": "The Tico Times",
-    "url": "https://ticotimes.net/travel/costa-rica-of-yesteryear-is-just-20-minutes-from-jaco",
-    "published": "2015-03-03",
-    "checked_on": "2026-12-23"
-   },
-   {
-    "name": "Wikipedia, cantón de Turrubares",
-    "url": "https://es.wikipedia.org/wiki/Cant%C3%B3n_de_Turrubares",
-    "published": null,
-    "checked_on": "2026-12-23"
-   }
-  ]
- },
- {
-  "id": "catarata-uvita",
-  "country": "cr",
-  "name": "Catarata Uvita",
-  "name_en": null,
-  "province": "Puntarenas",
-  "area": "Uvita",
-  "lat": 9.17689,
-  "lon": -83.73034,
-  "coord_quality": "osm",
-  "coord_ref": "node/12442590171",
-  "categories": [
-   "waterfalls",
-   "rivers"
-  ],
-  "subcategories": [
-   {
-    "id": "swimming-allowed",
-    "source": {
-     "name": "Triptins",
-     "url": "https://triptins.com/uvita-waterfall/",
-     "published": "2026-11-27",
-     "checked_on": "2026-12-23"
-    }
-   },
-   {
-    "id": "swimming-holes",
-    "source": {
-     "name": "Triptins",
-     "url": "https://triptins.com/uvita-waterfall/",
-     "published": "2026-11-27",
-     "checked_on": "2026-12-23"
-    }
-   }
-  ],
-  "text_es": "Catarata con tobogán natural y poza para nadar, a pocos minutos de Uvita. Parte del camino es de tierra, pero no necesita 4x4.",
-  "text_en": "Waterfall with a natural rock slide and swimming pool, minutes from Uvita. Part of the road is unpaved, but no 4x4 is needed.",
-  "kids": {
-   "value": "unknown",
-   "source": null
-  },
-  "free": {
-   "value": "no",
-   "source": {
-    "name": "Triptins",
-    "url": "https://triptins.com/uvita-waterfall/",
-    "published": "2026-11-27",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "dogs": {
-   "value": "unknown",
-   "source": null
-  },
-  "warnings": {
-   "4x4": {
-    "value": "no",
-    "source": {
-     "name": "Triptins",
-     "url": "https://triptins.com/uvita-waterfall/",
-     "published": "2026-11-27",
-     "checked_on": "2026-12-23"
-    }
-   },
-   "rainy-season": {
-    "value": "unknown",
-    "source": null
-   },
-   "strong-currents": {
-    "value": "unknown",
-    "source": null
-   },
-   "booking-required": {
-    "value": "unknown",
-    "source": null
-   },
-   "guide-required": {
-    "value": "unknown",
-    "source": null
-   }
-  },
-  "price": {
-   "es": "₡2.000 o US$3 (a partir de 5 años).",
-   "en": "₡2,000 or US$3 (ages 5 and up).",
-   "source": {
-    "name": "Triptins",
-    "url": "https://triptins.com/uvita-waterfall/",
-    "published": "2026-11-27",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "hours": {
-   "es": "De 8:00 a. m. a 5:00 p. m.",
-   "en": "8 a.m. to 5 p.m.",
-   "source": {
-    "name": "Triptins",
-    "url": "https://triptins.com/uvita-waterfall/",
-    "published": "2026-11-27",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "official_url": null,
-  "videos": [],
-  "links": [
-   {
-    "name": "Triptins",
-    "url": "https://triptins.com/uvita-waterfall/",
-    "published": "2026-11-27",
-    "checked_on": "2026-12-23"
-   }
-  ]
- },
- {
-  "id": "poza-el-salto",
-  "country": "cr",
-  "name": "Poza El Salto",
-  "name_en": null,
-  "province": "Alajuela",
-  "area": "La Fortuna",
-  "lat": 10.45795,
-  "lon": -84.64287,
-  "coord_quality": "osm",
-  "coord_ref": "node/2390756702",
-  "categories": [
-   "rivers"
-  ],
-  "subcategories": [
-   {
-    "id": "swimming-holes",
-    "source": {
-     "name": "Walk My World",
-     "url": "https://walkmyworld.com/posts/el-salto-rope-swing",
-     "published": "2026-05-19",
-     "checked_on": "2026-12-23"
-    }
-   }
-  ],
-  "text_es": "Poza del río Fortuna bajo un puente, con mecate para tirarse. Hay rocas y la corriente puede ser fuerte, sobre todo después de llover.",
-  "text_en": "Swimming hole on the Fortuna River below a bridge, with a rope swing. There are rocks and the current can be strong, especially after rain.",
-  "kids": {
-   "value": "unknown",
-   "source": null
-  },
-  "free": {
-   "value": "yes",
-   "source": {
-    "name": "Uprooted Traveler",
-    "url": "https://uprootedtraveler.com/el-salto-rope-swing/",
-    "published": "2026-04-27",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "dogs": {
-   "value": "unknown",
-   "source": null
-  },
-  "warnings": {
-   "4x4": {
-    "value": "unknown",
-    "source": null
-   },
-   "rainy-season": {
-    "value": "yes",
-    "source": {
-     "name": "Walk My World",
-     "url": "https://walkmyworld.com/posts/el-salto-rope-swing",
-     "published": "2026-05-19",
-     "checked_on": "2026-12-23"
-    }
-   },
-   "strong-currents": {
-    "value": "yes",
-    "source": {
-     "name": "Uprooted Traveler",
-     "url": "https://uprootedtraveler.com/el-salto-rope-swing/",
-     "published": "2026-04-27",
-     "checked_on": "2026-12-23"
-    }
-   },
-   "booking-required": {
-    "value": "unknown",
-    "source": null
-   },
-   "guide-required": {
-    "value": "unknown",
-    "source": null
-   }
-  },
-  "price": null,
-  "hours": null,
-  "official_url": null,
-  "videos": [],
-  "links": [
-   {
-    "name": "Walk My World",
-    "url": "https://walkmyworld.com/posts/el-salto-rope-swing",
-    "published": "2026-05-19",
-    "checked_on": "2026-12-23"
-   },
-   {
-    "name": "Uprooted Traveler",
-    "url": "https://uprootedtraveler.com/el-salto-rope-swing/",
-    "published": "2026-04-27",
-    "checked_on": "2026-12-23"
-   }
-  ]
- },
- {
-  "id": "poza-azul",
-  "country": "cr",
-  "name": "Poza Azul",
-  "name_en": null,
-  "province": "Puntarenas",
-  "area": "Dominicalito",
-  "lat": 9.2349,
-  "lon": -83.83634,
-  "coord_quality": "osm",
-  "coord_ref": "node/5864446587",
-  "categories": [
-   "rivers",
-   "waterfalls"
-  ],
-  "subcategories": [
-   {
-    "id": "swimming-holes",
-    "source": {
-     "name": "Komoot",
-     "url": "https://www.komoot.com/highlight/6966847",
-     "published": null,
-     "checked_on": "2026-12-23"
-    }
-   },
-   {
-    "id": "swimming-allowed",
-    "source": {
-     "name": "Komoot",
-     "url": "https://www.komoot.com/highlight/6966847",
-     "published": null,
-     "checked_on": "2026-12-23"
-    }
-   }
-  ],
-  "text_es": "Catarata pequeña con poza para nadar junto a la Costanera, al sur de Dominical. La bajada es corta y empinada, y en verano el agua baja bastante.",
-  "text_en": "Small waterfall with a swimming pool off the Costanera, south of Dominical. Short steep path down; the pool gets quite shallow in dry season.",
-  "kids": {
-   "value": "unknown",
-   "source": null
-  },
-  "free": {
-   "value": "yes",
-   "source": {
-    "name": "Airial Travel",
-    "url": "https://airial.travel/attractions/costa-rica/poza-azul-waterfall-FXYE1wu-",
-    "published": null,
-    "checked_on": "2026-12-23"
-   }
-  },
-  "dogs": {
-   "value": "unknown",
-   "source": null
-  },
-  "warnings": {
-   "4x4": {
-    "value": "unknown",
-    "source": null
-   },
-   "rainy-season": {
-    "value": "unknown",
-    "source": null
-   },
-   "strong-currents": {
-    "value": "unknown",
-    "source": null
-   },
-   "booking-required": {
-    "value": "unknown",
-    "source": null
-   },
-   "guide-required": {
-    "value": "unknown",
-    "source": null
-   }
-  },
-  "price": null,
-  "hours": null,
-  "official_url": null,
-  "videos": [],
-  "links": [
-   {
-    "name": "Airial Travel",
-    "url": "https://airial.travel/attractions/costa-rica/poza-azul-waterfall-FXYE1wu-",
-    "published": null,
-    "checked_on": "2026-12-23"
-   },
-   {
-    "name": "Komoot",
-    "url": "https://www.komoot.com/highlight/6966847",
-    "published": null,
-    "checked_on": "2026-12-23"
-   }
-  ]
- },
- {
-  "id": "puente-del-rio-tarcoles",
-  "country": "cr",
-  "name": "Puente del río Tárcoles",
-  "name_en": null,
-  "province": "Puntarenas",
-  "area": "Tárcoles",
-  "lat": 9.80087,
-  "lon": -84.60611,
-  "coord_quality": "osm",
-  "coord_ref": "node/365561397",
-  "categories": [
-   "rivers"
-  ],
-  "subcategories": [],
-  "text_es": "Desde el puente se ven cocodrilos americanos en el río. No baje a la orilla ni se meta al agua. No hay parqueo en el puente mismo.",
-  "text_en": "See American crocodiles in the river from the bridge. Do not go down to the bank or into the water. There is no parking on the bridge itself.",
-  "kids": {
-   "value": "unknown",
-   "source": null
-  },
-  "free": {
-   "value": "yes",
-   "source": {
-    "name": "Capture the Atlas",
-    "url": "https://capturetheatlas.com/es/cocodrilos-rio-tarcoles-costa-rica/",
-    "published": "2025-10-27",
-    "checked_on": "2026-12-23"
-   }
-  },
-  "dogs": {
-   "value": "unknown",
-   "source": null
-  },
-  "warnings": {
-   "4x4": {
-    "value": "unknown",
-    "source": null
-   },
-   "rainy-season": {
-    "value": "unknown",
-    "source": null
-   },
-   "strong-currents": {
-    "value": "unknown",
-    "source": null
-   },
-   "booking-required": {
-    "value": "unknown",
-    "source": null
-   },
-   "guide-required": {
-    "value": "unknown",
-    "source": null
-   }
-  },
-  "price": null,
-  "hours": null,
-  "official_url": null,
-  "videos": [],
-  "links": [
-   {
-    "name": "Capture the Atlas",
-    "url": "https://capturetheatlas.com/es/cocodrilos-rio-tarcoles-costa-rica/",
-    "published": "2025-10-27",
-    "checked_on": "2026-12-23"
-   }
-  ]
- }
+  {
+    "id": "puente-del-rio-tarcoles",
+    "country": "cr",
+    "name": "Puente del río Tárcoles",
+    "name_en": null,
+    "province": "Puntarenas",
+    "area": "Tárcoles",
+    "lat": 9.80087,
+    "lon": -84.60611,
+    "coord_quality": "osm",
+    "coord_ref": "node/365561397",
+    "categories": [
+      "rivers"
+    ],
+    "subcategories": [],
+    "text_es": "Desde el puente se ven cocodrilos americanos en el río. No baje a la orilla ni se meta al agua. No hay parqueo en el puente mismo.",
+    "text_en": "See American crocodiles in the river from the bridge. Do not go down to the bank or into the water. There is no parking on the bridge itself.",
+    "kids": {
+      "value": "unknown",
+      "source": null
+    },
+    "free": {
+      "value": "yes",
+      "source": {
+        "name": "Capture the Atlas",
+        "url": "https://capturetheatlas.com/es/cocodrilos-rio-tarcoles-costa-rica/",
+        "published": "2025-10-27",
+        "checked_on": "2026-12-23"
+      }
+    },
+    "dogs": {
+      "value": "unknown",
+      "source": null
+    },
+    "warnings": {
+      "4x4": {
+        "value": "unknown",
+        "source": null
+      },
+      "rainy-season": {
+        "value": "unknown",
+        "source": null
+      },
+      "strong-currents": {
+        "value": "unknown",
+        "source": null
+      },
+      "booking-required": {
+        "value": "unknown",
+        "source": null
+      },
+      "guide-required": {
+        "value": "unknown",
+        "source": null
+      }
+    },
+    "price": null,
+    "hours": null,
+    "official_url": null,
+    "videos": [],
+    "links": [
+      {
+        "name": "Capture the Atlas",
+        "url": "https://capturetheatlas.com/es/cocodrilos-rio-tarcoles-costa-rica/",
+        "published": "2025-10-27",
+        "checked_on": "2026-12-23"
+      }
+    ]
+  }
 ]

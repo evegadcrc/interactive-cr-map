@@ -558,8 +558,8 @@
         }
       }
     ],
-    "text_es": "Refugio privado entre Paquera y Tambor con senderos, manglar y una playa de olas suaves donde los niños pueden nadar. Se ven monos y aves; algunos senderos pueden estar cerrados.",
-    "text_en": "Private refuge between Paquera and Tambor with trails, mangroves and a gentle beach where children can swim. Monkeys and birds are common; some trails may be closed.",
+    "text_es": "Refugio privado entre Paquera y Tambor con senderos, manglar y una playa de olas suaves donde los niños pueden nadar. Se ven monos y aves; algunos senderos pueden estar cerrados. Hay rótulos de cocodrilos en el río y la laguna.",
+    "text_en": "Private refuge between Paquera and Tambor with trails, mangroves and a gentle beach where children can swim. Monkeys and birds are common; some trails may be closed. Signs warn of crocodiles in the river and lagoon.",
     "kids": {
       "value": "yes",
       "source": {
@@ -1415,8 +1415,8 @@
         }
       }
     ],
-    "text_es": "Playa larga y tranquila de Santa Cruz, con oleaje constante y un vivero de tortugas. No hay guardavidas y las corrientes de resaca son comunes; en marea baja se forman pozas entre las rocas al norte.",
-    "text_en": "Long quiet beach in Santa Cruz with steady surf and a turtle hatchery. There are no lifeguards and rip currents are common; at low tide, rock pools form at the north end.",
+    "text_es": "Playa larga y poco concurrida de Santa Cruz, con oleaje constante y un vivero de tortugas. No hay guardavidas y las corrientes de resaca son comunes; en marea baja se forman pozas entre las rocas al norte.",
+    "text_en": "Long, uncrowded beach in Santa Cruz with steady surf and a turtle hatchery. There are no lifeguards and rip currents are common; at low tide, rock pools form at the north end.",
     "kids": {
       "value": "yes",
       "source": {
